@@ -1,0 +1,4955 @@
+{
+  "book": 1,
+  "units": [
+    {
+      "unit": 1,
+      "words": [
+        {
+          "word": "afraid",
+          "transcription": "əˈfreid",
+          "type": "adj.",
+          "definition": "When someone is afraid , they feel fear.",
+          "example": "→ The woman was afraid of what she saw.",
+          "uz": "qo'rqqan, cho'chigan"
+        },
+        {
+          "word": "agree",
+          "transcription": "əˈɡriː",
+          "type": "v.",
+          "definition": "To agree is to say “yes” or to think the same way.",
+          "example": "→ A: The food is very good in that restaurant. B: I agree with you.",
+          "uz": "fikrga qo'shilmoq, rozi bo'lmoq"
+        },
+        {
+          "word": "angry",
+          "transcription": "ˈæŋɡrɪ",
+          "type": "adj.",
+          "definition": "When someone is angry , they may want to speak loudly or fight.",
+          "example": "→ She didn’t do her homework, so her father is angry .",
+          "uz": "jahli chiqqan, badjahl"
+        },
+        {
+          "word": "arrive",
+          "transcription": "əˈraɪv",
+          "type": "v.",
+          "definition": "To arrive is to get to or reach some place.",
+          "example": "→ The bus always arrives at the corner of my street at 4:00.",
+          "uz": "yetib kelmoq"
+        },
+        {
+          "word": "attack",
+          "transcription": "əˈtæk",
+          "type": "v.",
+          "definition": "To attack is to try to fight or to hurt.",
+          "example": "→ The man with the sword attacked the other man first.",
+          "uz": "hujum qilmoq"
+        },
+        {
+          "word": "bottom",
+          "transcription": "ˈbɒtəm",
+          "type": "n.",
+          "definition": "The bottom is the lowest part.",
+          "example": "→ The bottom of my shoe has a hole in it.",
+          "uz": "tag, pastki qism"
+        },
+        {
+          "word": "clever",
+          "transcription": "ˈklɛv ər",
+          "type": "adj.",
+          "definition": "When someone is clever , they can solve a hard puzzle or problem.",
+          "example": "→ The clever boy thought of a good idea.",
+          "uz": "aqlli, ziyrak"
+        },
+        {
+          "word": "cruel",
+          "transcription": "ˈkruːəl",
+          "type": "adj.",
+          "definition": "When someone is cruel , they do bad things to hurt others.",
+          "example": "→ The cruel man yelled at his sister.",
+          "uz": "shavqatsiz, berahm"
+        },
+        {
+          "word": "finally",
+          "transcription": "ˈfaɪnəlɪ",
+          "type": "adv.",
+          "definition": "If something happens finally , it happens after a longtime or at the end.",
+          "example": "→ He finally crossed the finish line after five hours of running.",
+          "uz": "axiyri, vanihoyat"
+        },
+        {
+          "word": "hide",
+          "transcription": "haɪd",
+          "type": "v.",
+          "definition": "To hide is to try not to let others see you.",
+          "example": "→ The other children will hide while you count to 100.",
+          "uz": "yashirinmoq, bekinmoq"
+        },
+        {
+          "word": "hunt",
+          "transcription": "hʌnt",
+          "type": "v.",
+          "definition": "To hunt is to look for or search for an animal to kill.",
+          "example": "→ Long ago, people hunted with bows and arrows.",
+          "uz": "ov qilmoq, ovlamoq"
+        },
+        {
+          "word": "lot",
+          "transcription": "lɒt",
+          "type": "n.",
+          "definition": "A lot means a large number or amount of people, animals, things, etc.",
+          "example": "→ There are a lot of apples in the basket.",
+          "uz": "juda ko'p"
+        },
+        {
+          "word": "middle",
+          "transcription": "mɪdl",
+          "type": "n.",
+          "definition": "The middle of something is the center or halfway point.",
+          "example": "→ The Canadian flag has a maple leaf in the middle of it.",
+          "uz": "o'rta"
+        },
+        {
+          "word": "moment",
+          "transcription": "ˈmoʊmənt",
+          "type": "n.",
+          "definition": "A moment is a second or a very short time.",
+          "example": "→ I was only a few moments late for the meeting.",
+          "uz": "sekund, on, zum"
+        },
+        {
+          "word": "pleased",
+          "transcription": "pli:zd",
+          "type": "adj.",
+          "definition": "When someone is pleased , they are happy.",
+          "example": "→ She was pleased with the phone call she received.",
+          "uz": "hursand, mamnun"
+        },
+        {
+          "word": "promise",
+          "transcription": "ˈprɒmɪs",
+          "type": "v.",
+          "definition": "To promise is to say you will do something for sure.",
+          "example": "→ He promised to return my key by tomorrow.",
+          "uz": "vada bermoq"
+        },
+        {
+          "word": "reply",
+          "transcription": "rɪˈplaɪ",
+          "type": "v.",
+          "definition": "To reply is to give an answer or say back to someone.",
+          "example": "→ She asked him what time his meeting was. He replied , “at three.”",
+          "uz": "javob bermoq"
+        },
+        {
+          "word": "safe",
+          "transcription": "seɪf",
+          "type": "adj.",
+          "definition": "When a person is safe , they are not in danger.",
+          "example": "→ Put on your seat belt in the car to be safe .",
+          "uz": "xavfsiz, bexatar"
+        },
+        {
+          "word": "trick",
+          "transcription": "trɪk",
+          "type": "n.",
+          "definition": "A trick is something you do to fool another person.",
+          "example": "→ His card trick really surprised us.",
+          "uz": "xiyla, nayrang, fokus"
+        },
+        {
+          "word": "well",
+          "transcription": "wɛl",
+          "type": "adv.",
+          "definition": "You use well to say that something was done in a good way.",
+          "example": "→ The couple can dance quite well .",
+          "uz": "yaxshi"
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "words": [
+        {
+          "word": "adventure",
+          "transcription": "ədˈventʃər",
+          "type": "n.",
+          "definition": "An adventure is a fun or exciting thing that you do.",
+          "example": "→ Riding in the rough water was an adventure .",
+          "uz": "sarguzasht"
+        },
+        {
+          "word": "approach",
+          "transcription": "əˈproʊtʃ",
+          "type": "v.",
+          "definition": "To approach something means to move close to it.",
+          "example": "→ The boy approached his school.",
+          "uz": "yaqinlashtirmoq, yaqin kelmoq"
+        },
+        {
+          "word": "carefully",
+          "transcription": "kɛərfəli",
+          "type": "adv.",
+          "definition": "Carefully means with great attention, especially to detail or safety.",
+          "example": "→ The baby carefully climbed down the stairs.",
+          "uz": "e'tibor bilan, ehtiyotkorlik bilan"
+        },
+        {
+          "word": "chemical",
+          "transcription": "ˈkɛmɪkəl",
+          "type": "n.",
+          "definition": "A chemical is something that scientists use in chemistry.",
+          "example": "→ The scientist mixed the chemicals .",
+          "uz": "kimyoviy modda"
+        },
+        {
+          "word": "create",
+          "transcription": "kriˈeit",
+          "type": "v.",
+          "definition": "To create means to make something new.",
+          "example": "→ She created an igloo from blocks of snow.",
+          "uz": "yaratmoq, yasamoq"
+        },
+        {
+          "word": "evil",
+          "transcription": "ˈiːvəl",
+          "type": "adj.",
+          "definition": "Evil describes something or someone bad or cruel, not good.",
+          "example": "→ The evil figure scared us all.",
+          "uz": "yomon, yovuz"
+        },
+        {
+          "word": "experiment",
+          "transcription": "ikˈsperəmənt",
+          "type": "n.",
+          "definition": "An experiment is a test that you do to see what will happen.",
+          "example": "→ The student did an experiment in science class.",
+          "uz": "tajriba, sinov"
+        },
+        {
+          "word": "kill",
+          "transcription": "kil",
+          "type": "v.",
+          "definition": "To kill someone or something is to make them die.",
+          "example": "→ I killed the fly with a fly swatter.",
+          "uz": "o'ldirmoq"
+        },
+        {
+          "word": "laboratory",
+          "transcription": "ˈlӕbrəto:ri",
+          "type": "n.",
+          "definition": "A laboratory is a room where a scientist works.",
+          "example": "→ My mother works in a laboratory .",
+          "uz": "laboratoriya"
+        },
+        {
+          "word": "laugh",
+          "transcription": "læf",
+          "type": "n.",
+          "definition": "Laugh is the sound made when someone is happy or a funny thing occurs.",
+          "example": "→ The sound of their laugh filled the room.",
+          "uz": "kulgi"
+        },
+        {
+          "word": "loud",
+          "transcription": "laʊd",
+          "type": "adj.",
+          "definition": "If a sound is loud , it is strong and very easy to hear.",
+          "example": "→ The man’s voice was so loud that we all could hear him.",
+          "uz": "shovqinli, baland"
+        },
+        {
+          "word": "nervous",
+          "transcription": "ˈnɜr vəs",
+          "type": "adj.",
+          "definition": "When a person is nervous , they think something bad will happen.",
+          "example": "→ The boy became nervous when he heard the news.",
+          "uz": "xavotirlangan, xavotirga tushgan"
+        },
+        {
+          "word": "noise",
+          "transcription": "nɔɪz",
+          "type": "n.",
+          "definition": "A noise is an unpleasant sound.",
+          "example": "→ The crying baby made a loud noise .",
+          "uz": "shovqin, yoqimsiz ovoz"
+        },
+        {
+          "word": "project",
+          "transcription": "ˈprodʒekt",
+          "type": "n.",
+          "definition": "A project is a type of work that you do for school ora job.",
+          "example": "→ His afternoon work project was to paint the room green.",
+          "uz": "yumush, mahsus topshiriq"
+        },
+        {
+          "word": "scare",
+          "transcription": "skɛər",
+          "type": "v.",
+          "definition": "To scare someone is to make them feel afraid.",
+          "example": "→ My uncle was scared by what he saw in the room.",
+          "uz": "qo'rqitmoq, daxshatga solmoq"
+        },
+        {
+          "word": "secret",
+          "transcription": "ˈsiːkrɪt",
+          "type": "n.",
+          "definition": "A secret is something that you do not tell other people.",
+          "example": "→ The two boys were sharing a secret .",
+          "uz": "sir"
+        },
+        {
+          "word": "shout",
+          "transcription": "ʃaʊt",
+          "type": "v.",
+          "definition": "To shout is to say something loudly.",
+          "example": "→ My boss shouted at me because I was late for work.",
+          "uz": "baqirmoq, qichqirmoq"
+        },
+        {
+          "word": "smell",
+          "transcription": "smel",
+          "type": "v.",
+          "definition": "To smell something means to use your nose to sense it.",
+          "example": "→ The two friends smelled the flower.",
+          "uz": "hidlamoq, hidlab ko'rmoq"
+        },
+        {
+          "word": "terrible",
+          "transcription": "ˈtɛrəbəl",
+          "type": "adj.",
+          "definition": "If something is terrible , it is very bad.",
+          "example": "→ The way he treated his classmate was terrible .",
+          "uz": "juda yomon"
+        },
+        {
+          "word": "worse",
+          "transcription": "wɜrs",
+          "type": "adj.",
+          "definition": "If something is worse , it is of poorer quality than another thing.",
+          "example": "→ Business was worse this month than last month.",
+          "uz": "yomonroq"
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "words": [
+        {
+          "word": "alien",
+          "transcription": "ˈeɪljən",
+          "type": "n.",
+          "definition": "An alien is a creature from a different world.",
+          "example": "→ The alien came in peace.",
+          "uz": "o'zga sayyoralik"
+        },
+        {
+          "word": "among",
+          "transcription": "əˈmʌŋ",
+          "type": "prep.",
+          "definition": "If you are among certain things, they are all around you.",
+          "example": "→ There was a red apple among the green ones.",
+          "uz": "orasida o'rtasida"
+        },
+        {
+          "word": "chart",
+          "transcription": "tʃɑ:rt",
+          "type": "n.",
+          "definition": "A chart is a list of information.",
+          "example": "→ We used a chart to see how we had improved.",
+          "uz": "diagramma"
+        },
+        {
+          "word": "cloud",
+          "transcription": "klaʊd",
+          "type": "n.",
+          "definition": "A cloud is a group of water drops in the sky.",
+          "example": "→ The sky was filled with white clouds .",
+          "uz": "bulut"
+        },
+        {
+          "word": "comprehend",
+          "transcription": "ˌkɒmprɪˈhɛnd",
+          "type": "v.",
+          "definition": "To comprehend something is to understand it.",
+          "example": "→ Henry could not comprehend the message.",
+          "uz": "tushunmoq, anglamoq"
+        },
+        {
+          "word": "describe",
+          "transcription": "dɪˈskraɪb",
+          "type": "v.",
+          "definition": "To describe is to say or write what someone or something is like.",
+          "example": "→ They described their tree as colorful with gold ribbon and a star.",
+          "uz": "tasvirlamoq"
+        },
+        {
+          "word": "ever",
+          "transcription": "ˈɛvər",
+          "type": "adv.",
+          "definition": "Ever means at any time.",
+          "example": "→ Going skiing last winter was the most fun I’ve ever had.",
+          "uz": "qachon bo'lmasin, ilgari"
+        },
+        {
+          "word": "fail",
+          "transcription": "feɪl",
+          "type": "v.",
+          "definition": "To fail means you do not succeed in what you try to do.",
+          "example": "→ Since he failed to get the job, he was sad.",
+          "uz": "muvaffaqiyatsizlikka uchramoq"
+        },
+        {
+          "word": "friendly",
+          "transcription": "ˈfrɛndlɪ",
+          "type": "adj.",
+          "definition": "Friendly is behaving in a pleasant, kind way toward someone.",
+          "example": "→ The friendly animals came up to the girl.",
+          "uz": "mehribon, g'amxo'r, do'stona"
+        },
+        {
+          "word": "grade",
+          "transcription": "ɡreɪd",
+          "type": "n.",
+          "definition": "A grade is a score or mark given to someone’s work.",
+          "example": "→ I managed to get good grades on my report card.",
+          "uz": "baho"
+        },
+        {
+          "word": "instead",
+          "transcription": "inˈsted",
+          "type": "adv.",
+          "definition": "Instead means in place of.",
+          "example": "→ He ate the carrot instead of the ice cream.",
+          "uz": "o'rniga"
+        },
+        {
+          "word": "library",
+          "transcription": "ˈlaibrəri",
+          "type": "n.",
+          "definition": "A library is a place where you go to read books.",
+          "example": "→ The library at school is full of books.",
+          "uz": "kutubxona"
+        },
+        {
+          "word": "planet",
+          "transcription": "ˈplænət",
+          "type": "n.",
+          "definition": "A planet is a large round thing in space.",
+          "example": "→ Saturn is the planet with the ring around it.",
+          "uz": "planeta, sayyora"
+        },
+        {
+          "word": "report",
+          "transcription": "rɪˈpɔrt",
+          "type": "n.",
+          "definition": "A report is something students write for school.",
+          "example": "→ Karen had trouble writing her report .",
+          "uz": "hisobot, o'quvchi tabeli"
+        },
+        {
+          "word": "several",
+          "transcription": "ˈsɛvərəl",
+          "type": "adj.",
+          "definition": "Several is more than two but not many.",
+          "example": "→ He had to read several books for class.",
+          "uz": "bir talay, bir nechta"
+        },
+        {
+          "word": "solve",
+          "transcription": "sɒlv",
+          "type": "v.",
+          "definition": "To solve something is to find an answer to it.",
+          "example": "→ All the students could easily solve the math problem.",
+          "uz": "yechmoq, javob topmoq"
+        },
+        {
+          "word": "suddenly",
+          "transcription": "ˈsʌd(ə)nli",
+          "type": "adv.",
+          "definition": "If something happens suddenly , it happens quickly and unexpectedly.",
+          "example": "→ I was suddenly surprised by the cake my friends brought me.",
+          "uz": "to'satdan, kutilmaganda, birdaniga"
+        },
+        {
+          "word": "suppose",
+          "transcription": "səˈpəʊz",
+          "type": "v.",
+          "definition": "To suppose is to guess.",
+          "example": "→ I suppose I should go home now.",
+          "uz": "deb o'ylamoq, taxmin qilmoq"
+        },
+        {
+          "word": "universe",
+          "transcription": "ˈjuːnɪvəːs",
+          "type": "n.",
+          "definition": "The universe is the known or supposed objects in space.",
+          "example": "→ The universe is so large that it cannot be measured.",
+          "uz": "koinot"
+        },
+        {
+          "word": "view",
+          "transcription": "vjuː",
+          "type": "v.",
+          "definition": "To view is to look at something.",
+          "example": "→ Michael likes to view himself in the mirror.",
+          "uz": "qaramoq, ko'rmoq"
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "words": [
+        {
+          "word": "appropriate",
+          "transcription": "əˈprəʊprɪeɪt",
+          "type": "adj.",
+          "definition": "When a thing is appropriate , it is right or normal.",
+          "example": "→ It’s appropriate to wear a suit when you go to the office.",
+          "uz": "mos, to'g'ri, muvofiq"
+        },
+        {
+          "word": "avoid",
+          "transcription": "əˈvɔɪd",
+          "type": "v.",
+          "definition": "To avoid something is to stay away from it.",
+          "example": "→ Avoid the broken bottle on the floor.",
+          "uz": "yaqinlashmaslik, chetda turmoq"
+        },
+        {
+          "word": "behave",
+          "transcription": "bɪˈheɪv",
+          "type": "v.",
+          "definition": "To behave is to act in a particular way, especially to be good.",
+          "example": "→ She always behaves well when her father is around.",
+          "uz": "o'zini tutmoq, odob saqlamoq"
+        },
+        {
+          "word": "calm",
+          "transcription": "kɑːm",
+          "type": "adj.",
+          "definition": "When someone is calm , they do not get excited or upset.",
+          "example": "→ A nice warm bath makes me feel so calm .",
+          "uz": "xotirjam"
+        },
+        {
+          "word": "concern",
+          "transcription": "kənˈsəːn",
+          "type": "n.",
+          "definition": "Concern is a feeling of worry.",
+          "example": "→ I was filled with concern after reading the newspaper.",
+          "uz": "tashvish, g'am"
+        },
+        {
+          "word": "content",
+          "transcription": "kənˈtɛnt",
+          "type": "adj.",
+          "definition": "To be content is to be happy and not want more.",
+          "example": "→ The baby looked very content sitting on the floor.",
+          "uz": "xursand, shod"
+        },
+        {
+          "word": "expect",
+          "transcription": "ɪkˈspɛkt",
+          "type": "v.",
+          "definition": "If you expect something to happen, you believe it will happen.",
+          "example": "→ I expect the bus to be here very soon.",
+          "uz": "umid qilmoq, ishonmoq, kutmoq"
+        },
+        {
+          "word": "frequently",
+          "transcription": "ˈfriːkwəntli",
+          "type": "adv.",
+          "definition": "When something happens frequently , it happens often.",
+          "example": "→ We meet frequently , either at the beginning or ending of the week.",
+          "uz": "tez-tez"
+        },
+        {
+          "word": "habit",
+          "transcription": "ˈhabɪt",
+          "type": "n.",
+          "definition": "A habit is a thing that you do often.",
+          "example": "→ Smoking is a bad habit that can kill you.",
+          "uz": "odat"
+        },
+        {
+          "word": "instruct",
+          "transcription": "ɪnˈstrʌkt",
+          "type": "v.",
+          "definition": "To instruct is to teach.",
+          "example": "→ My teacher instructs us in several subjects.",
+          "uz": "ta'lim bermoq"
+        },
+        {
+          "word": "issue",
+          "transcription": "ˈɪʃuː",
+          "type": "n.",
+          "definition": "An issue is an important topic.",
+          "example": "→ The men spoke about issues that were important to the people.",
+          "uz": "masala, muammo"
+        },
+        {
+          "word": "none",
+          "transcription": "nəʊn",
+          "type": "pron.",
+          "definition": "None means not any of someone or something.",
+          "example": "→ He spent all his money. There is none left.",
+          "uz": "hech qancha"
+        },
+        {
+          "word": "patient",
+          "transcription": "ˈpeɪʃ(ə)nt",
+          "type": "adj.",
+          "definition": "If a person is patient, they don’t become angry or upset easily.",
+          "example": "→ I had to be patient and wait until 5 o’clock to leave.",
+          "uz": "sabrli, toqatli"
+        },
+        {
+          "word": "positive",
+          "transcription": "ˈpɒzɪtɪv",
+          "type": "adj.",
+          "definition": "If something is positive , it is good.",
+          "example": "→ She has a positive future ahead of her after finishing college.",
+          "uz": "ijobiy, porloq"
+        },
+        {
+          "word": "punish",
+          "transcription": "ˈpʌnɪʃ",
+          "type": "v.",
+          "definition": "To punish means to make someone suffer for breaking the rules or laws.",
+          "example": "→ To punish me, my teacher had me stand in the corner.",
+          "uz": "jazolamoq"
+        },
+        {
+          "word": "represent",
+          "transcription": "rɛprɪˈzɛnt",
+          "type": "v.",
+          "definition": "To represent is to speak or act for a person or group.",
+          "example": "→ My lawyer will represent me in court.",
+          "uz": "vakil bo'lmoq, vakillik qilmoq"
+        },
+        {
+          "word": "shake",
+          "transcription": "ʃeɪk",
+          "type": "v.",
+          "definition": "To shake is to move back and forth or up and down quickly.",
+          "example": "→ When people shake hands, it usually means they agree.",
+          "uz": "silkitmoq, siltamoq, silkinmoq"
+        },
+        {
+          "word": "spread",
+          "transcription": "sprɛd",
+          "type": "v.",
+          "definition": "To spread is to move quickly to more places.",
+          "example": "→ I like to spread butter on my toast.",
+          "uz": "tarqalmoq, surkamoq, surtmoq"
+        },
+        {
+          "word": "stroll",
+          "transcription": "strəʊl",
+          "type": "v.",
+          "definition": "To stroll means to walk slowly and calmly.",
+          "example": "→ My dog and I strolled through the park today.",
+          "uz": "sayr qilmoq, aylanib kelmoq"
+        },
+        {
+          "word": "village",
+          "transcription": "ˈvɪlɪdʒ",
+          "type": "n.",
+          "definition": "A village is a very small town.",
+          "example": "→ There are only a few houses in my village .",
+          "uz": "qishloq, ovul"
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "words": [
+        {
+          "word": "aware",
+          "transcription": "əˈwɛː",
+          "type": "adj.",
+          "definition": "If you are aware of something, you know about it.",
+          "example": "→ I was not aware of the ringing phone.",
+          "uz": "xabardor, ogoh"
+        },
+        {
+          "word": "badly",
+          "transcription": "ˈbadli",
+          "type": "adv.",
+          "definition": "Badly means in a severe or harmful way.",
+          "example": "→ He hurt his arm badly playing with friends.",
+          "uz": "yomon, jiddiy"
+        },
+        {
+          "word": "belong",
+          "transcription": "bɪˈlɒŋ",
+          "type": "v.",
+          "definition": "If something belong s to you, you own it.",
+          "example": "→ The blue suit belongs to Paul.",
+          "uz": "tegishli bo'lmoq"
+        },
+        {
+          "word": "continue",
+          "transcription": "kənˈtɪnjuː",
+          "type": "v.",
+          "definition": "To continue something is to keep doing it.",
+          "example": "→ She stood under her umbrella as the rain continued to fall.",
+          "uz": "davom etmoq/ettirmoq"
+        },
+        {
+          "word": "error",
+          "transcription": "ˈɛrə",
+          "type": "n.",
+          "definition": "An error is something you do wrong.",
+          "example": "→ I made an error on my report, so my boss was angry.",
+          "uz": "xato"
+        },
+        {
+          "word": "experience",
+          "transcription": "ɪkˈspɪərɪəns",
+          "type": "n.",
+          "definition": "An experience is something you have seen or done.",
+          "example": "→ Rock climbing was a fun experience .",
+          "uz": "taassurot, kechinma"
+        },
+        {
+          "word": "field",
+          "transcription": "fiːld",
+          "type": "n.",
+          "definition": "A field is a big area of land.",
+          "example": "→ The field of flowers looked so pretty.",
+          "uz": "keng maydon, dala"
+        },
+        {
+          "word": "hurt",
+          "transcription": "həːt",
+          "type": "v.",
+          "definition": "To hurt is to do something that makes you feel pain.",
+          "example": "→ She hurt her leg falling down the stairs.",
+          "uz": "jarohatlamoq, jarohat yetkazmoq"
+        },
+        {
+          "word": "judgment",
+          "transcription": "ˈdʒʌdʒm(ə)nt",
+          "type": "n.",
+          "definition": "Judgment is the ability to form opinions or decisions.",
+          "example": "→ It’s good judgment to recycle your aluminum cans.",
+          "uz": "qaror qabul qilish, fikr"
+        },
+        {
+          "word": "likely",
+          "transcription": "ˈlʌɪkli",
+          "type": "adv.",
+          "definition": "If something likely happens, it will probably happen.",
+          "example": "→ I will likely stay at home and watch TV tonight.",
+          "uz": "ehtimol, balki, mumkin"
+        },
+        {
+          "word": "normal",
+          "transcription": "ˈnɔːm(ə)l",
+          "type": "adj.",
+          "definition": "If something is normal , it is not strange nor surprising to you.",
+          "example": "→ It is normal for me to bathe every night.",
+          "uz": "odatiy, har doimgi"
+        },
+        {
+          "word": "rare",
+          "transcription": "rɛː",
+          "type": "adj.",
+          "definition": "If something is rare , you do not see it very often.",
+          "example": "→ It is rare for him to miss his flight.",
+          "uz": "kamdan-kam, noyob, kamyob"
+        },
+        {
+          "word": "relax",
+          "transcription": "rɪˈlaks",
+          "type": "v.",
+          "definition": "To relax is to rest.",
+          "example": "→ The frog relaxed in the warm sun.",
+          "uz": "dam olmoq, hordiq chiqarmoq"
+        },
+        {
+          "word": "request",
+          "transcription": "rɪˈkwɛst",
+          "type": "v.",
+          "definition": "To request something is to ask for it.",
+          "example": "→ The little girl requested a special gift from Santa Claus.",
+          "uz": "so'ramoq"
+        },
+        {
+          "word": "reside",
+          "transcription": "rɪˈzʌɪd",
+          "type": "v.",
+          "definition": "To reside means to live somewhere permanently or for a long time.",
+          "example": "→ My brother and his family reside in a lovely house on the beach.",
+          "uz": "muayyan yashamoq, istiqomat qilmoq"
+        },
+        {
+          "word": "result",
+          "transcription": "rɪˈzʌlt",
+          "type": "n.",
+          "definition": "A result is something that happens because of something else.",
+          "example": "→ Asa result of all the rain, the man had to climb on the roof.",
+          "uz": "natija, oqibat"
+        },
+        {
+          "word": "roll",
+          "transcription": "rəʊl",
+          "type": "v.",
+          "definition": "To roll is to move by turning over and over.",
+          "example": "→ You must roll the ball into the pins when you bowl.",
+          "uz": "yumalatmoq, dumalatmoq"
+        },
+        {
+          "word": "since",
+          "transcription": "sɪns",
+          "type": "prep.",
+          "definition": "Since is used to talk about a past event still happening now.",
+          "example": "→ Since 1992, he has been driving that car.",
+          "uz": "-dan beri, buyon"
+        },
+        {
+          "word": "visible",
+          "transcription": "ˈvɪzɪb(ə)l",
+          "type": "adj.",
+          "definition": "If something is visible , it can be seen.",
+          "example": "→ The moon and stars were visible in the night sky.",
+          "uz": "ko'zga ko'rinarli, ko'rinib turgan"
+        },
+        {
+          "word": "wild",
+          "transcription": "wʌɪld",
+          "type": "adj.",
+          "definition": "If something is wild , it is found in nature.",
+          "example": "→ You should be careful around a fox, because it is a wild animal.",
+          "uz": "yovvoyi"
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "words": [
+        {
+          "word": "advantage",
+          "transcription": "ədˈvɑːntɪdʒ",
+          "type": "n.",
+          "definition": "An advantage is something that helps you.",
+          "example": "→ Being tall is an advantage to a basketball player.",
+          "uz": "ustun jihat, foyda"
+        },
+        {
+          "word": "cause",
+          "transcription": "kɔːz",
+          "type": "v.",
+          "definition": "To cause is to make something happen.",
+          "example": "→ The cold weather caused her to get sick.",
+          "uz": "sabab bo'lmoq"
+        },
+        {
+          "word": "choice",
+          "transcription": "tʃɔɪs",
+          "type": "n.",
+          "definition": "A choice is the act or possibility of picking something.",
+          "example": "→ I had my choice of five doors to open.",
+          "uz": "tanlash imkoniyati"
+        },
+        {
+          "word": "community",
+          "transcription": "kəˈmjuːnɪti",
+          "type": "n.",
+          "definition": "A community is a group of people who live together.",
+          "example": "→ The kids from my community usually play together.",
+          "uz": "jamiyat, jamoa"
+        },
+        {
+          "word": "dead",
+          "transcription": "dɛd",
+          "type": "adj.",
+          "definition": "To be dead is to not be alive.",
+          "example": "→ A dead person is usually buried in the ground.",
+          "uz": "o'lgan, o'lik"
+        },
+        {
+          "word": "distance",
+          "transcription": "ˈdɪst(ə)ns",
+          "type": "n.",
+          "definition": "The distance between two things is how far it is between them.",
+          "example": "→ The distance between the Earth and the Moon is 384,400 kilometers.",
+          "uz": "masofa"
+        },
+        {
+          "word": "escape",
+          "transcription": "ɪˈskeɪp",
+          "type": "v.",
+          "definition": "To escape is to run away from something bad.",
+          "example": "→ The butterfly could not escape from the cage.",
+          "uz": "qochib qutilmoq"
+        },
+        {
+          "word": "face",
+          "transcription": "feɪs",
+          "type": "v.",
+          "definition": "If you face a problem, you deal with it.",
+          "example": "→ My sister and I have to find a better way to face our differences.",
+          "uz": "duch kelmoq, yuzlanmoq"
+        },
+        {
+          "word": "follow",
+          "transcription": "ˈfɒləʊ",
+          "type": "v.",
+          "definition": "To follow means to go behind someone and go where they go.",
+          "example": "→ The little boy followed his mother home.",
+          "uz": "ortidan bormoq, ergashmoq"
+        },
+        {
+          "word": "fright",
+          "transcription": "frʌɪt",
+          "type": "n.",
+          "definition": "Fright is the feeling of being scared.",
+          "example": "→ She was filled with fright .",
+          "uz": "qo'rquv, vahima"
+        },
+        {
+          "word": "ghost",
+          "transcription": "ɡəʊst",
+          "type": "n.",
+          "definition": "A ghost is the spirit of a dead person.",
+          "example": "→ Many people are afraid of ghosts .",
+          "uz": "rux, arvoh"
+        },
+        {
+          "word": "individual",
+          "transcription": "ɪndɪˈvɪdjʊ(ə)l",
+          "type": "n.",
+          "definition": "An individual is one person.",
+          "example": "→ Only one individual could win the bicycle race.",
+          "uz": "individ, kishi"
+        },
+        {
+          "word": "pet",
+          "transcription": "pɛt",
+          "type": "n.",
+          "definition": "A pet is an animal that lives with people.",
+          "example": "→ Out of all my pets , the dog is my favorite.",
+          "uz": "uy hayvoni"
+        },
+        {
+          "word": "reach",
+          "transcription": "riːtʃ",
+          "type": "v.",
+          "definition": "To reach means to arrive at a place.",
+          "example": "→ I was happy to finally reach my destination.",
+          "uz": "yetib bormoq"
+        },
+        {
+          "word": "return",
+          "transcription": "rɪˈtəːn",
+          "type": "v.",
+          "definition": "To return is to go back to a place.",
+          "example": "→ I was happy to return home to my mom after school.",
+          "uz": "qaytib kelmoq"
+        },
+        {
+          "word": "survive",
+          "transcription": "səˈvʌɪv",
+          "type": "v.",
+          "definition": "To survive is to stay alive.",
+          "example": "→ My dog survived her fall into the water.",
+          "uz": "tirik qolmoq, saqlab qolmoq"
+        },
+        {
+          "word": "upset",
+          "transcription": "ʌpsɛt",
+          "type": "adj.",
+          "definition": "To be upset is to be unhappy about something.",
+          "example": "→ She was upset because she broke her toy.",
+          "uz": "xafa, tushkun"
+        },
+        {
+          "word": "voice",
+          "transcription": "vɔɪs",
+          "type": "n.",
+          "definition": "A voice is the sound a person makes when they talk or sing.",
+          "example": "→ He used a microphone, so everyone could hear his voice .",
+          "uz": "ovoz, tovush"
+        },
+        {
+          "word": "weather",
+          "transcription": "ˈwɛðə:r",
+          "type": "n.",
+          "definition": "The weather is the condition of the air: hot, rainy, windy, etc.",
+          "example": "→ The weather can be sunny, rainy, or cold.",
+          "uz": "ob-havo"
+        },
+        {
+          "word": "wise",
+          "transcription": "wʌɪz",
+          "type": "adj.",
+          "definition": "To be wise is to use experience and intelligence to make good choices.",
+          "example": "→ Many people believe that owls are very wise animals.",
+          "uz": "aqlli, dono"
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "words": [
+        {
+          "word": "allow",
+          "transcription": "əˈlaʊ",
+          "type": "v.",
+          "definition": "To allow something to happen means to let it happen.",
+          "example": "→ Having a ticket will allow you to enter the show.",
+          "uz": "ruxsat bermoq, imkoniyat bermoq"
+        },
+        {
+          "word": "announce",
+          "transcription": "əˈnaʊns",
+          "type": "v.",
+          "definition": "To announce something is to make it known.",
+          "example": "→ He announced to everyone his new idea for the company.",
+          "uz": "e'lon qilmoq, ma'lum qilmoq"
+        },
+        {
+          "word": "beside",
+          "transcription": "bɪˈsʌɪd",
+          "type": "prep.",
+          "definition": "When someone or something is beside you, they are next to you.",
+          "example": "→ The two brothers stood beside each other.",
+          "uz": "yonma-yon, yonida"
+        },
+        {
+          "word": "challenge",
+          "transcription": "ˈtʃalɪn(d)ʒ",
+          "type": "n.",
+          "definition": "A challenge is something difficult to complete.",
+          "example": "→ It was a challenge to climb to the top of the mountain.",
+          "uz": "qiyinchilik, mushkul ish"
+        },
+        {
+          "word": "claim",
+          "transcription": "kleɪm",
+          "type": "v.",
+          "definition": "To claim means to say that something is true.",
+          "example": "→ He claimed to know why the country’s laws were weak.",
+          "uz": "tasdiqlamoq, maqullamoq"
+        },
+        {
+          "word": "condition",
+          "transcription": "kənˈdɪʃ(ə)n",
+          "type": "n.",
+          "definition": "The condition of someone or something is the state that they are in.",
+          "example": "→ The patient’s condition was very good.",
+          "uz": "ahvol, holat"
+        },
+        {
+          "word": "contribute",
+          "transcription": "kənˈtrɪbjuːt",
+          "type": "v.",
+          "definition": "To contribute to something means to do something to make it successful.",
+          "example": "→ We decided to contribute money to the new hospital.",
+          "uz": "xayr qilmoq, hissa qo'shmoq"
+        },
+        {
+          "word": "difference",
+          "transcription": "ˈdɪf(ə)r(ə)ns",
+          "type": "n.",
+          "definition": "A difference is a way that something is not like other things.",
+          "example": "→ The biggest difference between the birds is the color of their feathers.",
+          "uz": "farq, tafovut"
+        },
+        {
+          "word": "divide",
+          "transcription": "dɪˈvʌɪd",
+          "type": "v.",
+          "definition": "To divide something is to make it into smaller parts.",
+          "example": "→ We divided the pizza.",
+          "uz": "taqsimlamoq, bo'lmoq"
+        },
+        {
+          "word": "expert",
+          "transcription": "ˈɛkspəːt",
+          "type": "n.",
+          "definition": "An expert is someone who is very good at doing something.",
+          "example": "→ The wizard was an expert at magic.",
+          "uz": "ekspert, mutaxassis, usta"
+        },
+        {
+          "word": "famous",
+          "transcription": "ˈfeɪməs",
+          "type": "adj.",
+          "definition": "If someone or something is famous , they are known to many people.",
+          "example": "→ The Eiffel Tower in Paris is very famous .",
+          "uz": "mashhur, taniqli"
+        },
+        {
+          "word": "force",
+          "transcription": "fɔːs",
+          "type": "n.",
+          "definition": "Force is a person’s strength or power.",
+          "example": "→ He used all his force to try and open the door.",
+          "uz": "kuch, qudrat"
+        },
+        {
+          "word": "harm",
+          "transcription": "hɑːm",
+          "type": "n.",
+          "definition": "Harm is hurt or problems caused to someone or something.",
+          "example": "→ A hot iron can cause great harm if you are not careful.",
+          "uz": "jabr, jarohat"
+        },
+        {
+          "word": "lay",
+          "transcription": "leɪ",
+          "type": "v.",
+          "definition": "To lay means to put or place in a horizontal or flat position.",
+          "example": "→ Don’t lay your socks on the floor.",
+          "uz": "qo'ymoq"
+        },
+        {
+          "word": "peace",
+          "transcription": "piːs",
+          "type": "n.",
+          "definition": "Peace is a time without war.",
+          "example": "→ A white dove is a symbol for peace .",
+          "uz": "tinchlik"
+        },
+        {
+          "word": "prince",
+          "transcription": "prɪns",
+          "type": "n.",
+          "definition": "A prince is the son of a king.",
+          "example": "→ The prince and the princess were married.",
+          "uz": "shahzoda, valiahd"
+        },
+        {
+          "word": "protect",
+          "transcription": "prəˈtɛkt",
+          "type": "v.",
+          "definition": "To protect someone is to stop them from getting hurt.",
+          "example": "→ Firemen protect us from fires.",
+          "uz": "himoya qilmoq, asramoq"
+        },
+        {
+          "word": "sense",
+          "transcription": "sɛns",
+          "type": "v.",
+          "definition": "To sense something is to know about it without being told.",
+          "example": "→ I could sense that he was watching me.",
+          "uz": "sezmoq, his qilmoq"
+        },
+        {
+          "word": "sudden",
+          "transcription": "ˈsʌd(ə)n",
+          "type": "adj.",
+          "definition": "When something is sudden , it happens very quickly.",
+          "example": "→ He felt a sudden pain in his chest.",
+          "uz": "kutilmagan, tasodifiy"
+        },
+        {
+          "word": "therefore",
+          "transcription": "ˈðɛːfɔː",
+          "type": "adv.",
+          "definition": "Therefore means for this reason.",
+          "example": "→ He is fat. Therefore , he will go on a diet.",
+          "uz": "shu sababli, shuning uchun"
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "words": [
+        {
+          "word": "accept",
+          "transcription": "əkˈsɛpt",
+          "type": "v.",
+          "definition": "To accept something that is offered is to take it.",
+          "example": "→ I accepted the girl’s very nice gift.",
+          "uz": "qabul qilmoq"
+        },
+        {
+          "word": "arrange",
+          "transcription": "əˈreɪn(d)ʒ",
+          "type": "v.",
+          "definition": "To arrange things is to put them in the right place.",
+          "example": "→ Please arrange the bowling pins in order so we can play.",
+          "uz": "joy-joyiga qo'ymoq, tartibga keltirmoq"
+        },
+        {
+          "word": "attend",
+          "transcription": "əˈtɛnd",
+          "type": "v.",
+          "definition": "To attend something is to go to it.",
+          "example": "→ My sister and I attend the same school.",
+          "uz": "bormoq"
+        },
+        {
+          "word": "balance",
+          "transcription": "ˈbal(ə)ns",
+          "type": "v.",
+          "definition": "To balance something is to keep it from falling.",
+          "example": "→ We saw an elephant balance itself on a ball.",
+          "uz": "muvozanat saqlamoq"
+        },
+        {
+          "word": "contrast",
+          "transcription": "kənˈtrɑːst",
+          "type": "n",
+          "definition": "A contrast is the sharp difference between two things.",
+          "example": "→ The contrast between my parents is very noticeable.",
+          "uz": "katta farq"
+        },
+        {
+          "word": "encourage",
+          "transcription": "ɪnˈkʌrɪdʒ",
+          "type": "v.",
+          "definition": "To encourage someone is to make them want to do something.",
+          "example": "→ My football coach will encourage us when we are losing.",
+          "uz": "ruhlantirmoq, ruhini ko'tarmoq"
+        },
+        {
+          "word": "familiar",
+          "transcription": "fəˈmɪlɪə",
+          "type": "adj.",
+          "definition": "If someone or something is familiar to you, you know them well.",
+          "example": "→ The two friends were very familiar with each other.",
+          "uz": "tanish, qadrdon"
+        },
+        {
+          "word": "grab",
+          "transcription": "ɡrab",
+          "type": "v.",
+          "definition": "To grab is to take a hold of someone or something suddenly.",
+          "example": "→ I grabbed a pear from the tree.",
+          "uz": "uzmoq, olmoq"
+        },
+        {
+          "word": "hang",
+          "transcription": "haŋ",
+          "type": "v.",
+          "definition": "To hang something is to keep it above the ground.",
+          "example": "→ I drew a picture of my family, and my mother hung it on the wall.",
+          "uz": "osmoq, ilmoq"
+        },
+        {
+          "word": "huge",
+          "transcription": "hjuːdʒ",
+          "type": "adj.",
+          "definition": "If something is huge , it is very big.",
+          "example": "→ At work, my father drives a huge truck.",
+          "uz": "katta, ulkan"
+        },
+        {
+          "word": "necessary",
+          "transcription": "ˈnɛsəs(ə)ri",
+          "type": "adj.",
+          "definition": "If something is necessary , you must do it.",
+          "example": "→ It is necessary to have a passport when you travel to a foreign country.",
+          "uz": "shart, zarur"
+        },
+        {
+          "word": "pattern",
+          "transcription": "ˈpat(ə)n",
+          "type": "n.",
+          "definition": "A pattern is a way in which something is done or organized.",
+          "example": "→ My pattern of brushing my teeth is the same as most people’s.",
+          "uz": "uslub, yo'nalish, yo'l"
+        },
+        {
+          "word": "propose",
+          "transcription": "prəˈpəʊz",
+          "type": "v.",
+          "definition": "To propose something is to say that it should be done.",
+          "example": "→ Santa Claus proposed that I try to be a good boy all year.",
+          "uz": "taklif qilmoq"
+        },
+        {
+          "word": "purpose",
+          "transcription": "ˈpəːpəs",
+          "type": "n.",
+          "definition": "A purpose is the reason that you do something.",
+          "example": "→ The purpose of exercising is to get into shape.",
+          "uz": "maqsad"
+        },
+        {
+          "word": "release",
+          "transcription": "rɪˈliːs",
+          "type": "v.",
+          "definition": "To release something is to stop holding it.",
+          "example": "→ She released the bird from her hands.",
+          "uz": "qo'yib yubormoq, ozod qilmoq"
+        },
+        {
+          "word": "require",
+          "transcription": "rɪˈkwʌɪə",
+          "type": "v.",
+          "definition": "To require something is to say that it is necessary.",
+          "example": "→ We require teachers to have a university degree.",
+          "uz": "talab qilinmoq, talab qilmoq"
+        },
+        {
+          "word": "single",
+          "transcription": "ˈsɪŋɡ(ə)l",
+          "type": "adj.",
+          "definition": "If something is single , then there is only one.",
+          "example": "→ I have a single key in my hand.",
+          "uz": "bitta, bir dona"
+        },
+        {
+          "word": "success",
+          "transcription": "səkˈsɛs",
+          "type": "n.",
+          "definition": "Success is doing something well that you choose to do.",
+          "example": "→ My daughter was a big success at school.",
+          "uz": "muvaffaqiyat, yutuq"
+        },
+        {
+          "word": "tear",
+          "transcription": "tɪə",
+          "type": "v.",
+          "definition": "To tear something means to pull it apart.",
+          "example": "→ It is easy to tear paper.",
+          "uz": "yirtmoq"
+        },
+        {
+          "word": "theory",
+          "transcription": "ˈθɪəri",
+          "type": "n.",
+          "definition": "A theory is an idea about how something works.",
+          "example": "→ We talked about Einstein’s theory of relativity in class.",
+          "uz": "nazariya"
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "words": [
+        {
+          "word": "against",
+          "transcription": "əˈɡeɪnst",
+          "type": "prep.",
+          "definition": "To be against something is to be touching it or opposed to it.",
+          "example": "→ They both leaned against the wall.",
+          "uz": "ro'baro, qarama-qarshi yo'nalishda"
+        },
+        {
+          "word": "beach",
+          "transcription": "biːtʃ",
+          "type": "n.",
+          "definition": "The beach is a sandy or rocky place by the ocean.",
+          "example": "→ The little girl built a sandcastle on the beach .",
+          "uz": "sohil, plyaj"
+        },
+        {
+          "word": "damage",
+          "transcription": "ˈdamɪdʒ",
+          "type": "v.",
+          "definition": "To damage something is to break it.",
+          "example": "→ The car was damaged in the accident.",
+          "uz": "shikastlamoq"
+        },
+        {
+          "word": "discover",
+          "transcription": "dɪˈskʌvə",
+          "type": "v.",
+          "definition": "To discover something is to find it for the first time.",
+          "example": "→ I discovered some new information in this book!",
+          "uz": "topmoq, kashf qilmoq"
+        },
+        {
+          "word": "emotion",
+          "transcription": "ɪˈməʊʃ(ə)n",
+          "type": "n.",
+          "definition": "An emotion is how you feel.",
+          "example": "→ Anger is a common emotion that we all feel.",
+          "uz": "emotsiya, ruhiy kechinma"
+        },
+        {
+          "word": "fix",
+          "transcription": "fɪks",
+          "type": "v.",
+          "definition": "To fix something is to make it work.",
+          "example": "→ My dad has many tools to help him fix broken things.",
+          "uz": "tuzatmoq, ta'mirlamoq, hal etmoq"
+        },
+        {
+          "word": "frank",
+          "transcription": "fraŋk",
+          "type": "adj.",
+          "definition": "If you are frank , you are being very honest.",
+          "example": "→ The teacher had a frank discussion with her students.",
+          "uz": "ochiq, samiymiy"
+        },
+        {
+          "word": "identify",
+          "transcription": "ʌɪˈdɛntɪfʌɪ",
+          "type": "v.",
+          "definition": "To identify something is to be able to name it.",
+          "example": "→ I used the file to identify his name.",
+          "uz": "tanib bilmoq"
+        },
+        {
+          "word": "island",
+          "transcription": "ˈʌɪlənd",
+          "type": "n.",
+          "definition": "An island is land in the middle of water.",
+          "example": "→ Japan is a group of islands .",
+          "uz": "orol"
+        },
+        {
+          "word": "ocean",
+          "transcription": "ˈəʊʃ(ə)n",
+          "type": "n.",
+          "definition": "The ocean is all of the salt water that surrounds land.",
+          "example": "→ The ocean can make powerful waves.",
+          "uz": "ocean, ummon"
+        },
+        {
+          "word": "perhaps",
+          "transcription": "pəˈhaps",
+          "type": "adv.",
+          "definition": "Perhaps is used when you say that something could happen.",
+          "example": "→ Perhaps I will eat an apple for lunch.",
+          "uz": "ehtimol, balki"
+        },
+        {
+          "word": "pleasant",
+          "transcription": "ˈplɛz(ə)nt",
+          "type": "adj.",
+          "definition": "If something is pleasant , you enjoy it.",
+          "example": "→ The character had a pleasant look on its face.",
+          "uz": "yoqimli"
+        },
+        {
+          "word": "prevent",
+          "transcription": "prɪˈvɛnt",
+          "type": "v.",
+          "definition": "To prevent something is to stop it from happening.",
+          "example": "→ The handcuffs prevented me from moving my hands.",
+          "uz": "to'sqinlik qilmoq"
+        },
+        {
+          "word": "rock",
+          "transcription": "rɒk",
+          "type": "n.",
+          "definition": "A rock is a hard thing in the dirt.",
+          "example": "→ I stacked rocks on top of one another.",
+          "uz": "tosh"
+        },
+        {
+          "word": "save",
+          "transcription": "seɪv",
+          "type": "v.",
+          "definition": "To save something is to keep it from being hurt.",
+          "example": "→ I want to help save the world.",
+          "uz": "asramoq, saqlamoq"
+        },
+        {
+          "word": "step",
+          "transcription": "stɛp",
+          "type": "v.",
+          "definition": "To step is to walk.",
+          "example": "→ Be careful where you step .",
+          "uz": "yurmoq, qadam tashlamoq"
+        },
+        {
+          "word": "still",
+          "transcription": "stɪl",
+          "type": "adv.",
+          "definition": "Still is used when you say that a situation keeps going on.",
+          "example": "→ They are still waiting in line to get tickets.",
+          "uz": "hali ham, haligacha"
+        },
+        {
+          "word": "taste",
+          "transcription": "teɪst",
+          "type": "n.",
+          "definition": "A taste is the flavor something makes in your mouth.",
+          "example": "→ The taste of the fruit was sweet.",
+          "uz": "ta'm, maza"
+        },
+        {
+          "word": "throw",
+          "transcription": "θrəʊ",
+          "type": "v.",
+          "definition": "To throw something is to use your hand to make it go through the air.",
+          "example": "→ The pitcher can throw the baseball very fast.",
+          "uz": "irg'itmoq, uloqtirmoq"
+        },
+        {
+          "word": "wave",
+          "transcription": "weɪv",
+          "type": "n.",
+          "definition": "A wave is a line of water that moves higher than the rest of the water.",
+          "example": "→ The water was filled with large blue waves .",
+          "uz": "to'lqin, mavj"
+        }
+      ]
+    },
+    {
+      "unit": 10,
+      "words": [
+        {
+          "word": "benefit",
+          "transcription": "ˈbɛnɪfɪt",
+          "type": "n.",
+          "definition": "A benefit is a good thing.",
+          "example": "→ Being able to fly is a good benefit to birds.",
+          "uz": "foyda, ustun jihat"
+        },
+        {
+          "word": "certain",
+          "transcription": "ˈsəːt(ə)n",
+          "type": "adj.",
+          "definition": "If you are certain about something, you know it is true.",
+          "example": "→ I am certain that zebras have stripes.",
+          "uz": "ishonchi komil"
+        },
+        {
+          "word": "chance",
+          "transcription": "tʃɑːns",
+          "type": "n.",
+          "definition": "A chance is an opportunity to do something.",
+          "example": "→ I had a chance to see the Roman Coliseum last summer.",
+          "uz": "imkoniyat, shans"
+        },
+        {
+          "word": "effect",
+          "transcription": "ɪˈfɛkt",
+          "type": "n.",
+          "definition": "An effect is a change made by something else.",
+          "example": "→ The medicine had a good effect on the boy.",
+          "uz": "ta'sir, samara"
+        },
+        {
+          "word": "essential",
+          "transcription": "ɪˈsɛnʃ(ə)l",
+          "type": "adj.",
+          "definition": "If something is essential , it is very important and necessary.",
+          "example": "→ It is essential to have oxygen when you scuba dive.",
+          "uz": "juda muhim, zarur(iy)"
+        },
+        {
+          "word": "far",
+          "transcription": "fɑ:r",
+          "type": "adj.",
+          "definition": "If something is far , it is not close.",
+          "example": "→ It’s far going from the east coast to the west coast of America.",
+          "uz": "uzoq, olis"
+        },
+        {
+          "word": "focus",
+          "transcription": "ˈfəʊkəs",
+          "type": "v.",
+          "definition": "To focus on something is to think about it and pay attention to it.",
+          "example": "→ My mom always helps me to focus on my school work.",
+          "uz": "diqqatini qaratmoq"
+        },
+        {
+          "word": "function",
+          "transcription": "ˈfʌŋ(k)ʃ(ə)n",
+          "type": "n.",
+          "definition": "The function of something is what it does.",
+          "example": "→ The function of a flashlight is to help you see in the dark.",
+          "uz": "funksiya, vazifa"
+        },
+        {
+          "word": "grass",
+          "transcription": "ɡrɑːs",
+          "type": "n.",
+          "definition": "Grass is the green leaves that cover the ground.",
+          "example": "→ The grass looked so soft and green.",
+          "uz": "maysa, o't"
+        },
+        {
+          "word": "guard",
+          "transcription": "ɡɑːd",
+          "type": "v.",
+          "definition": "To guard something is to take care of it.",
+          "example": "→ The police officer will guard us from any harm.",
+          "uz": "qo'riqlamoq"
+        },
+        {
+          "word": "image",
+          "transcription": "ˈɪmɪdʒ",
+          "type": "v.",
+          "definition": "The image of something is a picture of it.",
+          "example": "→ The image of her eye was very clear.",
+          "uz": "rasm, ko'rinish"
+        },
+        {
+          "word": "immediate",
+          "transcription": "iˈmiːdiət",
+          "type": "adj.",
+          "definition": "If something is immediate , it happens quickly.",
+          "example": "→ An immediate response came from the pizza place.",
+          "uz": "tezkor"
+        },
+        {
+          "word": "primary",
+          "transcription": "ˈprʌɪm(ə)ri",
+          "type": "adj.",
+          "definition": "If something is primary , it is the most important thing.",
+          "example": "→ His primary thoughts are about money.",
+          "uz": "asosiy, birinchi darajali"
+        },
+        {
+          "word": "proud",
+          "transcription": "praʊd",
+          "type": "adj.",
+          "definition": "If someone feels proud , they are happy about what they have done.",
+          "example": "→ She is proud of the picture she drew of her house.",
+          "uz": "faxrlangan"
+        },
+        {
+          "word": "remain",
+          "transcription": "rɪˈmeɪn",
+          "type": "v.",
+          "definition": "To remain somewhere is to stay there.",
+          "example": "→ My sister had to remain home since she was sick.",
+          "uz": "qolmoq"
+        },
+        {
+          "word": "rest",
+          "transcription": "rɛst",
+          "type": "v.",
+          "definition": "To rest is to stop being active while the body gets back its strength.",
+          "example": "→ I rested on the couch after work.",
+          "uz": "dam olmoq"
+        },
+        {
+          "word": "separate",
+          "transcription": "ˈsepəreit",
+          "type": "v.",
+          "definition": "If two things are separate , they are not together.",
+          "example": "→ New York and Los Angeles are in two separate parts of America.",
+          "uz": "alohida, ajralgan, bo'lak"
+        },
+        {
+          "word": "site",
+          "transcription": "saɪt",
+          "type": "n.",
+          "definition": "A site is a place.",
+          "example": "→ We found the perfect site for our picnic.",
+          "uz": "joy"
+        },
+        {
+          "word": "tail",
+          "transcription": "teɪl",
+          "type": "n.",
+          "definition": "A tail is a part of an animal’s body, sticking out from its rear or back.",
+          "example": "→ Our dog wags its tail when it’s happy.",
+          "uz": "dum"
+        },
+        {
+          "word": "trouble",
+          "transcription": "ˈtrʌbəl",
+          "type": "n.",
+          "definition": "Trouble is a problem ora difficulty.",
+          "example": "→ I have trouble working with my boss.",
+          "uz": "muammo, qiyinchilik"
+        }
+      ]
+    },
+    {
+      "unit": 11,
+      "words": [
+        {
+          "word": "anymore",
+          "transcription": "ēnimɔ:r",
+          "type": "adv.",
+          "definition": "Anymore means any longer.",
+          "example": "→ Her old pants don’t fit her anymore .",
+          "uz": "ortiq, boshqa"
+        },
+        {
+          "word": "asleep",
+          "transcription": "əˈsliːp",
+          "type": "adj.",
+          "definition": "When a person is asleep , they are not awake.",
+          "example": "→ The baby has been asleep for hours.",
+          "uz": "uxlayotgan, uyquda"
+        },
+        {
+          "word": "berry",
+          "transcription": "ˈbɛrɪ",
+          "type": "n.",
+          "definition": "A berry is a small round fruit that grows on certain plants and trees.",
+          "example": "→ The berry looked delicious.",
+          "uz": "malina"
+        },
+        {
+          "word": "collect",
+          "transcription": "kəˈlɛkt",
+          "type": "v.",
+          "definition": "To collect things is to group them together all in one place.",
+          "example": "→ I collected shells when I was younger.",
+          "uz": "to'plamoq, yig'moq"
+        },
+        {
+          "word": "compete",
+          "transcription": "kəmˈpiːt",
+          "type": "v.",
+          "definition": "To compete is to try to be better than someone.",
+          "example": "→ He will compete with very good athletes.",
+          "uz": "musobaqalashmoq"
+        },
+        {
+          "word": "conversation",
+          "transcription": "kɒnvəˈseɪʃ(ə)n",
+          "type": "n.",
+          "definition": "A conversation is a talk between people.",
+          "example": "→ There were two conversations going on at once.",
+          "uz": "suhbat, muloqot"
+        },
+        {
+          "word": "creature",
+          "transcription": "ˈkriːtʃə",
+          "type": "n.",
+          "definition": "A creature is any living thing.",
+          "example": "→ The creature we saw today was either a dolphin or a porpoise.",
+          "uz": "jonivor, tirik mavjudod"
+        },
+        {
+          "word": "decision",
+          "transcription": "dɪˈsɪʒ(ə)n",
+          "type": "n.",
+          "definition": "A decision is a choice.",
+          "example": "→ He made the wrong decision .",
+          "uz": "qaror"
+        },
+        {
+          "word": "either",
+          "transcription": "ˈiːðə",
+          "type": "conj.",
+          "definition": "Either is used with “or” to say there are two or more possibilities.",
+          "example": "→ You can choose to be either white or black when you play chess.",
+          "uz": "ikkisidan biri"
+        },
+        {
+          "word": "forest",
+          "transcription": "ˈfɒrɪst",
+          "type": "n.",
+          "definition": "A forest is a place with lots of trees and animals.",
+          "example": "→ I love to go walking in the forest .",
+          "uz": "o'rmon"
+        },
+        {
+          "word": "ground",
+          "transcription": "ɡraʊnd",
+          "type": "n.",
+          "definition": "The ground is the top part of the Earth that we walk on.",
+          "example": "→ The ground under our feet was dry and brown.",
+          "uz": "yer"
+        },
+        {
+          "word": "introduce",
+          "transcription": "intrəˈdjuːs",
+          "type": "v.",
+          "definition": "To introduce someone or something is to say who they are.",
+          "example": "→ I introduced myself to our newest co-worker today.",
+          "uz": "tanishtirmoq"
+        },
+        {
+          "word": "marry",
+          "transcription": "ˈmari",
+          "type": "v.",
+          "definition": "To marry is to legally become husband and wife.",
+          "example": "→ Rose and Henry were married , and they lived happily.",
+          "uz": "turmush qurmoq"
+        },
+        {
+          "word": "prepare",
+          "transcription": "prɪˈpɛə",
+          "type": "v.",
+          "definition": "To prepare is to get ready for something.",
+          "example": "→ I prepared my speech to the class.",
+          "uz": "tayyorlanmoq, tayyorlamoq"
+        },
+        {
+          "word": "sail",
+          "transcription": "seɪl",
+          "type": "v.",
+          "definition": "To sail is to move a boat on the water.",
+          "example": "→ I love to sail my boat on the lake.",
+          "uz": "qayiqda suzmoq, suzib ketmoq"
+        },
+        {
+          "word": "serious",
+          "transcription": "ˈsɪərɪəs",
+          "type": "adj.",
+          "definition": "When something is serious , it is bad or unsafe.",
+          "example": "→ The accident was very serious .",
+          "uz": "jiddiy, og'ir"
+        },
+        {
+          "word": "spend",
+          "transcription": "spɛnd",
+          "type": "v.",
+          "definition": "To spend is to use time doing something or being somewhere.",
+          "example": "→ I like to spend my free time fishing.",
+          "uz": "o'tkazmoq"
+        },
+        {
+          "word": "strange",
+          "transcription": "streɪn(d)ʒ",
+          "type": "adj.",
+          "definition": "When something is strange , it is not normal.",
+          "example": "→ Joe had a strange look on his face after he saw what happened.",
+          "uz": "noodatiy, g'alati"
+        },
+        {
+          "word": "truth",
+          "transcription": "truːθ",
+          "type": "n.",
+          "definition": "The truth is a fact or something that is right.",
+          "example": "→ He was telling the truth about seeing a large green snake.",
+          "uz": "haqiqat"
+        },
+        {
+          "word": "wake",
+          "transcription": "weɪk",
+          "type": "v.",
+          "definition": "To wake is to not be sleeping anymore.",
+          "example": "→ He is always full of energy when he wakes in the morning.",
+          "uz": "uyg'onmoq"
+        }
+      ]
+    },
+    {
+      "unit": 12,
+      "words": [
+        {
+          "word": "alone",
+          "transcription": "əˈləʊn",
+          "type": "adj.",
+          "definition": "If someone is alone , they are not with another person.",
+          "example": "→ The boy wanted to be alone to think.",
+          "uz": "yolg'iz"
+        },
+        {
+          "word": "apartment",
+          "transcription": "əˈpaːtmənt",
+          "type": "n.",
+          "definition": "An apartment is a set of rooms in a building where people live.",
+          "example": "→ She has a nice apartment in the city.",
+          "uz": "kvartira"
+        },
+        {
+          "word": "article",
+          "transcription": "ˈaːtikl",
+          "type": "n.",
+          "definition": "An article is a story in a newspaper or magazine.",
+          "example": "→ Did you read the article in the newspaper about the soccer game?",
+          "uz": "maqola"
+        },
+        {
+          "word": "artist",
+          "transcription": "ˈɑːtɪst",
+          "type": "n.",
+          "definition": "An artist is a person who paints, draws, or makes sculptures.",
+          "example": "→ He went to Paris to become an artist .",
+          "uz": "rassom"
+        },
+        {
+          "word": "attitude",
+          "transcription": "ˈӕtitjuːd",
+          "type": "n.",
+          "definition": "Someone’s attitude is the way they feel and think.",
+          "example": "→ John has a bad attitude . He’s always angry.",
+          "uz": "munosabat, muomala"
+        },
+        {
+          "word": "compare",
+          "transcription": "kəmˈpɛː",
+          "type": "v.",
+          "definition": "To compare means to say how two things are the same and different.",
+          "example": "→ If you compare cats and dogs, you’ll see that they’re both good pets.",
+          "uz": "taqqoslamoq, solishtirmoq"
+        },
+        {
+          "word": "judge",
+          "transcription": "dʒʌdʒ",
+          "type": "v.",
+          "definition": "To judge something is to say if it is good or bad.",
+          "example": "→ The boy was going to judge how his mother’s turkey tasted.",
+          "uz": "baho bermoq"
+        },
+        {
+          "word": "magazine",
+          "transcription": "maɡəˈziːn",
+          "type": "n.",
+          "definition": "A magazine is a regular publication with news, stories, and articles.",
+          "example": "→ She likes to read fashion magazines .",
+          "uz": "jurnal"
+        },
+        {
+          "word": "material",
+          "transcription": "məˈtɪərɪəl",
+          "type": "n.",
+          "definition": "A material is what is used to make something.",
+          "example": "→ Brick is a good material for building houses.",
+          "uz": "material, xom-ashyo"
+        },
+        {
+          "word": "meal",
+          "transcription": "miːl",
+          "type": "n.",
+          "definition": "A meal is a time when food is eaten like breakfast, lunch, or dinner.",
+          "example": "→ Breakfast is my favorite meal because I enjoy breakfast foods.",
+          "uz": "ovqatlanish payti, taom"
+        },
+        {
+          "word": "method",
+          "transcription": "ˈmɛθəd",
+          "type": "n.",
+          "definition": "A method is the way to do something.",
+          "example": "→ One method to remember things is to tie a string around your finger.",
+          "uz": "metod, usul"
+        },
+        {
+          "word": "neighbor",
+          "transcription": "ˈneɪ bər",
+          "type": "n.",
+          "definition": "A neighbor is a person who lives near you.",
+          "example": "→ I like my neighbor because he’s very friendly.",
+          "uz": "qo'shni"
+        },
+        {
+          "word": "professional",
+          "transcription": "prəˈfɛʃ(ə)n(ə)l",
+          "type": "adj.",
+          "definition": "If something is professional , it deals with work that uses special skills.",
+          "example": "→ If you want to be a pilot, you must have professional training.",
+          "uz": "kasbiy, professional"
+        },
+        {
+          "word": "profit",
+          "transcription": "ˈprɒfɪt",
+          "type": "n.",
+          "definition": "A profit is the extra money you make when you sell something.",
+          "example": "→ I made a small profit from selling my old clothes.",
+          "uz": "foyda"
+        },
+        {
+          "word": "quality",
+          "transcription": "ˈkwɒlɪti",
+          "type": "n.",
+          "definition": "The quality of something is how good it is.",
+          "example": "→ The quality of his car is very good.",
+          "uz": "sifat"
+        },
+        {
+          "word": "shape",
+          "transcription": "ʃeɪp",
+          "type": "n.",
+          "definition": "A shape is a simple form like a square or circle.",
+          "example": "→ The triangle is my favorite shape .",
+          "uz": "shakl"
+        },
+        {
+          "word": "space",
+          "transcription": "speɪs",
+          "type": "n.",
+          "definition": "A space is an empty area.",
+          "example": "→ I don’t have much space for things in my small house.",
+          "uz": "bo'sh joy"
+        },
+        {
+          "word": "stair",
+          "transcription": "stɛː",
+          "type": "n.",
+          "definition": "Stair s are the things that are used to go up in a building.",
+          "example": "→ You can take the stairs to the second floor.",
+          "uz": "zina, pillapoya"
+        },
+        {
+          "word": "symbol",
+          "transcription": "ˈsɪmbəl",
+          "type": "n.",
+          "definition": "A symbol is a thing that stands for something else.",
+          "example": "→ This symbol tells us that we cannot smoke in this area.",
+          "uz": "ramz, belgi"
+        },
+        {
+          "word": "thin",
+          "transcription": "θɪn",
+          "type": "adj.",
+          "definition": "If someone or some thin g is thin, they are not fat.",
+          "example": "→ The man was thin because he didn’t eat much.",
+          "uz": "oriq, ozg'in"
+        }
+      ]
+    },
+    {
+      "unit": 13,
+      "words": [
+        {
+          "word": "blood",
+          "transcription": "blʌd",
+          "type": "n.",
+          "definition": "Blood is the red liquid in your body.",
+          "example": "→ I cut my finger and got blood on my shirt.",
+          "uz": "qon"
+        },
+        {
+          "word": "burn",
+          "transcription": "bəːn",
+          "type": "v.",
+          "definition": "To burn something is to set it on fire.",
+          "example": "→ I burned some wood in the camp fire.",
+          "uz": "olovda yoqmoq"
+        },
+        {
+          "word": "cell",
+          "transcription": "sɛl",
+          "type": "n.",
+          "definition": "A cell is a small room where a person is locked in.",
+          "example": "→ The jail cell was very small.",
+          "uz": "kamera (turmada)"
+        },
+        {
+          "word": "contain",
+          "transcription": "kənˈteɪn",
+          "type": "v.",
+          "definition": "To contain something is to have it inside.",
+          "example": "→ The mailbox contained a letter.",
+          "uz": "o'z ichiga olmoq"
+        },
+        {
+          "word": "correct",
+          "transcription": "kəˈrɛkt",
+          "type": "adj.",
+          "definition": "To be correct is to be right.",
+          "example": "→ All of my answers on the test were correct .",
+          "uz": "to'g'ri, bexato"
+        },
+        {
+          "word": "crop",
+          "transcription": "krɒp",
+          "type": "n.",
+          "definition": "A crop is food that a farmer grows.",
+          "example": "→ Wheat is a crop that is made into bread.",
+          "uz": "hosil, o'rim"
+        },
+        {
+          "word": "demand",
+          "transcription": "dɪˈmɑːnd",
+          "type": "v.",
+          "definition": "To demand something is to say strongly that you want it.",
+          "example": "→ The workers demanded to be paid more money.",
+          "uz": "talab qilmoq"
+        },
+        {
+          "word": "equal",
+          "transcription": "ˈiːkw(ə)l",
+          "type": "adj.",
+          "definition": "To be equal is to be the same.",
+          "example": "→ Both students are equal in age.",
+          "uz": "teng, barobar"
+        },
+        {
+          "word": "feed",
+          "transcription": "fiːd",
+          "type": "v.",
+          "definition": "To feed is to give food.",
+          "example": "→ Mother feeds my baby brother everyday.",
+          "uz": "ovqatlantirmoq"
+        },
+        {
+          "word": "hole",
+          "transcription": "həʊl",
+          "type": "n.",
+          "definition": "A hole is an opening in something.",
+          "example": "→ The man was going to jump into the hole in the ice.",
+          "uz": "teshik, chuqurcha"
+        },
+        {
+          "word": "increase",
+          "transcription": "ˈɪŋkriːs",
+          "type": "v.",
+          "definition": "To increase something is to make it larger or more.",
+          "example": "→ They’ve increased the price of gas by 15 cents!",
+          "uz": "oshirmoq, ko'tarmoq"
+        },
+        {
+          "word": "lord",
+          "transcription": "lɔːd",
+          "type": "n.",
+          "definition": "Long ago, a lord was a man in charge of a town.",
+          "example": "→ The lord of the town was not kind.",
+          "uz": "lord"
+        },
+        {
+          "word": "owe",
+          "transcription": "əʊ",
+          "type": "v.",
+          "definition": "To owe is to have to pay or give back something received from another.",
+          "example": "→ I owed him twenty dollars, so I paid him back.",
+          "uz": "qarz bo'lmoq"
+        },
+        {
+          "word": "position",
+          "transcription": "pəˈzɪʃ(ə)n",
+          "type": "n.",
+          "definition": "A position is the way something is placed.",
+          "example": "→ How can you sit in that position ?",
+          "uz": "pozitsiya, holat"
+        },
+        {
+          "word": "raise",
+          "transcription": "reɪz",
+          "type": "v.",
+          "definition": "To raise something is to lift it up.",
+          "example": "→ We had to work together to raise the last piece.",
+          "uz": "ko'tarmoq"
+        },
+        {
+          "word": "responsible",
+          "transcription": "rɪˈspɒnsɪb(ə)l",
+          "type": "adj.",
+          "definition": "If a person is responsible , they do the right things.",
+          "example": "→ I try to be responsible and save money.",
+          "uz": "aqlli, mas'uliyatli"
+        },
+        {
+          "word": "sight",
+          "transcription": "sʌɪt",
+          "type": "n.",
+          "definition": "A sight is something interesting to see.",
+          "example": "→ I saw the pyramids of Egypt. What a sight !",
+          "uz": "manzara"
+        },
+        {
+          "word": "spot",
+          "transcription": "spɒt",
+          "type": "n.",
+          "definition": "A spot is a place where something happens.",
+          "example": "→ The kitchen is a good spot to eat meals.",
+          "uz": "joy, makon"
+        },
+        {
+          "word": "structure",
+          "transcription": "ˈstrʌktʃə",
+          "type": "n.",
+          "definition": "A structure is a building.",
+          "example": "→ They just built a beautiful new structure downtown.",
+          "uz": "imorat, bino"
+        },
+        {
+          "word": "whole",
+          "transcription": "həʊl",
+          "type": "adj.",
+          "definition": "Whole means all of something.",
+          "example": "→ I ate the whole pie. We don’t have any more.",
+          "uz": "barcha, butun"
+        }
+      ]
+    },
+    {
+      "unit": 14,
+      "words": [
+        {
+          "word": "coach",
+          "transcription": "kəʊtʃ",
+          "type": "n.",
+          "definition": "A coach is a person who teaches sports.",
+          "example": "→ My coach gets very excited during games.",
+          "uz": "murabbiy, trener"
+        },
+        {
+          "word": "control",
+          "transcription": "kənˈtrəʊl",
+          "type": "v.",
+          "definition": "To control something is to make it do what you want.",
+          "example": "→ To control the TV, just push the buttons.",
+          "uz": "nazorat qilmoq, boshqarmoq"
+        },
+        {
+          "word": "description",
+          "transcription": "dɪˈskrɪpʃ(ə)n",
+          "type": "n.",
+          "definition": "A description of someone or something says what they are like.",
+          "example": "→ I gave a description of the man with the gun and hat to the police.",
+          "uz": "tavsiv, ta'rif"
+        },
+        {
+          "word": "direct",
+          "transcription": "dɪˈrɛkt",
+          "type": "adj.",
+          "definition": "If something is direct , it goes straight between two places.",
+          "example": "→ The green path is a direct route to my house.",
+          "uz": "to'g'ridan-to'g'ri"
+        },
+        {
+          "word": "exam",
+          "transcription": "ɪɡˈzam",
+          "type": "n.",
+          "definition": "An exam is a test.",
+          "example": "→ I did some practice questions for the math exam on the board.",
+          "uz": "imtixon"
+        },
+        {
+          "word": "example",
+          "transcription": "ɪɡˈzɑːmp(ə)l",
+          "type": "n.",
+          "definition": "An example of something is a thing that is typical of it.",
+          "example": "→ Cola is an example of a soft drink.",
+          "uz": "misol, namuna"
+        },
+        {
+          "word": "limit",
+          "transcription": "ˈlɪmɪt",
+          "type": "n.",
+          "definition": "A limit is the largest or smallest amount of something that you allow.",
+          "example": "→ My mother put a limit on how much I could use the phone.",
+          "uz": "me'yor"
+        },
+        {
+          "word": "local",
+          "transcription": "ˈləʊk(ə)l",
+          "type": "adj.",
+          "definition": "If something is local , it is nearby.",
+          "example": "→ The local market in my neighborhood sells all the food we need.",
+          "uz": "mahalliy"
+        },
+        {
+          "word": "magical",
+          "transcription": "ˈmadʒɪk(ə)l",
+          "type": "adj.",
+          "definition": "Magical describes a quality that makes someone or something special.",
+          "example": "→ The fireworks made the night sky look so magical .",
+          "uz": "sirli, ajoyib"
+        },
+        {
+          "word": "mail",
+          "transcription": "meɪl",
+          "type": "n.",
+          "definition": "Mail is letters and other things sent to people.",
+          "example": "→ I get a lot of mail because I have friends all over the world.",
+          "uz": "xat, pochta, maktub"
+        },
+        {
+          "word": "novel",
+          "transcription": "ˈnɒv(ə)l",
+          "type": "n.",
+          "definition": "A novel is a book that tells a story.",
+          "example": "→ He wrote a great novel about ancient China.",
+          "uz": "roman"
+        },
+        {
+          "word": "outline",
+          "transcription": "ˈaʊtlʌɪn",
+          "type": "n.",
+          "definition": "An outline is the plan for a story or essay.",
+          "example": "→ Before I wrote my essay, I made an outline .",
+          "uz": "reja"
+        },
+        {
+          "word": "poet",
+          "transcription": "ˈpəʊɪt",
+          "type": "n.",
+          "definition": "A poet is a person who writes poems.",
+          "example": "→ William Shakespeare was one of the greatest poets .",
+          "uz": "shoir"
+        },
+        {
+          "word": "print",
+          "transcription": "prɪnt",
+          "type": "v.",
+          "definition": "To print something is to put it onto paper.",
+          "example": "→ Make sure that you print your name clearly.",
+          "uz": "qog'ozga tushirmoq"
+        },
+        {
+          "word": "scene",
+          "transcription": "siːn",
+          "type": "n.",
+          "definition": "A scene is one part of a book or movie.",
+          "example": "→ A movie is made up of many short pieces or scenes .",
+          "uz": "epizod, sahna"
+        },
+        {
+          "word": "sheet",
+          "transcription": "ʃiːt",
+          "type": "n.",
+          "definition": "A sheet is a thin flat piece of paper.",
+          "example": "→ I only needed a single sheet of paper to do my homework.",
+          "uz": "varoq"
+        },
+        {
+          "word": "silly",
+          "transcription": "ˈsɪli",
+          "type": "adj.",
+          "definition": "If someone or something is silly , they show a lack of thought.",
+          "example": "→ I made a silly mistake of dropping mom’s vase.",
+          "uz": "ahmoqona, be'mani"
+        },
+        {
+          "word": "store",
+          "transcription": "stɔː",
+          "type": "n.",
+          "definition": "A store is a place where you can buy things.",
+          "example": "→ I picked up a few things at the grocery store .",
+          "uz": "do'kon, univermag"
+        },
+        {
+          "word": "suffer",
+          "transcription": "ˈsʌfə",
+          "type": "v.",
+          "definition": "To suffer is to feel pain.",
+          "example": "→ Her headache made her suffer all day.",
+          "uz": "azoblamoq, dard chekmoq"
+        },
+        {
+          "word": "technology",
+          "transcription": "tɛkˈnɒlədʒi",
+          "type": "n.",
+          "definition": "Technology is new things made by using science.",
+          "example": "→ He loves technology such as laptop computers.",
+          "uz": "texnika vositasi"
+        }
+      ]
+    },
+    {
+      "unit": 15,
+      "words": [
+        {
+          "word": "across",
+          "transcription": "əˈkrɒs",
+          "type": "prep.",
+          "definition": "To go across something is to go to the other side of it.",
+          "example": "→ He walked across the board to the other side.",
+          "uz": "narigi tomoniga/-da"
+        },
+        {
+          "word": "breathe",
+          "transcription": "briːð",
+          "type": "v.",
+          "definition": "To breathe means to let air go in and out of your body.",
+          "example": "→ We need strong healthy lungs to help us breathe well.",
+          "uz": "nafas olmoq"
+        },
+        {
+          "word": "characteristic",
+          "transcription": "karəktəˈrɪstɪk",
+          "type": "n.",
+          "definition": "A characteristic is something that shows what a person or a thing is like.",
+          "example": "→ One characteristic of tigers is their black stripes.",
+          "uz": "fazilat, xususiyat"
+        },
+        {
+          "word": "consume",
+          "transcription": "kənˈsjuːm",
+          "type": "v.",
+          "definition": "To consume something means to eat or drink it.",
+          "example": "→ Jack consumed a whole plate of spaghetti.",
+          "uz": "iste'mol qilmoq, yemoq"
+        },
+        {
+          "word": "excite",
+          "transcription": "ɪkˈsʌɪt",
+          "type": "v.",
+          "definition": "To excite someone means to make them happy and interested.",
+          "example": "→ I heard about the school dance on Friday. This excited me.",
+          "uz": "hayajonlantirmoq, hayajonga solmoq"
+        },
+        {
+          "word": "extreme",
+          "transcription": "ɪkˈstriːm",
+          "type": "adj.",
+          "definition": "If something is extreme , it is in a large amount or degree.",
+          "example": "→ His workout was so extreme that he was sweating heavily.",
+          "uz": "keskin, shiddatli"
+        },
+        {
+          "word": "fear",
+          "transcription": "fɪə",
+          "type": "n.",
+          "definition": "Fear is the feeling of being afraid.",
+          "example": "→ I have a great fear of skateboarding.",
+          "uz": "qo'rquv, vahima"
+        },
+        {
+          "word": "fortunate",
+          "transcription": "ˈfɔːtʃ(ə)nət",
+          "type": "adj.",
+          "definition": "If you are fortunate , you are lucky.",
+          "example": "→ I was fortunate to get a seat.",
+          "uz": "omadli"
+        },
+        {
+          "word": "happen",
+          "transcription": "ˈhap(ə)n",
+          "type": "v.",
+          "definition": "If someone happen s to do something, they do it by chance.",
+          "example": "→ I happened to meet some new friends at school today.",
+          "uz": "nasib qilmoq"
+        },
+        {
+          "word": "length",
+          "transcription": "lɛn(t)θ",
+          "type": "n.",
+          "definition": "The length of something is how long it is from one end to the other.",
+          "example": "→ The length of the floor is three meters.",
+          "uz": "uzunlik"
+        },
+        {
+          "word": "mistake",
+          "transcription": "mɪˈsteɪk",
+          "type": "n.",
+          "definition": "A mistake is something you do wrong.",
+          "example": "→ My boss always yells at me when I make a mistake .",
+          "uz": "xato"
+        },
+        {
+          "word": "observe",
+          "transcription": "əbˈzəːv",
+          "type": "v.",
+          "definition": "To observe something is to watch it.",
+          "example": "→ Brian observed the sun rising over the mountains.",
+          "uz": "kuzatmoq, ko'rmoq"
+        },
+        {
+          "word": "opportunity",
+          "transcription": "ɒpəˈtjuːnɪti",
+          "type": "n.",
+          "definition": "An opportunity is a chance to do something.",
+          "example": "→ I had an opportunity to take pictures in the jungle.",
+          "uz": "imkoniyat, imkon"
+        },
+        {
+          "word": "prize",
+          "transcription": "prʌɪz",
+          "type": "n.",
+          "definition": "A prize is something of value that is given to the winner.",
+          "example": "→ I won a prize for getting the best grade on my science test.",
+          "uz": "mukofot, sovrin"
+        },
+        {
+          "word": "race",
+          "transcription": "reɪs",
+          "type": "n.",
+          "definition": "A race is a contest to see who is the fastest.",
+          "example": "→ Paul is a fast runner, so he easily won the race .",
+          "uz": "poyga"
+        },
+        {
+          "word": "realize",
+          "transcription": "ˈrɪəlʌɪz",
+          "type": "v.",
+          "definition": "To realize is to suddenly understand.",
+          "example": "→ After I left my house, I realized that I left the light on.",
+          "uz": "fahmlamoq, anglamoq, to'satdan miyaga kelmoq"
+        },
+        {
+          "word": "respond",
+          "transcription": "rɪˈspɒnd",
+          "type": "v.",
+          "definition": "To respond is to give an answer to what someone else said.",
+          "example": "→ When the teacher asked the question, we all responded .",
+          "uz": "javob qaytarmoq"
+        },
+        {
+          "word": "risk",
+          "transcription": "rɪsk",
+          "type": "n.",
+          "definition": "A risk is a chance of something bad happening.",
+          "example": "→ I took a risk and climbed the snowy mountain.",
+          "uz": "xavfli tavakkal"
+        },
+        {
+          "word": "wonder",
+          "transcription": "ˈwʌndə",
+          "type": "v.",
+          "definition": "To wonder is to ask yourself questions or have a need to know.",
+          "example": "→ The young mother wondered if she’d have a boy or a girl.",
+          "uz": "bilishni xoxlamoq"
+        },
+        {
+          "word": "yet",
+          "transcription": "jɛt",
+          "type": "adv.",
+          "definition": "Yet is used to say something has not happened up to now.",
+          "example": "→ We can’t go out yet ; we’re still eating.",
+          "uz": "hali ham, haligacha"
+        }
+      ]
+    },
+    {
+      "unit": 16,
+      "words": [
+        {
+          "word": "academy",
+          "transcription": "əˈkadəmi",
+          "type": "n.",
+          "definition": "An academy is a special type of school.",
+          "example": "→ There are many courses taught at the academy that I go to.",
+          "uz": "akademiya"
+        },
+        {
+          "word": "ancient",
+          "transcription": "ˈeɪnʃ(ə)nt",
+          "type": "adj.",
+          "definition": "If something is ancient , it is very old.",
+          "example": "→ I want to see the ancient buildings in Rome.",
+          "uz": "qadimiy"
+        },
+        {
+          "word": "board",
+          "transcription": "bɔːd",
+          "type": "n.",
+          "definition": "A board is a flat piece of wood.",
+          "example": "→ The sign was made of a few wooden boards .",
+          "uz": "taxta"
+        },
+        {
+          "word": "century",
+          "transcription": "ˈsɛntʃʊri",
+          "type": "n.",
+          "definition": "A century is one hundred years.",
+          "example": "→ Our company is celebrating a century of business in London.",
+          "uz": "asr (100 yil), 100 yillik"
+        },
+        {
+          "word": "clue",
+          "transcription": "kluː",
+          "type": "n.",
+          "definition": "A clue is a fact or object that helps solve a mystery or crime.",
+          "example": "→ The detective found some clues on the sidewalk.",
+          "uz": "ashyoviy dalil"
+        },
+        {
+          "word": "concert",
+          "transcription": "kənˈsəːt",
+          "type": "n.",
+          "definition": "A concert is an event where you listen to people play music.",
+          "example": "→ I enjoyed the concert last night. The band was very good.",
+          "uz": "konsert"
+        },
+        {
+          "word": "county",
+          "transcription": "ˈkaʊnti",
+          "type": "n.",
+          "definition": "A county is the largest political division of a state in the US.",
+          "example": "→ He wanted to represent the citizens of his county .",
+          "uz": "okrug (aqsh da)"
+        },
+        {
+          "word": "dictionary",
+          "transcription": "ˈdɪkʃ(ə)n(ə)ri",
+          "type": "n.",
+          "definition": "A dictionary is a book that tells you what words mean.",
+          "example": "→ I use the dictionary to learn new words.",
+          "uz": "lug'at"
+        },
+        {
+          "word": "exist",
+          "transcription": "ɪɡˈzɪst",
+          "type": "v.",
+          "definition": "To exist is to be real.",
+          "example": "→ Do you really think that unicorns ever existed ?",
+          "uz": "mavjud bo'lmoq"
+        },
+        {
+          "word": "flat",
+          "transcription": "flat",
+          "type": "adj.",
+          "definition": "Flat describes something that is level and smooth with no curved parts.",
+          "example": "→ My parents bought a new flat screen TV over the weekend.",
+          "uz": "tekis, silliq"
+        },
+        {
+          "word": "gentleman",
+          "transcription": "ˈdʒɛnt(ə)lmən",
+          "type": "n.",
+          "definition": "A gentleman is a nice man.",
+          "example": "→ My grandfather is a kind and helpful gentleman .",
+          "uz": "jentlmen"
+        },
+        {
+          "word": "hidden",
+          "transcription": "ˈhɪdn",
+          "type": "adj.",
+          "definition": "Hidden means to be not easily noticed or too hard to find.",
+          "example": "→ The hidden camera recorded everything in the parking lot.",
+          "uz": "yashirin"
+        },
+        {
+          "word": "maybe",
+          "transcription": "ˈmeɪbi",
+          "type": "adv.",
+          "definition": "Maybe is used to show that something is possible or may be true.",
+          "example": "→ If I focus hard enough, maybe I can come up with the right answer.",
+          "uz": "balki, ehtimol"
+        },
+        {
+          "word": "officer",
+          "transcription": "ˈɒfɪsə",
+          "type": "n.",
+          "definition": "An officer is a leader in the army.",
+          "example": "→ The soldiers followed the orders of the officer .",
+          "uz": "ofitser"
+        },
+        {
+          "word": "original",
+          "transcription": "əˈrɪdʒɪn(ə)l",
+          "type": "adj.",
+          "definition": "If something is original , it is the first one of that thing.",
+          "example": "→ This is the original painting of the Mona Lisa.",
+          "uz": "asl nusxadagi"
+        },
+        {
+          "word": "pound",
+          "transcription": "paʊnd",
+          "type": "v.",
+          "definition": "To pound something is to hit it many times with a lot of force.",
+          "example": "→ He pounded the nail with the hammer.",
+          "uz": "urmoq"
+        },
+        {
+          "word": "process",
+          "transcription": "prəˈsɛs",
+          "type": "n.",
+          "definition": "A process is the steps to take to do something.",
+          "example": "→ Making a cake is a long process .",
+          "uz": "jarayon"
+        },
+        {
+          "word": "publish",
+          "transcription": "ˈpʌblɪʃ",
+          "type": "v.",
+          "definition": "To publish a book is to get it printed and ready to sell.",
+          "example": "→ That company publishes daily newspapers.",
+          "uz": "chop etmoq, nashr qilmoq"
+        },
+        {
+          "word": "theater",
+          "transcription": "ˈθɪətə",
+          "type": "n.",
+          "definition": "A theater is a building where you watch plays, shows, and movies.",
+          "example": "→ We went to the theater to see a play.",
+          "uz": "teatr"
+        },
+        {
+          "word": "wealth",
+          "transcription": "wɛlθ",
+          "type": "n.",
+          "definition": "Wealth is a large amount of money.",
+          "example": "→ One of the most important things to some people is wealth .",
+          "uz": "boylik, mol davlat"
+        }
+      ]
+    },
+    {
+      "unit": 17,
+      "words": [
+        {
+          "word": "appreciate",
+          "transcription": "əˈpriːsɪeɪt",
+          "type": "v.",
+          "definition": "To appreciate something is to understand its good qualities.",
+          "example": "→ I can appreciate the lovely scenery.",
+          "uz": "qadrlamoq"
+        },
+        {
+          "word": "available",
+          "transcription": "əˈveɪləb(ə)l",
+          "type": "adj.",
+          "definition": "If something is available , it means you can get it.",
+          "example": "→ There were many seats available in the room.",
+          "uz": "mavjud, bor, bo'sh"
+        },
+        {
+          "word": "beat",
+          "transcription": "biːt",
+          "type": "v.",
+          "definition": "To beat someone means to do better than they do.",
+          "example": "→ I managed to beat everyone in the race.",
+          "uz": "yengmoq, yengib chiqmoq"
+        },
+        {
+          "word": "bright",
+          "transcription": "brʌɪt",
+          "type": "adj.",
+          "definition": "If something is bright , it shows a lot of light.",
+          "example": "→ The bright light from the explosion hurt my eyes.",
+          "uz": "yorqin"
+        },
+        {
+          "word": "celebrate",
+          "transcription": "ˈsɛlɪbreɪt",
+          "type": "v.",
+          "definition": "To celebrate is to do something to show that an event is special.",
+          "example": "→ We all celebrated when we heard the great news.",
+          "uz": "nishonlamoq"
+        },
+        {
+          "word": "determine",
+          "transcription": "dɪˈtəːmɪn",
+          "type": "v.",
+          "definition": "To determine means to choose or make a decision.",
+          "example": "→ He tried to determine which one to eat first.",
+          "uz": "tanlamoq, qaror qilmoq"
+        },
+        {
+          "word": "disappear",
+          "transcription": "dɪsəˈpɪə",
+          "type": "v.",
+          "definition": "To disappear means to go away or not be seen.",
+          "example": "→ The top of the building is disappearing in the clouds.",
+          "uz": "ko'rinmay ketmoq, nari ketmoq"
+        },
+        {
+          "word": "else",
+          "transcription": "ɛls",
+          "type": "adj.",
+          "definition": "If you talk about something else , you talk about something different.",
+          "example": "→ I wanted a bike for my birthday, but I got something else .",
+          "uz": "boshqa, o'zga"
+        },
+        {
+          "word": "fair",
+          "transcription": "fɛː",
+          "type": "adj.",
+          "definition": "Fair describes treating someone in a way that is reasonable or right.",
+          "example": "→ He sold me his car for a fair price.",
+          "uz": "xolis, adolatli, halol"
+        },
+        {
+          "word": "flow",
+          "transcription": "fləʊ",
+          "type": "v.",
+          "definition": "To flow is to move easily and continuously in one direction.",
+          "example": "→ The water flowed over the rocks and into the lake.",
+          "uz": "oqmoq"
+        },
+        {
+          "word": "forward",
+          "transcription": "ˈfɔːwəd",
+          "type": "adv.",
+          "definition": "If you move forward , you move in the direction in front of you.",
+          "example": "→ When he saw his mother, the baby crawled forward to her.",
+          "uz": "oldinga"
+        },
+        {
+          "word": "hill",
+          "transcription": "hɪl",
+          "type": "n.",
+          "definition": "A hill is a round area of land. It is higher than the land around it.",
+          "example": "→ The sun was rising above the green hills .",
+          "uz": "tepalik, balandlik"
+        },
+        {
+          "word": "level",
+          "transcription": "ˈlɛv(ə)l",
+          "type": "n.",
+          "definition": "A level is a point on a scale that measures something.",
+          "example": "→ Please check the level of the temperature.",
+          "uz": "daraja"
+        },
+        {
+          "word": "lone",
+          "transcription": "ləʊn",
+          "type": "adj.",
+          "definition": "If someone or something is lone , they are the only one of that kind.",
+          "example": "→ A lone man walked along the street.",
+          "uz": "yakka, yolg'iz"
+        },
+        {
+          "word": "puddle",
+          "transcription": "ˈpʌd(ə)l",
+          "type": "n.",
+          "definition": "A puddle is a pool of liquid on the ground.",
+          "example": "→ When the ice melted, it formed a puddle .",
+          "uz": "ko'lmak"
+        },
+        {
+          "word": "response",
+          "transcription": "rɪˈspɒns",
+          "type": "n.",
+          "definition": "A response is the answer to a question.",
+          "example": "→ He asked if I was sad. My response was “No.”",
+          "uz": "javob"
+        },
+        {
+          "word": "season",
+          "transcription": "ˈsiːz(ə)n",
+          "type": "n.",
+          "definition": "A season is a time of the year: spring, summer, fall or winter.",
+          "example": "→ Fall is a warm season , while winter is very cold.",
+          "uz": "fasl, mavsum"
+        },
+        {
+          "word": "solution",
+          "transcription": "səˈluːʃ(ə)n",
+          "type": "n.",
+          "definition": "A solution is a way to solve a problem.",
+          "example": "→ There are many problems. We need solutions !",
+          "uz": "yechim, javob"
+        },
+        {
+          "word": "waste",
+          "transcription": "weɪst",
+          "type": "v.",
+          "definition": "To waste means to carelessly use something all up.",
+          "example": "→ Turn off the water so you don’t waste it.",
+          "uz": "behuda sovurmoq"
+        },
+        {
+          "word": "whether",
+          "transcription": "ˈwɛðə",
+          "type": "conj.",
+          "definition": "You use whether when you must choose between two things.",
+          "example": "→ I could not decide whether to go left or right.",
+          "uz": "-mi, yo bo'lmasa"
+        }
+      ]
+    },
+    {
+      "unit": 18,
+      "words": [
+        {
+          "word": "argue",
+          "transcription": "ˈɑːɡjuː",
+          "type": "v.",
+          "definition": "To argue is to angrily speak to someone because you do not agree.",
+          "example": "→ We argued about where to go for dinner.",
+          "uz": "tortishmoq, janjallashmoq"
+        },
+        {
+          "word": "communicate",
+          "transcription": "kəˈmjuːnɪkeɪt",
+          "type": "v.",
+          "definition": "To communicate is to give information by talking, writing, etc.",
+          "example": "→ I communicated with Paul about his new ideas.",
+          "uz": "suhbat qurmoq"
+        },
+        {
+          "word": "crowd",
+          "transcription": "kraʊd",
+          "type": "n.",
+          "definition": "A crowd is a large group of people.",
+          "example": "→ A large crowd had gathered on the street to see the accident.",
+          "uz": "omma, olomon"
+        },
+        {
+          "word": "depend",
+          "transcription": "dɪˈpɛnd",
+          "type": "v.",
+          "definition": "To depend on someone or something is to need them.",
+          "example": "→ Children depend on their parents for many things.",
+          "uz": "qaram bo'lmoq, muhtoj bo'lmoq"
+        },
+        {
+          "word": "dish",
+          "transcription": "dɪʃ",
+          "type": "n.",
+          "definition": "A dish is a plate.",
+          "example": "→ She put a clean white dish on the table.",
+          "uz": "likop, tarelka"
+        },
+        {
+          "word": "empty",
+          "transcription": "ˈɛm(p)ti",
+          "type": "adj.",
+          "definition": "If something is empty , it does not have anything in it.",
+          "example": "→ My gas tank was almost empty , so I couldn’t drive my car very long.",
+          "uz": "bo'sh"
+        },
+        {
+          "word": "exact",
+          "transcription": "ɪɡˈzakt",
+          "type": "adj.",
+          "definition": "If something is exact , it is just the right amount.",
+          "example": "→ Please use the exact amount of sugar for the cake.",
+          "uz": "aniq"
+        },
+        {
+          "word": "fresh",
+          "transcription": "frɛʃ",
+          "type": "adj.",
+          "definition": "If something is fresh , it is new.",
+          "example": "→ I just bought these oranges. They are very fresh .",
+          "uz": "yangi"
+        },
+        {
+          "word": "gather",
+          "transcription": "ˈɡaðə",
+          "type": "v.",
+          "definition": "To gather is to collect several things usually from different places.",
+          "example": "→ Sam gathered some flowers for his mother.",
+          "uz": "to'plamoq, yig'moq"
+        },
+        {
+          "word": "indicate",
+          "transcription": "ˈɪndɪkeɪt",
+          "type": "v.",
+          "definition": "To indicate means to show, point or make something clear.",
+          "example": "→ He pointed to his eyes to indicate where he had hurt himself.",
+          "uz": "ko'rsatmoq"
+        },
+        {
+          "word": "item",
+          "transcription": "ˈʌɪtəm",
+          "type": "n.",
+          "definition": "An item is a thing that you buy or sell.",
+          "example": "→ I have many items for school in my bag.",
+          "uz": "buyum, narsa"
+        },
+        {
+          "word": "offer",
+          "transcription": "ˈɒfə",
+          "type": "v.",
+          "definition": "To offer is to present someone with something.",
+          "example": "→ He offered me the keys to his car.",
+          "uz": "taklif qilmoq"
+        },
+        {
+          "word": "price",
+          "transcription": "prʌɪs",
+          "type": "n.",
+          "definition": "The price of something is how much it costs.",
+          "example": "→ What is the price of this item?",
+          "uz": "narx"
+        },
+        {
+          "word": "product",
+          "transcription": "ˈprɒdʌkt",
+          "type": "n.",
+          "definition": "A product is something that is made.",
+          "example": "→ My sister has many beauty products in her room.",
+          "uz": "mahsulot"
+        },
+        {
+          "word": "property",
+          "transcription": "ˈprɒpəti",
+          "type": "n.",
+          "definition": "Property is something that someone owns.",
+          "example": "→ The house is now my property .",
+          "uz": "mulk"
+        },
+        {
+          "word": "purchase",
+          "transcription": "ˈpəːtʃɪs",
+          "type": "v.",
+          "definition": "To purchase something is to buy it.",
+          "example": "→ I recently purchased a new car.",
+          "uz": "sotib olmoq"
+        },
+        {
+          "word": "recommend",
+          "transcription": "rɛkəˈmɛnd",
+          "type": "v.",
+          "definition": "To recommend something is to say that someone should do it.",
+          "example": "→ My doctor recommended that I get some exercise.",
+          "uz": "tavsiya qilmoq"
+        },
+        {
+          "word": "select",
+          "transcription": "sɪˈlɛkt",
+          "type": "v.",
+          "definition": "To select something is to choose it.",
+          "example": "→ I hope that I selected the right answers on the test.",
+          "uz": "tanlamoq"
+        },
+        {
+          "word": "tool",
+          "transcription": "tuːl",
+          "type": "n.",
+          "definition": "A tool is something that helps you do a task.",
+          "example": "→ We used a tool to fix the window.",
+          "uz": "asbob, anjom"
+        },
+        {
+          "word": "treat",
+          "transcription": "triːt",
+          "type": "v.",
+          "definition": "To treat is to act in a certain way toward someone.",
+          "example": "→ The cats treated the mouse very nicely.",
+          "uz": "munosabatda bo`lmoq"
+        }
+      ]
+    },
+    {
+      "unit": 19,
+      "words": [
+        {
+          "word": "alive",
+          "transcription": "əˈlʌɪv",
+          "type": "adj.",
+          "definition": "If someone or something is alive , they are not dead.",
+          "example": "→ My grandparents are still alive even though they are over 90.",
+          "uz": "tirik, hayot"
+        },
+        {
+          "word": "bone",
+          "transcription": "bəʊn",
+          "type": "n.",
+          "definition": "A bone is a hard part of the body.",
+          "example": "→ I brought home a nice bone for my dog.",
+          "uz": "suyak"
+        },
+        {
+          "word": "bother",
+          "transcription": "ˈbɒðə",
+          "type": "v.",
+          "definition": "To bother is to make the effort to do something.",
+          "example": "→ No one bothered to wash the dishes today.",
+          "uz": "harakat qilmoq, urinmoq"
+        },
+        {
+          "word": "captain",
+          "transcription": "ˈkaptɪn",
+          "type": "n.",
+          "definition": "A captain is the person who leads a ship or airplane.",
+          "example": "→ The captain sailed his ship to Australia.",
+          "uz": "kapitan"
+        },
+        {
+          "word": "conclusion",
+          "transcription": "kənˈkluːʒ(ə)n",
+          "type": "n.",
+          "definition": "The conclusion of something is the final part of it.",
+          "example": "→ At the conclusion of the race, the spectators cheered for the winner.",
+          "uz": "yakun, nihoya"
+        },
+        {
+          "word": "doubt",
+          "transcription": "daʊt",
+          "type": "n.",
+          "definition": "Doubt is a feeling of not being sure.",
+          "example": "→ I have doubt that the story is true.",
+          "uz": "shubha"
+        },
+        {
+          "word": "explore",
+          "transcription": "ɪkˈsplɔː",
+          "type": "v.",
+          "definition": "To explore is to look for new places.",
+          "example": "→ He wants to explore the world and see new things.",
+          "uz": "tadqiq etmoq"
+        },
+        {
+          "word": "foreign",
+          "transcription": "ˈfɒrɪn",
+          "type": "adj.",
+          "definition": "If something is foreign , it is from a different country.",
+          "example": "→ Mexican food is a popular foreign food.",
+          "uz": "yot, begona, chet"
+        },
+        {
+          "word": "glad",
+          "transcription": "ɡlæd",
+          "type": "adj.",
+          "definition": "If you are glad , you are happy.",
+          "example": "→ I am glad you came to my party.",
+          "uz": "hursand"
+        },
+        {
+          "word": "however",
+          "transcription": "haʊˈɛvə",
+          "type": "adv.",
+          "definition": "However means despite or not being influenced by something.",
+          "example": "→ She is a great cook. However , she never had professional lessons.",
+          "uz": "lekin, biroq, shunga qaramasdan"
+        },
+        {
+          "word": "injustice",
+          "transcription": "ɪnˈdʒʌstɪs",
+          "type": "n.",
+          "definition": "Injustice is a lack of fairness or justice.",
+          "example": "→ Putting an innocent person in jail is an act of injustice .",
+          "uz": "adolatsizlik, nohaqlik"
+        },
+        {
+          "word": "international",
+          "transcription": "ɪntəˈnaʃ(ə)n(ə)l",
+          "type": "adj.",
+          "definition": "If something is international , it involves more than one country.",
+          "example": "→ The United Nations is a powerful international organization.",
+          "uz": "xalqaro"
+        },
+        {
+          "word": "lawyer",
+          "transcription": "ˈlɔːjə",
+          "type": "n.",
+          "definition": "A lawyer works with the law and represents people in court.",
+          "example": "→ The lawyer left the courthouse after the judge made her decision.",
+          "uz": "huquqshunos, advakat"
+        },
+        {
+          "word": "mention",
+          "transcription": "ˈmɛnʃ(ə)n",
+          "type": "v.",
+          "definition": "To mention something is to talk about it.",
+          "example": "→ The doctors mentioned the problems that the patient was having.",
+          "uz": "suhbatlashmoq, ta'kidlamoq"
+        },
+        {
+          "word": "policy",
+          "transcription": "ˈpɒlɪsi",
+          "type": "n.",
+          "definition": "A policy is a rule.",
+          "example": "→ He told us that his policy was to put customers first.",
+          "uz": "qoida, prinsip, qonun-qoida"
+        },
+        {
+          "word": "social",
+          "transcription": "ˈsəʊʃ(ə)l",
+          "type": "adj.",
+          "definition": "If something is social , it is about many people in a community.",
+          "example": "→ People should come together and fix the world’s social problems.",
+          "uz": "ijtimoiy"
+        },
+        {
+          "word": "speech",
+          "transcription": "spiːtʃ",
+          "type": "n.",
+          "definition": "A speech is something said to a group of people.",
+          "example": "→ She gave a speech to the class.",
+          "uz": "nutq"
+        },
+        {
+          "word": "staff",
+          "transcription": "stɑːf",
+          "type": "n.",
+          "definition": "A staff is a group of people working together in a company.",
+          "example": "→ My dad has a staff of four people to help him at the office.",
+          "uz": "shtat, jamoa"
+        },
+        {
+          "word": "toward",
+          "transcription": "təˈwɔːd",
+          "type": "prep.",
+          "definition": "If you go toward something, you go closer to it.",
+          "example": "→ Santa walked toward my house with a special tree.",
+          "uz": "sari. tomon"
+        },
+        {
+          "word": "wood",
+          "transcription": "wʊd",
+          "type": "n.",
+          "definition": "Wood is the thing that trees are made of.",
+          "example": "→ I put the pieces of wood in a pile.",
+          "uz": "yog'och"
+        }
+      ]
+    },
+    {
+      "unit": 20,
+      "words": [
+        {
+          "word": "achieve",
+          "transcription": "əˈtʃiːv",
+          "type": "v.",
+          "definition": "To achieve something is to successfully do it after trying hard.",
+          "example": "→ I was happy that I could achieve my goal.",
+          "uz": "erishmoq, qo'lga kiritmoq"
+        },
+        {
+          "word": "advise",
+          "transcription": "ədˈvʌɪz",
+          "type": "v.",
+          "definition": "To advise someone is to tell them what to do.",
+          "example": "→ My mother often advises people about their money.",
+          "uz": "maslahat bermoq"
+        },
+        {
+          "word": "already",
+          "transcription": "ɔːlˈrɛdi",
+          "type": "adv.",
+          "definition": "If something happens already , it happens before a certain time.",
+          "example": "→ It is already time for the movie to start. Let’s go in.",
+          "uz": "allaqachon"
+        },
+        {
+          "word": "basic",
+          "transcription": "ˈbeɪsɪk",
+          "type": "adj.",
+          "definition": "If something is basic , it is very simple or easy.",
+          "example": "→ I learned some basic English skills in school today.",
+          "uz": "oddiy, sodda, oson"
+        },
+        {
+          "word": "bit",
+          "transcription": "bɪt",
+          "type": "n.",
+          "definition": "A bit is a small amount of something.",
+          "example": "→ I ate a bit of chocolate before I went to bed.",
+          "uz": "bo'lak, parcha, burda"
+        },
+        {
+          "word": "consider",
+          "transcription": "kənˈsɪdə",
+          "type": "v.",
+          "definition": "To consider something means to think about it.",
+          "example": "→ Pete didn’t like his job. He considered getting a new one.",
+          "uz": "haqida o'ylamoq, o'ylab ko'rmoq"
+        },
+        {
+          "word": "destroy",
+          "transcription": "dɪˈstrɔɪ",
+          "type": "v.",
+          "definition": "To destroy means to damage something so badly that it cannot be used.",
+          "example": "→ The glass was destroyed .",
+          "uz": "vayroq qilmoq, xarob qilmoq"
+        },
+        {
+          "word": "entertain",
+          "transcription": "ɛntəˈteɪn",
+          "type": "v.",
+          "definition": "To entertain someone is to do something that they enjoy.",
+          "example": "→ The clown entertained the kids at the party.",
+          "uz": "hursand qilmoq"
+        },
+        {
+          "word": "extra",
+          "transcription": "ˈɛkstrə",
+          "type": "adj.",
+          "definition": "If something is extra , it is more than what is needed.",
+          "example": "→ The squirrel had extra nuts for the winter.",
+          "uz": "qo'shimcha"
+        },
+        {
+          "word": "goal",
+          "transcription": "ɡəʊl",
+          "type": "n.",
+          "definition": "A goal is something you work toward.",
+          "example": "→ Her goal was to become a doctor.",
+          "uz": "maqsad"
+        },
+        {
+          "word": "lie",
+          "transcription": "lʌɪ",
+          "type": "v.",
+          "definition": "To lie is to say or write something untrue to deceive someone.",
+          "example": "→ Whenever Pinocchio lied to his father, his nose grew.",
+          "uz": "aldamoq, yolg'on gapirmoq"
+        },
+        {
+          "word": "meat",
+          "transcription": "miːt",
+          "type": "n.",
+          "definition": "Meat is food made of animals.",
+          "example": "→ This piece of meat I’m eating tastes very good.",
+          "uz": "go'sht"
+        },
+        {
+          "word": "opinion",
+          "transcription": "əˈpɪnjən",
+          "type": "n.",
+          "definition": "An opinion is a thought about a person or a thing.",
+          "example": "→ Meg told me her opinion of my story. She said it was not funny.",
+          "uz": "fikr, mulohaza"
+        },
+        {
+          "word": "real",
+          "transcription": "riːl",
+          "type": "adj.",
+          "definition": "If something is real , it actually exists.",
+          "example": "→ The handbag has a stamp on it, so it’s real .",
+          "uz": "real, haqiyqiy"
+        },
+        {
+          "word": "reflect",
+          "transcription": "rɪˈflɛkt",
+          "type": "v.",
+          "definition": "To reflect is when a surface sends back light, heat, sound or an image.",
+          "example": "→ Her face was reflected on the smooth glass.",
+          "uz": "aks ettirmoq"
+        },
+        {
+          "word": "regard",
+          "transcription": "rɪˈɡɑːd",
+          "type": "v.",
+          "definition": "To regard someone or something is to think of them in a certain way.",
+          "example": "→ The boy regarded the girl as a good friend.",
+          "uz": "deb hisoblamoq"
+        },
+        {
+          "word": "serve",
+          "transcription": "səːv",
+          "type": "v.",
+          "definition": "To serve someone is to give them food or drinks.",
+          "example": "→ He served us our drinks quickly.",
+          "uz": "keltirmoq, tortmoq"
+        },
+        {
+          "word": "vegetable",
+          "transcription": "ˈvɛdʒtəb(ə)l",
+          "type": "n.",
+          "definition": "A vegetable is a plant used as food.",
+          "example": "→ Carrots are my favorite vegetable .",
+          "uz": "sabzavot"
+        },
+        {
+          "word": "war",
+          "transcription": "wɔː",
+          "type": "n.",
+          "definition": "A war is a big fight between two groups of people.",
+          "example": "→ Many young men died in the war .",
+          "uz": "urush"
+        },
+        {
+          "word": "worth",
+          "transcription": "wəːθ",
+          "type": "adj.",
+          "definition": "If something is worth an amount of money, it costs that amount.",
+          "example": "→ Our house is worth a lot of money.",
+          "uz": "arziydigan"
+        }
+      ]
+    },
+    {
+      "unit": 21,
+      "words": [
+        {
+          "word": "appear",
+          "transcription": "əˈpɪə",
+          "type": "v.",
+          "definition": "To appear is to seem.",
+          "example": "→ She appeared to be sad. She was crying.",
+          "uz": "dek ko'rinmoq"
+        },
+        {
+          "word": "base",
+          "transcription": "beɪs",
+          "type": "n.",
+          "definition": "The base is the bottom of something.",
+          "example": "→ The base of the table has three legs.",
+          "uz": "asos, taglik"
+        },
+        {
+          "word": "brain",
+          "transcription": "breɪn",
+          "type": "n.",
+          "definition": "The brain is the organ in your head that lets you think.",
+          "example": "→ You must use your brain to solve the problem.",
+          "uz": "miyya"
+        },
+        {
+          "word": "career",
+          "transcription": "kəˈrɪə",
+          "type": "n.",
+          "definition": "A career is a job that you do for a large part of your life.",
+          "example": "→ He was in the hospitality business for most of his career .",
+          "uz": "ish faoliyati"
+        },
+        {
+          "word": "clerk",
+          "transcription": "klɑːk",
+          "type": "n.",
+          "definition": "A clerk is a type of worker. Clerk s in a store help customers.",
+          "example": "→ The clerk added up her bill for the groceries.",
+          "uz": "do'kon yordamchisi"
+        },
+        {
+          "word": "effort",
+          "transcription": "ˈɛfət",
+          "type": "n.",
+          "definition": "Effort is hard work or an attempt to do something.",
+          "example": "→ He always puts a lot of effort into his studies.",
+          "uz": "harakat, urinish"
+        },
+        {
+          "word": "enter",
+          "transcription": "ˈɛntə",
+          "type": "v.",
+          "definition": "To enter a place is to go into it.",
+          "example": "→ Two guards greeted me as I entered the front door.",
+          "uz": "kirmoq"
+        },
+        {
+          "word": "excellent",
+          "transcription": "ˈɛks(ə)l(ə)nt",
+          "type": "adj.",
+          "definition": "When something is excellent , it is very good.",
+          "example": "→ I got an excellent score on my school test.",
+          "uz": "juda yaxshi, a'lo"
+        },
+        {
+          "word": "hero",
+          "transcription": "ˈhɪərəʊ",
+          "type": "n.",
+          "definition": "A hero is a brave person who does things to help others.",
+          "example": "→ To children, the man in the blue and red costume was a real hero .",
+          "uz": "qahramon"
+        },
+        {
+          "word": "hurry",
+          "transcription": "ˈhʌri",
+          "type": "v.",
+          "definition": "To hurry is to do something quickly.",
+          "example": "→ I hurried home on my bike.",
+          "uz": "shoshilmoq"
+        },
+        {
+          "word": "inform",
+          "transcription": "ɪnˈfɔːm",
+          "type": "v.",
+          "definition": "To inform someone is to tell them about something.",
+          "example": "→ I called and informed her about my idea.",
+          "uz": "xabar bermoq"
+        },
+        {
+          "word": "later",
+          "transcription": "ˈleɪtə",
+          "type": "adv.",
+          "definition": "Later means after the present, expected, or usual time.",
+          "example": "→ She missed the train, so she’ll arrive a little later than expected.",
+          "uz": "keyinroq"
+        },
+        {
+          "word": "leave",
+          "transcription": "liːv",
+          "type": "v.",
+          "definition": "To leave means to go away from someone or something.",
+          "example": "→ He packed his bag and was ready to leave for home.",
+          "uz": "tark etmoq"
+        },
+        {
+          "word": "locate",
+          "transcription": "lə(ʊ)ˈkeɪt",
+          "type": "v.",
+          "definition": "To locate something is to find it.",
+          "example": "→ I could not locate my keys in the house.",
+          "uz": "topmoq"
+        },
+        {
+          "word": "nurse",
+          "transcription": "nəːs",
+          "type": "n.",
+          "definition": "A nurse is a person who helps sick people in the hospital.",
+          "example": "→ A nurse helped me get better.",
+          "uz": "hamshira"
+        },
+        {
+          "word": "operation",
+          "transcription": "ɒpəˈreɪʃ(ə)n",
+          "type": "n.",
+          "definition": "An operation is when a doctor replaces or removes something in the body.",
+          "example": "→ The operation on my arm was a success.",
+          "uz": "operatsiya"
+        },
+        {
+          "word": "pain",
+          "transcription": "peɪn",
+          "type": "n.",
+          "definition": "Pain is the feeling that you have when you are hurt.",
+          "example": "→ His head was full of pain .",
+          "uz": "og'riq"
+        },
+        {
+          "word": "refuse",
+          "transcription": "rɪˈfjuːz",
+          "type": "v.",
+          "definition": "To refuse something is to say “no” to it.",
+          "example": "→ The dog refused to play with the cat.",
+          "uz": "rad etmoq"
+        },
+        {
+          "word": "though",
+          "transcription": "ðəʊ",
+          "type": "conj.",
+          "definition": "Though is used when the second idea makes the first seem surprising.",
+          "example": "→ Though he was overweight, he liked to be active.",
+          "uz": "ga qaramasdan"
+        },
+        {
+          "word": "various",
+          "transcription": "ˈvɛːrɪəs",
+          "type": "adj.",
+          "definition": "If something is various , there are many types of it.",
+          "example": "→ She owned shoes of various styles.",
+          "uz": "turli-tuman, xar-hil"
+        }
+      ]
+    },
+    {
+      "unit": 22,
+      "words": [
+        {
+          "word": "actual",
+          "transcription": "ˈaktʃʊəl",
+          "type": "adj.",
+          "definition": "Actual means that something is real or true.",
+          "example": "→ This is the actual sword that the King owned, not a fake one.",
+          "uz": "haqiqiy"
+        },
+        {
+          "word": "amaze",
+          "transcription": "əˈmeɪz",
+          "type": "v.",
+          "definition": "To amaze someone is to surprise them very much.",
+          "example": "→ The news in the paper amazed Jack.",
+          "uz": "hayratda qoldirmoq"
+        },
+        {
+          "word": "charge",
+          "transcription": "tʃɑːdʒ",
+          "type": "n.",
+          "definition": "A charge is the price to pay for something.",
+          "example": "→ The charge for the shirts was $15.00.",
+          "uz": "narx"
+        },
+        {
+          "word": "comfort",
+          "transcription": "ˈkʌmfət",
+          "type": "v.",
+          "definition": "To comfort someone means to make them feel better.",
+          "example": "→ I wanted to comfort my friend after I heard the bad news.",
+          "uz": "taskin bermoq, ovutmoq"
+        },
+        {
+          "word": "contact",
+          "transcription": "kənˈtakt",
+          "type": "v.",
+          "definition": "To contact someone is to speak or write to them.",
+          "example": "→ I contacted Sue about my party.",
+          "uz": "aloqaga chiqmoq"
+        },
+        {
+          "word": "customer",
+          "transcription": "ˈkʌstəmə",
+          "type": "n.",
+          "definition": "A customer is a person who buys something at a store.",
+          "example": "→ The customer put a few items in a bag.",
+          "uz": "xaridor"
+        },
+        {
+          "word": "deliver",
+          "transcription": "dɪˈlɪvə",
+          "type": "v.",
+          "definition": "To deliver something is to take it from one place to another.",
+          "example": "→ The man delivered Chinese food to my house.",
+          "uz": "tashimoq, eltmoq"
+        },
+        {
+          "word": "earn",
+          "transcription": "əːn",
+          "type": "v.",
+          "definition": "To earn means to get money for the work you do.",
+          "example": "→ He earns his living as a chef in a great restaurant.",
+          "uz": "pul ishlab topmoq"
+        },
+        {
+          "word": "gate",
+          "transcription": "ɡeɪt",
+          "type": "n.",
+          "definition": "A gate is a type of door. Gate s are usually made of metal or wood.",
+          "example": "→ We want to put up a wooden gate around our house.",
+          "uz": "darvoza"
+        },
+        {
+          "word": "include",
+          "transcription": "ɪnˈkluːd",
+          "type": "v.",
+          "definition": "To include something means to have it as part of a group.",
+          "example": "→ Does this meal include a soft drink?",
+          "uz": "o'z ichiga olmoq"
+        },
+        {
+          "word": "manage",
+          "transcription": "ˈmanɪdʒ",
+          "type": "v.",
+          "definition": "To manage something means to control or be in charge of it.",
+          "example": "→ I had to manage the meeting myself.",
+          "uz": "boshqarmoq, olib bormoq"
+        },
+        {
+          "word": "mystery",
+          "transcription": "ˈmɪst(ə)ri",
+          "type": "n.",
+          "definition": "A mystery is something that is difficult to understand or explain.",
+          "example": "→ The path on the map was a complete mystery to me.",
+          "uz": "sir, jumboq"
+        },
+        {
+          "word": "occur",
+          "transcription": "əˈkəː",
+          "type": "v.",
+          "definition": "To occur means to happen.",
+          "example": "→ When did the thunderstorm occur ?",
+          "uz": "yuz bermoq, sodir bo'lmoq"
+        },
+        {
+          "word": "opposite",
+          "transcription": "ˈɒpəzɪt",
+          "type": "n.",
+          "definition": "If A is the opposite of B, A is completely different from B.",
+          "example": "→ The opposite of black is white.",
+          "uz": "teskari, zid"
+        },
+        {
+          "word": "plate",
+          "transcription": "pleɪt",
+          "type": "n.",
+          "definition": "A plate is a flat round thing that you put food on.",
+          "example": "→ I put my plate down so I could put some food on it.",
+          "uz": "likob"
+        },
+        {
+          "word": "receive",
+          "transcription": "rɪˈsiːv",
+          "type": "v.",
+          "definition": "To receive something is to get it.",
+          "example": "→ I received a present on my birthday.",
+          "uz": "olmoq, qabul qilib olmoq"
+        },
+        {
+          "word": "reward",
+          "transcription": "rɪˈwɔːd",
+          "type": "n.",
+          "definition": "A reward is something given in exchange for good behavior or work.",
+          "example": "→ He was given a reward for his excellent performance.",
+          "uz": "mukofot, sovrin"
+        },
+        {
+          "word": "set",
+          "transcription": "sɛt",
+          "type": "v.",
+          "definition": "To set something is to put it somewhere.",
+          "example": "→ Please set the dice down on the table.",
+          "uz": "qo'ymoq"
+        },
+        {
+          "word": "steal",
+          "transcription": "stiːl",
+          "type": "v.",
+          "definition": "To steal is to take something that is not yours.",
+          "example": "→ The men tried to steal money from the bank.",
+          "uz": "o'g'irlamoq"
+        },
+        {
+          "word": "thief",
+          "transcription": "θiːf",
+          "type": "n.",
+          "definition": "A thief is someone who quietly takes things that do not belong to them.",
+          "example": "→ A thief broke into our home and took my mother's jewelry.",
+          "uz": "o'g'ri"
+        }
+      ]
+    },
+    {
+      "unit": 23,
+      "words": [
+        {
+          "word": "advance",
+          "transcription": "ədˈvɑːns",
+          "type": "v.",
+          "definition": "To advance is to go forward.",
+          "example": "→ He advanced up the ladder slowly.",
+          "uz": "oldinga yurmoq"
+        },
+        {
+          "word": "athlete",
+          "transcription": "ˈaθliːt",
+          "type": "n.",
+          "definition": "An athlete is a person who plays sports.",
+          "example": "→ Some athletes can play many sports very well.",
+          "uz": "sportchi"
+        },
+        {
+          "word": "average",
+          "transcription": "ˈav(ə)rɪdʒ",
+          "type": "adj.",
+          "definition": "If something is average , it is at a normal level.",
+          "example": "→ I’m not rich or poor; I’m average .",
+          "uz": "o'rtacha, o'rta tabaqali"
+        },
+        {
+          "word": "behavior",
+          "transcription": "bɪˈheɪvjə",
+          "type": "n.",
+          "definition": "Your behavior is the way you act.",
+          "example": "→ Their behavior was good this semester. They didn’t cause trouble.",
+          "uz": "xulq-atvor"
+        },
+        {
+          "word": "behind",
+          "transcription": "bɪˈhʌɪnd",
+          "type": "prep.",
+          "definition": "Behind means to be at the back of something.",
+          "example": "→ The little girl was hiding behind a tree.",
+          "uz": "orqasida"
+        },
+        {
+          "word": "course",
+          "transcription": "kɔːs",
+          "type": "n.",
+          "definition": "A course is a class in school.",
+          "example": "→ I took a P.E. course in school this year.",
+          "uz": "dars, kurs"
+        },
+        {
+          "word": "lower",
+          "transcription": "ˈləʊə",
+          "type": "v.",
+          "definition": "To lower something is to make it go down.",
+          "example": "→ The chart shows how his production has lowered over the year.",
+          "uz": "pasaymoq, pasaytirmoq"
+        },
+        {
+          "word": "match",
+          "transcription": "matʃ",
+          "type": "v.",
+          "definition": "To match is to be the same or similar.",
+          "example": "→ The two shoes matched . They looked the same.",
+          "uz": "mos kelmoq, tushmoq"
+        },
+        {
+          "word": "member",
+          "transcription": "ˈmɛmbə",
+          "type": "n.",
+          "definition": "A member is a person who is part of a group.",
+          "example": "→ Julie is the newest member of our team.",
+          "uz": "a'zo"
+        },
+        {
+          "word": "mental",
+          "transcription": "ˈmɛnt(ə)l",
+          "type": "adj.",
+          "definition": "If something is mental , it has to do with your mind.",
+          "example": "→ I made a mental picture of the room.",
+          "uz": "aqliy, faraziy"
+        },
+        {
+          "word": "passenger",
+          "transcription": "ˈpasɪndʒə",
+          "type": "n.",
+          "definition": "A passenger is a person who rides in a car, train, or airplane.",
+          "example": "→ One passenger was standing in the subway train.",
+          "uz": "yo'lovchi"
+        },
+        {
+          "word": "personality",
+          "transcription": "pəːsəˈnalɪti",
+          "type": "n.",
+          "definition": "Your personality is what you are like and how you behave.",
+          "example": "→ John has a bad personality .",
+          "uz": "shaxsiyat, o'zlik"
+        },
+        {
+          "word": "poem",
+          "transcription": "ˈpəʊɪm",
+          "type": "n.",
+          "definition": "A poem is a short kind of writing.",
+          "example": "→ William Shakespeare wrote many poems .",
+          "uz": "sher, to'rtlik"
+        },
+        {
+          "word": "pole",
+          "transcription": "pəʊl",
+          "type": "n.",
+          "definition": "A pole is a long thin stick made of wood or metal that supports things.",
+          "example": "→ The flag was hanging from the flag pole .",
+          "uz": "ustun, xoda"
+        },
+        {
+          "word": "remove",
+          "transcription": "rɪˈmuːv",
+          "type": "v.",
+          "definition": "To remove something is to take it away.",
+          "example": "→ I removed the nail from the board.",
+          "uz": "olib tashlamoq"
+        },
+        {
+          "word": "safety",
+          "transcription": "ˈseɪfti",
+          "type": "n.",
+          "definition": "Safety means to be the condition of being safe and free from danger.",
+          "example": "→ For his own safety , he was placed in a car seat.",
+          "uz": "xavfsizlik"
+        },
+        {
+          "word": "shoot",
+          "transcription": "ʃuːt",
+          "type": "v.",
+          "definition": "To shoot is to fire something like a bullet at someone or something.",
+          "example": "→ The hunter raised his gun to shoot at the target.",
+          "uz": "otmoq, o'q uzmoq"
+        },
+        {
+          "word": "sound",
+          "transcription": "saʊnd",
+          "type": "v.",
+          "definition": "To sound means to make a noise.",
+          "example": "→ The alarm clock sounded and woke us all up.",
+          "uz": "tovush chiqazmoq"
+        },
+        {
+          "word": "swim",
+          "transcription": "swɪm",
+          "type": "v.",
+          "definition": "To swim is to move through water.",
+          "example": "→ I love to swim in the ocean.",
+          "uz": "suzmoq, cho'milmoq"
+        },
+        {
+          "word": "web",
+          "transcription": "wɛb",
+          "type": "n.",
+          "definition": "A web is a thin, sticky net that a spider makes to catch insects.",
+          "example": "→ Mom cleaned the spider webs out of the garage.",
+          "uz": "o'rgimchak to'ri/ uyasi"
+        }
+      ]
+    },
+    {
+      "unit": 24,
+      "words": [
+        {
+          "word": "block",
+          "transcription": "blɒk",
+          "type": "n.",
+          "definition": "A block is a solid piece of wood, stone or ice.",
+          "example": "→ I saw a block of ice on the floor.",
+          "uz": "bo'lak"
+        },
+        {
+          "word": "cheer",
+          "transcription": "tʃɪə",
+          "type": "v.",
+          "definition": "To cheer is to give a loud shout of approval or encouragement.",
+          "example": "→ The crowd all cheered when the home team won.",
+          "uz": "qichqirmoq, ruhlantirmoq"
+        },
+        {
+          "word": "complex",
+          "transcription": "ˈkɒmplɛks",
+          "type": "adj.",
+          "definition": "If something is complex , it has many small parts. It is hard to understand.",
+          "example": "→ A jig-saw puzzle can be complex because it has so many pieces.",
+          "uz": "murakkab, mushkul"
+        },
+        {
+          "word": "critic",
+          "transcription": "ˈkrɪtɪk",
+          "type": "n.",
+          "definition": "A critic is someone who give their opinions about movies, books, plays.",
+          "example": "→ The wine critic tasted the wine so he could give his opinion.",
+          "uz": "tanqidchi"
+        },
+        {
+          "word": "event",
+          "transcription": "ɪˈvɛnt",
+          "type": "n.",
+          "definition": "An event is something that happens, especially something important.",
+          "example": "→ Finishing high school was a major event in his life.",
+          "uz": "tadbir, voqea"
+        },
+        {
+          "word": "exercise",
+          "transcription": "ˈɛksəsʌɪz",
+          "type": "v.",
+          "definition": "To exercise is to run or play sports so that you can be healthy.",
+          "example": "→ You should exercise every day.",
+          "uz": "mashq qilmoq"
+        },
+        {
+          "word": "fit",
+          "transcription": "fɪt",
+          "type": "v.",
+          "definition": "If something fit s, it is small enough or the right size to go there.",
+          "example": "→ The colorful eggs fit into the box.",
+          "uz": "loyiq bo'lmoq, mos kelmoq"
+        },
+        {
+          "word": "friendship",
+          "transcription": "ˈfrɛn(d)ʃɪp",
+          "type": "n.",
+          "definition": "Friendship is the relationship between people who are friends.",
+          "example": "→ Michael and Lisa have a very strong friendship with each other.",
+          "uz": "do'stlik"
+        },
+        {
+          "word": "guide",
+          "transcription": "ɡʌɪd",
+          "type": "n.",
+          "definition": "A guide is someone who shows you where to go.",
+          "example": "→ We followed a guide at the park.",
+          "uz": "gid, yo'lboshlovchi"
+        },
+        {
+          "word": "lack",
+          "transcription": "lak",
+          "type": "n.",
+          "definition": "If there is a lack of something, there is not enough of it.",
+          "example": "→ His only problem is a lack of money.",
+          "uz": "yetishmovchilik, kamchilik"
+        },
+        {
+          "word": "passage",
+          "transcription": "ˈpasɪdʒ",
+          "type": "n.",
+          "definition": "A passage is a long area with walls that goes from one place to another.",
+          "example": "→ The long passage led us to the other side of the field.",
+          "uz": "yo'lak"
+        },
+        {
+          "word": "perform",
+          "transcription": "pəˈfɔːm",
+          "type": "v.",
+          "definition": "To perform is to do something in front of people who watch.",
+          "example": "→ He will perform a song for the class.",
+          "uz": "ijro etmoq"
+        },
+        {
+          "word": "pressure",
+          "transcription": "ˈprɛʃə",
+          "type": "n.",
+          "definition": "Pressure is what you apply to make someone do something.",
+          "example": "→ They put pressure on him to change his mind.",
+          "uz": "bosim"
+        },
+        {
+          "word": "probable",
+          "transcription": "ˈprɒbəb(ə)l",
+          "type": "adj.",
+          "definition": "If something is probable , it is likely to happen.",
+          "example": "→ It is probable that you will get a good grade if you study for the test.",
+          "uz": "ehtimol, bo'lishi mumkin bo'lgan"
+        },
+        {
+          "word": "public",
+          "transcription": "ˈpʌblɪk",
+          "type": "adj.",
+          "definition": "If something is public , it is meant for everyone to use.",
+          "example": "→ I went to the public park to play with my friends.",
+          "uz": "ijtimoiy, hamma uchun"
+        },
+        {
+          "word": "strike",
+          "transcription": "strʌɪk",
+          "type": "v.",
+          "definition": "To strike someone or something is to hit them.",
+          "example": "→ She struck the other girl in the face.",
+          "uz": "urmoq"
+        },
+        {
+          "word": "support",
+          "transcription": "səˈpɔːt",
+          "type": "v.",
+          "definition": "To support something is to like it and help it be successful.",
+          "example": "→ Everyone at work supports the new plan.",
+          "uz": "qo'llab quvvatlamoq"
+        },
+        {
+          "word": "task",
+          "transcription": "tɑːsk",
+          "type": "n.",
+          "definition": "A task is work that someone has to do.",
+          "example": "→ Who has the task of building the brick wall?",
+          "uz": "topshiriq, vazifa"
+        },
+        {
+          "word": "term",
+          "transcription": "təːm",
+          "type": "n.",
+          "definition": "A term is a word for something.",
+          "example": "→ I often use the term “oops” when I make a mistake.",
+          "uz": "termin, so'z"
+        },
+        {
+          "word": "unite",
+          "transcription": "juːˈnʌɪt",
+          "type": "v.",
+          "definition": "To unite is to get together to do something.",
+          "example": "→ If we unite , we can finish our project faster.",
+          "uz": "birlashmoq"
+        }
+      ]
+    },
+    {
+      "unit": 25,
+      "words": [
+        {
+          "word": "associate",
+          "transcription": "əˈsəʊʃɪət",
+          "type": "v.",
+          "definition": "To associate means to connect something with a person or thing.",
+          "example": "→ Most people associate birthday parties with having fun.",
+          "uz": "bog'lamoq"
+        },
+        {
+          "word": "environment",
+          "transcription": "ɪnˈvʌɪrənm(ə)nt",
+          "type": "n.",
+          "definition": "The environment is the place where people work or live.",
+          "example": "→ Keeping our environment clean is important to our health.",
+          "uz": "tabiat, atrof-muhit"
+        },
+        {
+          "word": "factory",
+          "transcription": "ˈfakt(ə)ri",
+          "type": "n.",
+          "definition": "A factory is a building where things are made or put together.",
+          "example": "→ We have only one factory in our town.",
+          "uz": "fabrika, zavod"
+        },
+        {
+          "word": "feature",
+          "transcription": "ˈfiːtʃə",
+          "type": "n.",
+          "definition": "A feature is an important part of something.",
+          "example": "→ The cell phone has many features .",
+          "uz": "hususiyat, jihat"
+        },
+        {
+          "word": "instance",
+          "transcription": "ˈɪnst(ə)ns",
+          "type": "n.",
+          "definition": "An instance is an example of something.",
+          "example": "→ I have never experienced an instance of hate. Have you?",
+          "uz": "namuna, misol"
+        },
+        {
+          "word": "involve",
+          "transcription": "ɪnˈvɒlv",
+          "type": "v.",
+          "definition": "To involve means to be actively taking part in something.",
+          "example": "→ The whole family was involved in playing the game.",
+          "uz": "jalb qilmoq"
+        },
+        {
+          "word": "medicine",
+          "transcription": "ˈmɛdɪsɪn",
+          "type": "n.",
+          "definition": "Medicine is something you take to feel better or treat an illness.",
+          "example": "→ The doctor gave me medicine for my cold.",
+          "uz": "dori-darmon"
+        },
+        {
+          "word": "mix",
+          "transcription": "mɪks",
+          "type": "n.",
+          "definition": "A mix is different things put together.",
+          "example": "→ The green mix we made in science class spilled onto the table.",
+          "uz": "aralashma"
+        },
+        {
+          "word": "organize",
+          "transcription": "ˈɔːɡ(ə)nʌɪz",
+          "type": "v.",
+          "definition": "To organize is to plan or get ready for an event.",
+          "example": "→ Make a list to help you organize the things you need.",
+          "uz": "tashkillashtirmoq"
+        },
+        {
+          "word": "period",
+          "transcription": "ˈpɪərɪəd",
+          "type": "n.",
+          "definition": "A period is an amount of time when something happens.",
+          "example": "→ In one period in Europe, there were many knights.",
+          "uz": "davr, zamon"
+        },
+        {
+          "word": "populate",
+          "transcription": "ˈpɒpjʊleɪt",
+          "type": "v.",
+          "definition": "If people populate an area, they live there.",
+          "example": "→ Billions of people populate the Earth.",
+          "uz": "yashamoq"
+        },
+        {
+          "word": "produce",
+          "transcription": "prəˈdjuːs",
+          "type": "v.",
+          "definition": "To produce something is to make or grow it.",
+          "example": "→ This tree produces apples every year.",
+          "uz": "ishlab chiqarmoq"
+        },
+        {
+          "word": "range",
+          "transcription": "reɪn(d)ʒ",
+          "type": "n.",
+          "definition": "A range is a number or a set of similar things.",
+          "example": "→ I saw a range of cars to choose from.",
+          "uz": "qator, miqdor"
+        },
+        {
+          "word": "recognize",
+          "transcription": "ˈrɛkəɡnʌɪz",
+          "type": "v.",
+          "definition": "To recognize something is to know it because you have seen it before.",
+          "example": "→ I recognized an old friend from many years ago.",
+          "uz": "tanimoq, bilmoq"
+        },
+        {
+          "word": "regular",
+          "transcription": "ˈrɛɡjʊlə",
+          "type": "adj.",
+          "definition": "If something is regular , it happens often and in equal amounts of time.",
+          "example": "→ Our regular lunch time is around noon.",
+          "uz": "muntazam"
+        },
+        {
+          "word": "sign",
+          "transcription": "sʌɪn",
+          "type": "n.",
+          "definition": "A sign is a notice giving information, directions, a warning, etc.",
+          "example": "→ The sign indicated that today would be a bad day.",
+          "uz": "belgi, ishora"
+        },
+        {
+          "word": "tip",
+          "transcription": "tɪp",
+          "type": "n.",
+          "definition": "A tip is a pointed end of something.",
+          "example": "→ The tip of his pen was very sharp.",
+          "uz": "uch"
+        },
+        {
+          "word": "tradition",
+          "transcription": "trəˈdɪʃ(ə)n",
+          "type": "n.",
+          "definition": "A tradition is something people have been doing for a long time.",
+          "example": "→ Marriage is a tradition all over the world.",
+          "uz": "an'ana, unum"
+        },
+        {
+          "word": "trash",
+          "transcription": "traʃ",
+          "type": "n.",
+          "definition": "Trash is waste material or unwanted or worthless things.",
+          "example": "→ Please take out the trash ; it smells bad.",
+          "uz": "axlat, chiqindi"
+        },
+        {
+          "word": "wide",
+          "transcription": "wʌɪd",
+          "type": "adj.",
+          "definition": "If something is wide , it is large from side to side.",
+          "example": "→ The door was as wide as my arms.",
+          "uz": "keng"
+        }
+      ]
+    },
+    {
+      "unit": 26,
+      "words": [
+        {
+          "word": "advice",
+          "transcription": "ədˈvʌɪs",
+          "type": "n.",
+          "definition": "Advice is an opinion about what to do.",
+          "example": "→ I don’t know how to study for my exams. Can you give me some advice ?",
+          "uz": "maslahat"
+        },
+        {
+          "word": "along",
+          "transcription": "əˈlɒŋ",
+          "type": "prep.",
+          "definition": "Along means to move from one part of a road, river, etc. to another.",
+          "example": "→ Walk along this tunnel for ten minutes, and you’ll see a door on the left.",
+          "uz": "bo'ylab"
+        },
+        {
+          "word": "attention",
+          "transcription": "əˈtɛnʃ(ə)n",
+          "type": "n.",
+          "definition": "Attention is the notice, thought, or consideration of someone.",
+          "example": "→ His work got the attention of two of his co-workers.",
+          "uz": "diqqat, e'tibor"
+        },
+        {
+          "word": "attract",
+          "transcription": "əˈtrakt",
+          "type": "v.",
+          "definition": "To attract means to make a person or thing come closer or be interested.",
+          "example": "→ The magnet attracted the metal.",
+          "uz": "tortmoq, jalb qilmoq"
+        },
+        {
+          "word": "climb",
+          "transcription": "klʌɪm",
+          "type": "v.",
+          "definition": "To climb means to use your hands and feet to go up on something.",
+          "example": "→ The girls climbed to the top of the mountain.",
+          "uz": "tirmashmoq, chirmashmoq"
+        },
+        {
+          "word": "drop",
+          "transcription": "drɒp",
+          "type": "v.",
+          "definition": "To drop is to fall or allow something to fall.",
+          "example": "→ A small amount of water dropped from the bottle.",
+          "uz": "tomchilamoq, tommoq"
+        },
+        {
+          "word": "final",
+          "transcription": "ˈfʌɪn(ə)l",
+          "type": "adj.",
+          "definition": "If something is final , it is the last part.",
+          "example": "→ In the final part of the film, the man and the woman got married.",
+          "uz": "oxirgi, so'nggi"
+        },
+        {
+          "word": "further",
+          "transcription": "ˈfəːðə",
+          "type": "adj.",
+          "definition": "Further is used to say something is from a distance or time.",
+          "example": "→ The escalator is further along than I thought.",
+          "uz": "uzunroq, uzoqroq"
+        },
+        {
+          "word": "imply",
+          "transcription": "ɪmˈplʌɪ",
+          "type": "v.",
+          "definition": "To imply something is to suggest it without saying it.",
+          "example": "→ The man implied that he wanted the job, but he didn’t say so.",
+          "uz": "nazarda tutmoq, ko'zda tutmoq"
+        },
+        {
+          "word": "maintain",
+          "transcription": "meɪnˈteɪn",
+          "type": "v.",
+          "definition": "To maintain means to make something stay the same.",
+          "example": "→ The balls maintain constant movement.",
+          "uz": "ayni holda saqlamoq"
+        },
+        {
+          "word": "neither",
+          "transcription": "ˈnʌɪðə",
+          "type": "adv.",
+          "definition": "You use neither to connect two negative statements.",
+          "example": "→ Neither the pass on the left nor the pass on the right will lead us home.",
+          "uz": "hech qaysisi, hech biri"
+        },
+        {
+          "word": "otherwise",
+          "transcription": "ˈʌðəwʌɪz",
+          "type": "adv.",
+          "definition": "Otherwise means different or in another way.",
+          "example": "→ It’s good to stay active; otherwise , you’ll gain weight.",
+          "uz": "aks holda"
+        },
+        {
+          "word": "physical",
+          "transcription": "ˈfɪzɪk(ə)l",
+          "type": "adj.",
+          "definition": "If something is physical , it is related to your body and not your mind.",
+          "example": "→ Biking is good for your physical health.",
+          "uz": "jismoniy"
+        },
+        {
+          "word": "prove",
+          "transcription": "pruːv",
+          "type": "v.",
+          "definition": "To prove something is to show that it is true.",
+          "example": "→ My teacher proved the answer on the board.",
+          "uz": "isbotlamoq, dalil keltirmoq"
+        },
+        {
+          "word": "react",
+          "transcription": "rɪˈakt",
+          "type": "v.",
+          "definition": "To react is to act in a certain way because of something that happened.",
+          "example": "→ James reacted badly to the news.",
+          "uz": "hodisaga munosabat bildirmoq"
+        },
+        {
+          "word": "ride",
+          "transcription": "rʌɪd",
+          "type": "v.",
+          "definition": "To ride something is to travel on it. You can ride an animal, a bike, etc.",
+          "example": "→ I will ride a roller-coaster for the first time today.",
+          "uz": "haydamoq, minmoq"
+        },
+        {
+          "word": "situated",
+          "transcription": "ˈsɪtʃʊeɪtid",
+          "type": "adj.",
+          "definition": "If something is situated somewhere, it is in that place.",
+          "example": "→ The white board is situated between the two men.",
+          "uz": "joylashgan, o'rnashgan"
+        },
+        {
+          "word": "society",
+          "transcription": "səˈsʌɪɪti",
+          "type": "n.",
+          "definition": "Society is people and the way that they live.",
+          "example": "→ Society expects people to be good and honest.",
+          "uz": "jamiyat"
+        },
+        {
+          "word": "standard",
+          "transcription": "ˈstandəd",
+          "type": "n.",
+          "definition": "A standard is what people consider normal or good.",
+          "example": "→ This older model TV is below our store’s standards .",
+          "uz": "standard, me'zon"
+        },
+        {
+          "word": "suggest",
+          "transcription": "səˈdʒɛst",
+          "type": "v.",
+          "definition": "To suggest something means to give an idea or plan about it.",
+          "example": "→ He suggested that we go to see his boss.",
+          "uz": "taklif qilmoq, tavsiya qilmoq"
+        }
+      ]
+    },
+    {
+      "unit": 27,
+      "words": [
+        {
+          "word": "actually",
+          "transcription": "ˈaktʃʊəli",
+          "type": "adv.",
+          "definition": "Actually means in fact or really.",
+          "example": "→ My dad looks a little mean, but actually he’s very kind.",
+          "uz": "aslida, rosti"
+        },
+        {
+          "word": "bite",
+          "transcription": "bʌɪt",
+          "type": "n.",
+          "definition": "Bite is the act of using your teeth to cut and tear into something.",
+          "example": "→ The boy took a big bite out of his hamburger.",
+          "uz": "tishlamoq"
+        },
+        {
+          "word": "coast",
+          "transcription": "kəʊst",
+          "type": "n.",
+          "definition": "The coast is the land by an ocean.",
+          "example": "→ I stayed on the southern coast of Australia.",
+          "uz": "sohil, qirg'oq"
+        },
+        {
+          "word": "deal",
+          "transcription": "diːl",
+          "type": "n.",
+          "definition": "A deal is an agreement that you have with another person.",
+          "example": "→ I made a deal with the other company to give us some money.",
+          "uz": "kelishuv, shartnoma"
+        },
+        {
+          "word": "desert",
+          "transcription": "dɪˈzəːt",
+          "type": "n.",
+          "definition": "The desert is an area of land without many plants or water.",
+          "example": "→ Not many plants grow in the desert .",
+          "uz": "cho'l"
+        },
+        {
+          "word": "earthquake",
+          "transcription": "ˈəːθkweɪk",
+          "type": "n.",
+          "definition": "An earthquake is a shaking movement of the ground.",
+          "example": "→ The building shook during the earthquake .",
+          "uz": "zilzila"
+        },
+        {
+          "word": "effective",
+          "transcription": "ɪˈfɛktɪv",
+          "type": "adj.",
+          "definition": "If something is effective , it works well.",
+          "example": "→ Swimming is an effective way to stay healthy.",
+          "uz": "samarali"
+        },
+        {
+          "word": "examine",
+          "transcription": "ɪɡˈzamɪn",
+          "type": "v.",
+          "definition": "To examine something is to look at it carefully.",
+          "example": "→ The doctor examined my eyes today.",
+          "uz": "tekshirib ko'rmoq"
+        },
+        {
+          "word": "false",
+          "transcription": "fɔːls",
+          "type": "adj.",
+          "definition": "If something is false , it is not correct.",
+          "example": "→ If you think the answer is false , press the red button.",
+          "uz": "noto'g'ri, xato"
+        },
+        {
+          "word": "gift",
+          "transcription": "ɡɪft",
+          "type": "n.",
+          "definition": "A gift is something you give someone.",
+          "example": "→ Dave received many gifts for Christmas.",
+          "uz": "sovg'a"
+        },
+        {
+          "word": "hunger",
+          "transcription": "ˈhʌŋɡə",
+          "type": "n.",
+          "definition": "Hunger is the feeling that you get when you need to eat.",
+          "example": "→ After playing all day long, he was filled with hunger .",
+          "uz": "ochlik"
+        },
+        {
+          "word": "imagine",
+          "transcription": "ɪˈmadʒɪn",
+          "type": "v.",
+          "definition": "To imagine something is to think of it in your mind.",
+          "example": "→ Sally imagined herself winning lots of money.",
+          "uz": "tasavvur qilmoq"
+        },
+        {
+          "word": "journey",
+          "transcription": "ˈdʒəːni",
+          "type": "n.",
+          "definition": "A journey is a long trip.",
+          "example": "→ I went on a journey across the country with my parents.",
+          "uz": "sayohat"
+        },
+        {
+          "word": "puzzle",
+          "transcription": "ˈpʌz(ə)l",
+          "type": "n.",
+          "definition": "A puzzle is something that is hard to understand.",
+          "example": "→ The question was a puzzle to him.",
+          "uz": "boshqotirma"
+        },
+        {
+          "word": "quite",
+          "transcription": "kwʌɪt",
+          "type": "adv.",
+          "definition": "Quite is used to say that something is complete or very much.",
+          "example": "→ I think typing on a keyboard is quite easy.",
+          "uz": "juda, rosa"
+        },
+        {
+          "word": "rather",
+          "transcription": "ˈrɑːðə",
+          "type": "adv.",
+          "definition": "Rather is used when you want to do one thing but not the other.",
+          "example": "→ I would rather have the red one than the blue one.",
+          "uz": "ma'qul ko'rmoq"
+        },
+        {
+          "word": "specific",
+          "transcription": "spəˈsɪfɪk",
+          "type": "adj.",
+          "definition": "If something is specific , it is precise or exact.",
+          "example": "→ Please choose a specific place on the map.",
+          "uz": "aniq, muayyan"
+        },
+        {
+          "word": "tour",
+          "transcription": "tʊə",
+          "type": "n.",
+          "definition": "A tour is a short trip in which you see many sights.",
+          "example": "→ I took a tour of Asia and Europe.",
+          "uz": "safar, sayohat"
+        },
+        {
+          "word": "trip",
+          "transcription": "trɪp",
+          "type": "n.",
+          "definition": "A trip is a journey to a certain place.",
+          "example": "→ Ken took a trip to the city yesterday.",
+          "uz": "sayohat, safar"
+        },
+        {
+          "word": "value",
+          "transcription": "ˈvaljuː",
+          "type": "n.",
+          "definition": "If something has value , it is worth a lot of money.",
+          "example": "→ Matthew found a treasure of very high value .",
+          "uz": "qiymat, baho"
+        }
+      ]
+    },
+    {
+      "unit": 28,
+      "words": [
+        {
+          "word": "band",
+          "transcription": "band",
+          "type": "n.",
+          "definition": "A band is a group of people who play music.",
+          "example": "→ My brother is in a rock band .",
+          "uz": "guruh"
+        },
+        {
+          "word": "barely",
+          "transcription": "ˈbɛːli",
+          "type": "adv.",
+          "definition": "Barely means by the smallest amount, almost not.",
+          "example": "→ I barely had enough money to pay for my bus ticket.",
+          "uz": "arang, sal-pal"
+        },
+        {
+          "word": "boring",
+          "transcription": "ˈbɔːrɪŋ",
+          "type": "adj.",
+          "definition": "If something is boring , it is not fun.",
+          "example": "→ I think the Internet is boring .",
+          "uz": "zerikarli"
+        },
+        {
+          "word": "cancel",
+          "transcription": "ˈkans(ə)l",
+          "type": "v.",
+          "definition": "To cancel means to decide that an event or a request will not happen.",
+          "example": "→ She cancelled the rest of her plans because of the rain.",
+          "uz": "bekor qilmoq"
+        },
+        {
+          "word": "driveway",
+          "transcription": "ˈdrʌɪvweɪ",
+          "type": "n.",
+          "definition": "A driveway is a short private road that leads to a person’s home.",
+          "example": "→ The long driveway led us to their new house.",
+          "uz": "tratuar, yo'lak"
+        },
+        {
+          "word": "garbage",
+          "transcription": "ˈɡɑːbɪdʒ",
+          "type": "n.",
+          "definition": "Garbage is waste material like unwanted or spoiled food, bottles, paper, etc.",
+          "example": "→ The boy cleaned up the garbage around his house.",
+          "uz": "chiqindi, axlat"
+        },
+        {
+          "word": "instrument",
+          "transcription": "ˈɪnstrʊm(ə)nt",
+          "type": "n.",
+          "definition": "An instrument is something designed to do a certain task like music.",
+          "example": "→ My favorite musical instrument is the piano.",
+          "uz": "asbob"
+        },
+        {
+          "word": "list",
+          "transcription": "lɪst",
+          "type": "n.",
+          "definition": "A list is a record of information printed with an item on each line.",
+          "example": "→ My mom makes a list of groceries to buy.",
+          "uz": "ro'yhat"
+        },
+        {
+          "word": "magic",
+          "transcription": "ˈmadʒɪk",
+          "type": "n.",
+          "definition": "Magic is the power to do impossible things.",
+          "example": "→ The magician used magic to pull a rabbit out of his hat.",
+          "uz": "sehr, jodu"
+        },
+        {
+          "word": "message",
+          "transcription": "ˈmɛsɪdʒ",
+          "type": "n.",
+          "definition": "A message is a set of words that you send to someone.",
+          "example": "→ I left a message for you in the envelope.",
+          "uz": "xabar"
+        },
+        {
+          "word": "notice",
+          "transcription": "ˈnəʊtɪs",
+          "type": "v.",
+          "definition": "To notice something is to see it for the first time.",
+          "example": "→ Did you notice the view?",
+          "uz": "payqamoq, sezmoq"
+        },
+        {
+          "word": "own",
+          "transcription": "əʊn",
+          "type": "v.",
+          "definition": "To own something means to have it. That thing belongs to you.",
+          "example": "→ My grandfather owns that house.",
+          "uz": "egalik qilmoq"
+        },
+        {
+          "word": "predict",
+          "transcription": "prɪˈdɪkt",
+          "type": "v.",
+          "definition": "To predict something is to say that it will happen.",
+          "example": "→ She predicted that I would get married next year.",
+          "uz": "bashorat qilmoq, oldindan aytmoq"
+        },
+        {
+          "word": "professor",
+          "transcription": "prəˈfɛsə",
+          "type": "n.",
+          "definition": "A professor is a person who teaches in college.",
+          "example": "→ Mike’s science professor knows a lot about physics.",
+          "uz": "professor"
+        },
+        {
+          "word": "rush",
+          "transcription": "rʌʃ",
+          "type": "v.",
+          "definition": "To rush is to go somewhere or do something very quickly.",
+          "example": "→ Nancy rushed to finish her homework.",
+          "uz": "yelmoq, shoshmoq"
+        },
+        {
+          "word": "schedule",
+          "transcription": "ˈʃɛdjuːl",
+          "type": "n.",
+          "definition": "A schedule is a plan that tells you when to do things.",
+          "example": "→ What is your class schedule for today?",
+          "uz": "jadval"
+        },
+        {
+          "word": "share",
+          "transcription": "ʃɛː",
+          "type": "v.",
+          "definition": "To share something is to give some of it to another person.",
+          "example": "→ Jimmy shared his apple with me.",
+          "uz": "bo'lishmoq, baham ko'rmoq"
+        },
+        {
+          "word": "stage",
+          "transcription": "steɪdʒ",
+          "type": "n.",
+          "definition": "A stage is a place where actors or musicians act or sing.",
+          "example": "→ A large screen was on the stage .",
+          "uz": "sahna"
+        },
+        {
+          "word": "storm",
+          "transcription": "stɔːm",
+          "type": "n.",
+          "definition": "A storm is very bad weather. There is a lot of rain or snow.",
+          "example": "→ Did that storm wake you up last night?",
+          "uz": "bo'ron, to'fon"
+        },
+        {
+          "word": "within",
+          "transcription": "wɪðˈɪn",
+          "type": "prep.",
+          "definition": "You use within to say that something is inside another thing.",
+          "example": "→ Within the box, there was a pizza.",
+          "uz": "ichida"
+        }
+      ]
+    },
+    {
+      "unit": 29,
+      "words": [
+        {
+          "word": "advertise",
+          "transcription": "ˈadvətʌɪz",
+          "type": "v.",
+          "definition": "To advertise is to tell people about something on TV, radio, etc.",
+          "example": "→ They used a rabbit to help them advertise their product.",
+          "uz": "reklama qilmoq"
+        },
+        {
+          "word": "assign",
+          "transcription": "əˈsʌɪn",
+          "type": "v.",
+          "definition": "To assign something to someone is to tell them to do it.",
+          "example": "→ I assigned the worker an important task.",
+          "uz": "tayinlamoq, topshirmoq"
+        },
+        {
+          "word": "audience",
+          "transcription": "ˈɔːdɪəns",
+          "type": "n.",
+          "definition": "An audience is a group of people who watch something together.",
+          "example": "→ There was a large audience at the game.",
+          "uz": "auditoriya"
+        },
+        {
+          "word": "breakfast",
+          "transcription": "ˈbrɛkfəst",
+          "type": "n.",
+          "definition": "Breakfast is the first meal of the day.",
+          "example": "→ I eat breakfast at 8:00 every morning.",
+          "uz": "nonushta"
+        },
+        {
+          "word": "competition",
+          "transcription": "kɒmpɪˈtɪʃ(ə)n",
+          "type": "n.",
+          "definition": "A competition is a contest to see who is the best at something.",
+          "example": "→ He won the running competition over the weekend.",
+          "uz": "musobaqa"
+        },
+        {
+          "word": "cool",
+          "transcription": "kuːl",
+          "type": "adj.",
+          "definition": "If the weather is cool , it is a little bit cold.",
+          "example": "→ The weather is cool in the fall.",
+          "uz": "salqin, jindak sovuq"
+        },
+        {
+          "word": "gain",
+          "transcription": "ɡeɪn",
+          "type": "v.",
+          "definition": "If you gain something, you get more of it.",
+          "example": "→ I gained some weight over the summer.",
+          "uz": "olmoq, oshirmoq"
+        },
+        {
+          "word": "importance",
+          "transcription": "ɪmˈpɔːt(ə)ns",
+          "type": "n.",
+          "definition": "Importance means the quality or condition of being needed or valued.",
+          "example": "→ VIPs are people of great importance .",
+          "uz": "ahamiyat"
+        },
+        {
+          "word": "knowledge",
+          "transcription": "ˈnɒlɪdʒ",
+          "type": "n.",
+          "definition": "Knowledge is information that you have about something.",
+          "example": "→ A music teacher should have good knowledge of music.",
+          "uz": "bilim"
+        },
+        {
+          "word": "major",
+          "transcription": "ˈmeɪdʒə",
+          "type": "adj.",
+          "definition": "If something is major , it is big or important.",
+          "example": "→ I have a major problem. My boss wants me to redo my project!",
+          "uz": "muhim, katta"
+        },
+        {
+          "word": "mean",
+          "transcription": "miːn",
+          "type": "adj.",
+          "definition": "Mean describes someone who is unkind or cruel.",
+          "example": "→ My co-worker is a very mean person. He gets angry very quickly.",
+          "uz": "baxil, ziqna"
+        },
+        {
+          "word": "prefer",
+          "transcription": "prɪˈfəː",
+          "type": "v.",
+          "definition": "If you prefer something, you want it more than something else.",
+          "example": "→ I prefer to take the path that will lead me to a bright future.",
+          "uz": "ma'qul ko'rmoq"
+        },
+        {
+          "word": "president",
+          "transcription": "ˈprɛzɪd(ə)nt",
+          "type": "n.",
+          "definition": "A president is the leader of a country.",
+          "example": "→ The president of our country made an important announcement.",
+          "uz": "president"
+        },
+        {
+          "word": "progress",
+          "transcription": "prəˈɡrɛs",
+          "type": "n.",
+          "definition": "Progress is the act of getting closer to doing or finishing something.",
+          "example": "→ Our company made financial progress this year.",
+          "uz": "siljish, o'sish"
+        },
+        {
+          "word": "respect",
+          "transcription": "rɪˈspɛkt",
+          "type": "n.",
+          "definition": "Respect is a good opinion of someone because they are good.",
+          "example": "→ I have great respect for firemen.",
+          "uz": "hurmat"
+        },
+        {
+          "word": "rich",
+          "transcription": "rɪtʃ",
+          "type": "adj.",
+          "definition": "Ifyou are rich , you have a lot of money.",
+          "example": "→ He’s rich . He can buy anything he wants.",
+          "uz": "boy, badavlat"
+        },
+        {
+          "word": "skill",
+          "transcription": "skɪl",
+          "type": "n.",
+          "definition": "A skill is the knowledge and ability that allows you to do something well.",
+          "example": "→ A snowboarder must have the right skills to do well.",
+          "uz": "mahorat"
+        },
+        {
+          "word": "somehow",
+          "transcription": "ˈsʌmhaʊ",
+          "type": "adv.",
+          "definition": "Somehow means in a way or by some means which is not known.",
+          "example": "→ He somehow had to find a way to reach the life preserver.",
+          "uz": "bir amallab"
+        },
+        {
+          "word": "strength",
+          "transcription": "strɛŋkθ",
+          "type": "n.",
+          "definition": "Strength is the physical power that you have.",
+          "example": "→ Exercising will increase your strength and give you more power.",
+          "uz": "kuch, quvvat"
+        },
+        {
+          "word": "vote",
+          "transcription": "vəʊt",
+          "type": "v.",
+          "definition": "To vote is to officially choose between two or more things.",
+          "example": "→ I voted for Billy to be our class president.",
+          "uz": "ovoz bermoq"
+        }
+      ]
+    },
+    {
+      "unit": 30,
+      "words": [
+        {
+          "word": "above",
+          "transcription": "əˈbʌv",
+          "type": "prep.",
+          "definition": "If something is above , it is at a higher level than something else.",
+          "example": "→ He straightened the sign that was above the crowd.",
+          "uz": "tepasida"
+        },
+        {
+          "word": "ahead",
+          "transcription": "əˈhɛd",
+          "type": "adv.",
+          "definition": "If something is ahead of something else, it is in front of it.",
+          "example": "→ The blue car drove on ahead of us.",
+          "uz": "old tarafida"
+        },
+        {
+          "word": "amount",
+          "transcription": "əˈmaʊnt",
+          "type": "n.",
+          "definition": "An amount is how much there is of something.",
+          "example": "→ Can I use my card to pay for the entire amount ?",
+          "uz": "miqdor"
+        },
+        {
+          "word": "belief",
+          "transcription": "bɪˈliːf",
+          "type": "n.",
+          "definition": "A belief is a strong feeling that something is correct or true.",
+          "example": "→ A preacher or priest should have a strong belief in God.",
+          "uz": "ishonch"
+        },
+        {
+          "word": "center",
+          "transcription": "ˈsɛntə",
+          "type": "n.",
+          "definition": "The center of something is the middle of it.",
+          "example": "→ The center of a dart board is the most important spot.",
+          "uz": "markaz"
+        },
+        {
+          "word": "common",
+          "transcription": "ˈkɒmən",
+          "type": "adj.",
+          "definition": "If something is common , it happens often or there is much of it.",
+          "example": "→ It is common for snow to fall in the winter.",
+          "uz": "odatiy"
+        },
+        {
+          "word": "cost",
+          "transcription": "kɒst",
+          "type": "v.",
+          "definition": "To cost is to require expenditure or payment.",
+          "example": "→ These designer shoes cost more than the regular ones.",
+          "uz": "narx turmoq"
+        },
+        {
+          "word": "demonstrate",
+          "transcription": "ˈdɛmənstreɪt",
+          "type": "v.",
+          "definition": "To demonstrate something is to show how it is done.",
+          "example": "→ She demonstrated her plan to her co-workers.",
+          "uz": "ko'rsatmoq"
+        },
+        {
+          "word": "different",
+          "transcription": "ˈdɪf(ə)r(ə)nt",
+          "type": "adj.",
+          "definition": "Different describes someone or something that is not the same as others.",
+          "example": "→ Each of my sisters has a different hair style from one another.",
+          "uz": "turlicha, o'zgacha"
+        },
+        {
+          "word": "evidence",
+          "transcription": "ˈɛvɪd(ə)ns",
+          "type": "n.",
+          "definition": "Evidence is a fact or thing that you use to prove something.",
+          "example": "→ He used the pictures as evidence that UFOs are real.",
+          "uz": "dalil, isbot"
+        },
+        {
+          "word": "honesty",
+          "transcription": "ˈɒnɪsti",
+          "type": "n.",
+          "definition": "Honesty means the quality of being truthful or honest.",
+          "example": "→ A courtroom should be a place of honesty .",
+          "uz": "odillik, oqillik"
+        },
+        {
+          "word": "idiom",
+          "transcription": "ˈɪdɪəm",
+          "type": "n.",
+          "definition": "An idiom is a phrase with a meaning different from its words.",
+          "example": "→ The idiom “when pigs fly” means that something will never happen.",
+          "uz": "idioma"
+        },
+        {
+          "word": "independent",
+          "transcription": "ɪndɪˈpɛnd(ə)nt",
+          "type": "adj.",
+          "definition": "If something is independent , it is not controlled by something else.",
+          "example": "→ She chose to live an independent life in the country.",
+          "uz": "mustaqil"
+        },
+        {
+          "word": "inside",
+          "transcription": "ɪnˈsʌɪd",
+          "type": "n.",
+          "definition": "Inside means the inner part, space or side of something.",
+          "example": "→ The inside of the box was empty.",
+          "uz": "ichki qism"
+        },
+        {
+          "word": "master",
+          "transcription": "ˈmɑːstə",
+          "type": "n.",
+          "definition": "A master is a person who is very good at something.",
+          "example": "→ My brother is a master of taekwondo.",
+          "uz": "master, usta"
+        },
+        {
+          "word": "memory",
+          "transcription": "ˈmɛm(ə)ri",
+          "type": "n.",
+          "definition": "A memory is something you remember.",
+          "example": "→ The memory of my first time in the city will always be the best.",
+          "uz": "hotira, yod"
+        },
+        {
+          "word": "proper",
+          "transcription": "ˈprɒpə",
+          "type": "adj.",
+          "definition": "If something is proper , it is right.",
+          "example": "→ It is not proper to throw your garbage on the road.",
+          "uz": "odobdan, o'rinli"
+        },
+        {
+          "word": "scan",
+          "transcription": "skan",
+          "type": "v.",
+          "definition": "To scan something is to look at it very carefully.",
+          "example": "→ You must scan each person closely.",
+          "uz": "qarab chiqmaq"
+        },
+        {
+          "word": "section",
+          "transcription": "ˈsɛkʃ(ə)n",
+          "type": "n.",
+          "definition": "A section is a part of something larger.",
+          "example": "→ The green section of the graph is the most important part.",
+          "uz": "qism, bo'lim"
+        },
+        {
+          "word": "surface",
+          "transcription": "ˈsəːfɪs",
+          "type": "n.",
+          "definition": "The surface of something is the top part or outside of it.",
+          "example": "→ The surface of the moon is very rough.",
+          "uz": "yuza, sirt"
+        }
+      ]
+    }
+  ]
+}

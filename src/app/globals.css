@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Kunduzgi mavzu: och havorang, yorqin "daftar" foni */
+:root {
+  --bg: #f4f7fc;
+  --bg-dots: rgba(45, 140, 255, 0.13);
+  --surface: #ffffff;
+  --surface-2: #e8effa;
+  --ink: #1f2a44;
+  --ink-soft: #66708a;
+  --line: #d9e3f2;
+  --shade: rgba(31, 42, 68, 0.1);
+  color-scheme: light;
+}
+
+/* Tungi mavzu: to'q dengiz-ko'k, rangli aksentlar saqlanadi */
+.dark {
+  --bg: #0f1a2e;
+  --bg-dots: rgba(120, 170, 255, 0.1);
+  --surface: #182a44;
+  --surface-2: #1f3453;
+  --ink: #eef3fb;
+  --ink-soft: #9fb2cc;
+  --line: #2a4166;
+  --shade: rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+
+  --color-brand: #2d8cff;
+  --color-brand-dark: #1b6fd6;
+  --color-sun: #ffc23d;
+  --color-sun-dark: #d69b0b;
+  --color-mint: #22c38e;
+  --color-mint-dark: #159a6d;
+  --color-coral: #ff6b6b;
+  --color-coral-dark: #d94848;
+  --color-sky: #3ba8ff;
+  --color-sky-dark: #1c80d6;
+  --color-orange: #ff9a3c;
+  --color-orange-dark: #d9741a;
+
+  --font-sans: var(--font-nunito);
+}
+
+html,
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--bg-dots) 1.6px, transparent 1.6px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* "Bosiladigan" 3D tugma: pastida soya, bosilganda cho'kadi */
+.btn-3d {
+  box-shadow: 0 5px 0 var(--btn-shade, rgba(0, 0, 0, 0.18));
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+}
+.btn-3d:hover {
+  filter: brightness(1.04);
+}
+.btn-3d:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 var(--btn-shade, rgba(0, 0, 0, 0.18));
+}
+
+.card {
+  background: var(--surface);
+  border: 2px solid var(--line);
+  box-shadow: 0 4px 0 var(--line);
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.85); opacity: 0; }
+  70% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes slide-up {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-pop { animation: pop-in 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
+.animate-shake { animation: shake 0.4s ease; }
+.animate-float { animation: float 3.2s ease-in-out infinite; }
+.animate-slide-up { animation: slide-up 0.3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop, .animate-shake, .animate-float, .animate-slide-up { animation: none; }
+}
+
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}

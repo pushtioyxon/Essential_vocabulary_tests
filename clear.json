@@ -1,0 +1,3155 @@
+{
+  "book": 1,
+  "units": [
+    {
+      "unit": 1,
+      "words": [
+        {
+          "word": "afraid",
+          "uz": "qo'rqqan, cho'chigan",
+          "type": "adj."
+        },
+        {
+          "word": "agree",
+          "uz": "fikrga qo'shilmoq, rozi bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "angry",
+          "uz": "jahli chiqqan, badjahl",
+          "type": "adj."
+        },
+        {
+          "word": "arrive",
+          "uz": "yetib kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "attack",
+          "uz": "hujum qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "bottom",
+          "uz": "tag, pastki qism",
+          "type": "n."
+        },
+        {
+          "word": "clever",
+          "uz": "aqlli, ziyrak",
+          "type": "adj."
+        },
+        {
+          "word": "cruel",
+          "uz": "shavqatsiz, berahm",
+          "type": "adj."
+        },
+        {
+          "word": "finally",
+          "uz": "axiyri, vanihoyat",
+          "type": "adv."
+        },
+        {
+          "word": "hide",
+          "uz": "yashirinmoq, bekinmoq",
+          "type": "v."
+        },
+        {
+          "word": "hunt",
+          "uz": "ov qilmoq, ovlamoq",
+          "type": "v."
+        },
+        {
+          "word": "lot",
+          "uz": "juda ko'p",
+          "type": "n."
+        },
+        {
+          "word": "middle",
+          "uz": "o'rta",
+          "type": "n."
+        },
+        {
+          "word": "moment",
+          "uz": "sekund, on, zum",
+          "type": "n."
+        },
+        {
+          "word": "pleased",
+          "uz": "hursand, mamnun",
+          "type": "adj."
+        },
+        {
+          "word": "promise",
+          "uz": "vada bermoq",
+          "type": "v."
+        },
+        {
+          "word": "reply",
+          "uz": "javob bermoq",
+          "type": "v."
+        },
+        {
+          "word": "safe",
+          "uz": "xavfsiz, bexatar",
+          "type": "adj."
+        },
+        {
+          "word": "trick",
+          "uz": "xiyla, nayrang, fokus",
+          "type": "n."
+        },
+        {
+          "word": "well",
+          "uz": "yaxshi",
+          "type": "adv."
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "words": [
+        {
+          "word": "adventure",
+          "uz": "sarguzasht",
+          "type": "n."
+        },
+        {
+          "word": "approach",
+          "uz": "yaqinlashtirmoq, yaqin kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "carefully",
+          "uz": "e'tibor bilan, ehtiyotkorlik bilan",
+          "type": "adv."
+        },
+        {
+          "word": "chemical",
+          "uz": "kimyoviy modda",
+          "type": "n."
+        },
+        {
+          "word": "create",
+          "uz": "yaratmoq, yasamoq",
+          "type": "v."
+        },
+        {
+          "word": "evil",
+          "uz": "yomon, yovuz",
+          "type": "adj."
+        },
+        {
+          "word": "experiment",
+          "uz": "tajriba, sinov",
+          "type": "n."
+        },
+        {
+          "word": "kill",
+          "uz": "o'ldirmoq",
+          "type": "v."
+        },
+        {
+          "word": "laboratory",
+          "uz": "laboratoriya",
+          "type": "n."
+        },
+        {
+          "word": "laugh",
+          "uz": "kulgi",
+          "type": "n."
+        },
+        {
+          "word": "loud",
+          "uz": "shovqinli, baland",
+          "type": "adj."
+        },
+        {
+          "word": "nervous",
+          "uz": "xavotirlangan, xavotirga tushgan",
+          "type": "adj."
+        },
+        {
+          "word": "noise",
+          "uz": "shovqin, yoqimsiz ovoz",
+          "type": "n."
+        },
+        {
+          "word": "project",
+          "uz": "yumush, mahsus topshiriq",
+          "type": "n."
+        },
+        {
+          "word": "scare",
+          "uz": "qo'rqitmoq, daxshatga solmoq",
+          "type": "v."
+        },
+        {
+          "word": "secret",
+          "uz": "sir",
+          "type": "n."
+        },
+        {
+          "word": "shout",
+          "uz": "baqirmoq, qichqirmoq",
+          "type": "v."
+        },
+        {
+          "word": "smell",
+          "uz": "hidlamoq, hidlab ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "terrible",
+          "uz": "juda yomon",
+          "type": "adj."
+        },
+        {
+          "word": "worse",
+          "uz": "yomonroq",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "words": [
+        {
+          "word": "alien",
+          "uz": "o'zga sayyoralik",
+          "type": "n."
+        },
+        {
+          "word": "among",
+          "uz": "orasida o'rtasida",
+          "type": "prep."
+        },
+        {
+          "word": "chart",
+          "uz": "diagramma",
+          "type": "n."
+        },
+        {
+          "word": "cloud",
+          "uz": "bulut",
+          "type": "n."
+        },
+        {
+          "word": "comprehend",
+          "uz": "tushunmoq, anglamoq",
+          "type": "v."
+        },
+        {
+          "word": "describe",
+          "uz": "tasvirlamoq",
+          "type": "v."
+        },
+        {
+          "word": "ever",
+          "uz": "qachon bo'lmasin, ilgari",
+          "type": "adv."
+        },
+        {
+          "word": "fail",
+          "uz": "muvaffaqiyatsizlikka uchramoq",
+          "type": "v."
+        },
+        {
+          "word": "friendly",
+          "uz": "mehribon, g'amxo'r, do'stona",
+          "type": "adj."
+        },
+        {
+          "word": "grade",
+          "uz": "baho",
+          "type": "n."
+        },
+        {
+          "word": "instead",
+          "uz": "o'rniga",
+          "type": "adv."
+        },
+        {
+          "word": "library",
+          "uz": "kutubxona",
+          "type": "n."
+        },
+        {
+          "word": "planet",
+          "uz": "planeta, sayyora",
+          "type": "n."
+        },
+        {
+          "word": "report",
+          "uz": "hisobot, o'quvchi tabeli",
+          "type": "n."
+        },
+        {
+          "word": "several",
+          "uz": "bir talay, bir nechta",
+          "type": "adj."
+        },
+        {
+          "word": "solve",
+          "uz": "yechmoq, javob topmoq",
+          "type": "v."
+        },
+        {
+          "word": "suddenly",
+          "uz": "to'satdan, kutilmaganda, birdaniga",
+          "type": "adv."
+        },
+        {
+          "word": "suppose",
+          "uz": "deb o'ylamoq, taxmin qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "universe",
+          "uz": "koinot",
+          "type": "n."
+        },
+        {
+          "word": "view",
+          "uz": "qaramoq, ko'rmoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "words": [
+        {
+          "word": "appropriate",
+          "uz": "mos, to'g'ri, muvofiq",
+          "type": "adj."
+        },
+        {
+          "word": "avoid",
+          "uz": "yaqinlashmaslik, chetda turmoq",
+          "type": "v."
+        },
+        {
+          "word": "behave",
+          "uz": "o'zini tutmoq, odob saqlamoq",
+          "type": "v."
+        },
+        {
+          "word": "calm",
+          "uz": "xotirjam",
+          "type": "adj."
+        },
+        {
+          "word": "concern",
+          "uz": "tashvish, g'am",
+          "type": "n."
+        },
+        {
+          "word": "content",
+          "uz": "xursand, shod",
+          "type": "adj."
+        },
+        {
+          "word": "expect",
+          "uz": "umid qilmoq, ishonmoq, kutmoq",
+          "type": "v."
+        },
+        {
+          "word": "frequently",
+          "uz": "tez-tez",
+          "type": "adv."
+        },
+        {
+          "word": "habit",
+          "uz": "odat",
+          "type": "n."
+        },
+        {
+          "word": "instruct",
+          "uz": "ta'lim bermoq",
+          "type": "v."
+        },
+        {
+          "word": "issue",
+          "uz": "masala, muammo",
+          "type": "n."
+        },
+        {
+          "word": "none",
+          "uz": "hech qancha",
+          "type": "pron."
+        },
+        {
+          "word": "patient",
+          "uz": "sabrli, toqatli",
+          "type": "adj."
+        },
+        {
+          "word": "positive",
+          "uz": "ijobiy, porloq",
+          "type": "adj."
+        },
+        {
+          "word": "punish",
+          "uz": "jazolamoq",
+          "type": "v."
+        },
+        {
+          "word": "represent",
+          "uz": "vakil bo'lmoq, vakillik qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "shake",
+          "uz": "silkitmoq, siltamoq, silkinmoq",
+          "type": "v."
+        },
+        {
+          "word": "spread",
+          "uz": "tarqalmoq, surkamoq, surtmoq",
+          "type": "v."
+        },
+        {
+          "word": "stroll",
+          "uz": "sayr qilmoq, aylanib kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "village",
+          "uz": "qishloq, ovul",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "words": [
+        {
+          "word": "aware",
+          "uz": "xabardor, ogoh",
+          "type": "adj."
+        },
+        {
+          "word": "badly",
+          "uz": "yomon, jiddiy",
+          "type": "adv."
+        },
+        {
+          "word": "belong",
+          "uz": "tegishli bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "continue",
+          "uz": "davom etmoq/ettirmoq",
+          "type": "v."
+        },
+        {
+          "word": "error",
+          "uz": "xato",
+          "type": "n."
+        },
+        {
+          "word": "experience",
+          "uz": "taassurot, kechinma",
+          "type": "n."
+        },
+        {
+          "word": "field",
+          "uz": "keng maydon, dala",
+          "type": "n."
+        },
+        {
+          "word": "hurt",
+          "uz": "jarohatlamoq, jarohat yetkazmoq",
+          "type": "v."
+        },
+        {
+          "word": "judgment",
+          "uz": "qaror qabul qilish, fikr",
+          "type": "n."
+        },
+        {
+          "word": "likely",
+          "uz": "ehtimol, balki, mumkin",
+          "type": "adv."
+        },
+        {
+          "word": "normal",
+          "uz": "odatiy, har doimgi",
+          "type": "adj."
+        },
+        {
+          "word": "rare",
+          "uz": "kamdan-kam, noyob, kamyob",
+          "type": "adj."
+        },
+        {
+          "word": "relax",
+          "uz": "dam olmoq, hordiq chiqarmoq",
+          "type": "v."
+        },
+        {
+          "word": "request",
+          "uz": "so'ramoq",
+          "type": "v."
+        },
+        {
+          "word": "reside",
+          "uz": "muayyan yashamoq, istiqomat qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "result",
+          "uz": "natija, oqibat",
+          "type": "n."
+        },
+        {
+          "word": "roll",
+          "uz": "yumalatmoq, dumalatmoq",
+          "type": "v."
+        },
+        {
+          "word": "since",
+          "uz": "-dan beri, buyon",
+          "type": "prep."
+        },
+        {
+          "word": "visible",
+          "uz": "ko'zga ko'rinarli, ko'rinib turgan",
+          "type": "adj."
+        },
+        {
+          "word": "wild",
+          "uz": "yovvoyi",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "words": [
+        {
+          "word": "advantage",
+          "uz": "ustun jihat, foyda",
+          "type": "n."
+        },
+        {
+          "word": "cause",
+          "uz": "sabab bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "choice",
+          "uz": "tanlash imkoniyati",
+          "type": "n."
+        },
+        {
+          "word": "community",
+          "uz": "jamiyat, jamoa",
+          "type": "n."
+        },
+        {
+          "word": "dead",
+          "uz": "o'lgan, o'lik",
+          "type": "adj."
+        },
+        {
+          "word": "distance",
+          "uz": "masofa",
+          "type": "n."
+        },
+        {
+          "word": "escape",
+          "uz": "qochib qutilmoq",
+          "type": "v."
+        },
+        {
+          "word": "face",
+          "uz": "duch kelmoq, yuzlanmoq",
+          "type": "v."
+        },
+        {
+          "word": "follow",
+          "uz": "ortidan bormoq, ergashmoq",
+          "type": "v."
+        },
+        {
+          "word": "fright",
+          "uz": "qo'rquv, vahima",
+          "type": "n."
+        },
+        {
+          "word": "ghost",
+          "uz": "rux, arvoh",
+          "type": "n."
+        },
+        {
+          "word": "individual",
+          "uz": "individ, kishi",
+          "type": "n."
+        },
+        {
+          "word": "pet",
+          "uz": "uy hayvoni",
+          "type": "n."
+        },
+        {
+          "word": "reach",
+          "uz": "yetib bormoq",
+          "type": "v."
+        },
+        {
+          "word": "return",
+          "uz": "qaytib kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "survive",
+          "uz": "tirik qolmoq, saqlab qolmoq",
+          "type": "v."
+        },
+        {
+          "word": "upset",
+          "uz": "xafa, tushkun",
+          "type": "adj."
+        },
+        {
+          "word": "voice",
+          "uz": "ovoz, tovush",
+          "type": "n."
+        },
+        {
+          "word": "weather",
+          "uz": "ob-havo",
+          "type": "n."
+        },
+        {
+          "word": "wise",
+          "uz": "aqlli, dono",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "words": [
+        {
+          "word": "allow",
+          "uz": "ruxsat bermoq, imkoniyat bermoq",
+          "type": "v."
+        },
+        {
+          "word": "announce",
+          "uz": "e'lon qilmoq, ma'lum qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "beside",
+          "uz": "yonma-yon, yonida",
+          "type": "prep."
+        },
+        {
+          "word": "challenge",
+          "uz": "qiyinchilik, mushkul ish",
+          "type": "n."
+        },
+        {
+          "word": "claim",
+          "uz": "tasdiqlamoq, maqullamoq",
+          "type": "v."
+        },
+        {
+          "word": "condition",
+          "uz": "ahvol, holat",
+          "type": "n."
+        },
+        {
+          "word": "contribute",
+          "uz": "xayr qilmoq, hissa qo'shmoq",
+          "type": "v."
+        },
+        {
+          "word": "difference",
+          "uz": "farq, tafovut",
+          "type": "n."
+        },
+        {
+          "word": "divide",
+          "uz": "taqsimlamoq, bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "expert",
+          "uz": "ekspert, mutaxassis, usta",
+          "type": "n."
+        },
+        {
+          "word": "famous",
+          "uz": "mashhur, taniqli",
+          "type": "adj."
+        },
+        {
+          "word": "force",
+          "uz": "kuch, qudrat",
+          "type": "n."
+        },
+        {
+          "word": "harm",
+          "uz": "jabr, jarohat",
+          "type": "n."
+        },
+        {
+          "word": "lay",
+          "uz": "qo'ymoq",
+          "type": "v."
+        },
+        {
+          "word": "peace",
+          "uz": "tinchlik",
+          "type": "n."
+        },
+        {
+          "word": "prince",
+          "uz": "shahzoda, valiahd",
+          "type": "n."
+        },
+        {
+          "word": "protect",
+          "uz": "himoya qilmoq, asramoq",
+          "type": "v."
+        },
+        {
+          "word": "sense",
+          "uz": "sezmoq, his qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "sudden",
+          "uz": "kutilmagan, tasodifiy",
+          "type": "adj."
+        },
+        {
+          "word": "therefore",
+          "uz": "shu sababli, shuning uchun",
+          "type": "adv."
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "words": [
+        {
+          "word": "accept",
+          "uz": "qabul qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "arrange",
+          "uz": "joy-joyiga qo'ymoq, tartibga keltirmoq",
+          "type": "v."
+        },
+        {
+          "word": "attend",
+          "uz": "bormoq",
+          "type": "v."
+        },
+        {
+          "word": "balance",
+          "uz": "muvozanat saqlamoq",
+          "type": "v."
+        },
+        {
+          "word": "contrast",
+          "uz": "katta farq",
+          "type": "n"
+        },
+        {
+          "word": "encourage",
+          "uz": "ruhlantirmoq, ruhini ko'tarmoq",
+          "type": "v."
+        },
+        {
+          "word": "familiar",
+          "uz": "tanish, qadrdon",
+          "type": "adj."
+        },
+        {
+          "word": "grab",
+          "uz": "uzmoq, olmoq",
+          "type": "v."
+        },
+        {
+          "word": "hang",
+          "uz": "osmoq, ilmoq",
+          "type": "v."
+        },
+        {
+          "word": "huge",
+          "uz": "katta, ulkan",
+          "type": "adj."
+        },
+        {
+          "word": "necessary",
+          "uz": "shart, zarur",
+          "type": "adj."
+        },
+        {
+          "word": "pattern",
+          "uz": "uslub, yo'nalish, yo'l",
+          "type": "n."
+        },
+        {
+          "word": "propose",
+          "uz": "taklif qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "purpose",
+          "uz": "maqsad",
+          "type": "n."
+        },
+        {
+          "word": "release",
+          "uz": "qo'yib yubormoq, ozod qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "require",
+          "uz": "talab qilinmoq, talab qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "single",
+          "uz": "bitta, bir dona",
+          "type": "adj."
+        },
+        {
+          "word": "success",
+          "uz": "muvaffaqiyat, yutuq",
+          "type": "n."
+        },
+        {
+          "word": "tear",
+          "uz": "yirtmoq",
+          "type": "v."
+        },
+        {
+          "word": "theory",
+          "uz": "nazariya",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "words": [
+        {
+          "word": "against",
+          "uz": "ro'baro, qarama-qarshi yo'nalishda",
+          "type": "prep."
+        },
+        {
+          "word": "beach",
+          "uz": "sohil, plyaj",
+          "type": "n."
+        },
+        {
+          "word": "damage",
+          "uz": "shikastlamoq",
+          "type": "v."
+        },
+        {
+          "word": "discover",
+          "uz": "topmoq, kashf qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "emotion",
+          "uz": "emotsiya, ruhiy kechinma",
+          "type": "n."
+        },
+        {
+          "word": "fix",
+          "uz": "tuzatmoq, ta'mirlamoq, hal etmoq",
+          "type": "v."
+        },
+        {
+          "word": "frank",
+          "uz": "ochiq, samiymiy",
+          "type": "adj."
+        },
+        {
+          "word": "identify",
+          "uz": "tanib bilmoq",
+          "type": "v."
+        },
+        {
+          "word": "island",
+          "uz": "orol",
+          "type": "n."
+        },
+        {
+          "word": "ocean",
+          "uz": "ocean, ummon",
+          "type": "n."
+        },
+        {
+          "word": "perhaps",
+          "uz": "ehtimol, balki",
+          "type": "adv."
+        },
+        {
+          "word": "pleasant",
+          "uz": "yoqimli",
+          "type": "adj."
+        },
+        {
+          "word": "prevent",
+          "uz": "to'sqinlik qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "rock",
+          "uz": "tosh",
+          "type": "n."
+        },
+        {
+          "word": "save",
+          "uz": "asramoq, saqlamoq",
+          "type": "v."
+        },
+        {
+          "word": "step",
+          "uz": "yurmoq, qadam tashlamoq",
+          "type": "v."
+        },
+        {
+          "word": "still",
+          "uz": "hali ham, haligacha",
+          "type": "adv."
+        },
+        {
+          "word": "taste",
+          "uz": "ta'm, maza",
+          "type": "n."
+        },
+        {
+          "word": "throw",
+          "uz": "irg'itmoq, uloqtirmoq",
+          "type": "v."
+        },
+        {
+          "word": "wave",
+          "uz": "to'lqin, mavj",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 10,
+      "words": [
+        {
+          "word": "benefit",
+          "uz": "foyda, ustun jihat",
+          "type": "n."
+        },
+        {
+          "word": "certain",
+          "uz": "ishonchi komil",
+          "type": "adj."
+        },
+        {
+          "word": "chance",
+          "uz": "imkoniyat, shans",
+          "type": "n."
+        },
+        {
+          "word": "effect",
+          "uz": "ta'sir, samara",
+          "type": "n."
+        },
+        {
+          "word": "essential",
+          "uz": "juda muhim, zarur(iy)",
+          "type": "adj."
+        },
+        {
+          "word": "far",
+          "uz": "uzoq, olis",
+          "type": "adj."
+        },
+        {
+          "word": "focus",
+          "uz": "diqqatini qaratmoq",
+          "type": "v."
+        },
+        {
+          "word": "function",
+          "uz": "funksiya, vazifa",
+          "type": "n."
+        },
+        {
+          "word": "grass",
+          "uz": "maysa, o't",
+          "type": "n."
+        },
+        {
+          "word": "guard",
+          "uz": "qo'riqlamoq",
+          "type": "v."
+        },
+        {
+          "word": "image",
+          "uz": "rasm, ko'rinish",
+          "type": "v."
+        },
+        {
+          "word": "immediate",
+          "uz": "tezkor",
+          "type": "adj."
+        },
+        {
+          "word": "primary",
+          "uz": "asosiy, birinchi darajali",
+          "type": "adj."
+        },
+        {
+          "word": "proud",
+          "uz": "faxrlangan",
+          "type": "adj."
+        },
+        {
+          "word": "remain",
+          "uz": "qolmoq",
+          "type": "v."
+        },
+        {
+          "word": "rest",
+          "uz": "dam olmoq",
+          "type": "v."
+        },
+        {
+          "word": "separate",
+          "uz": "alohida, ajralgan, bo'lak",
+          "type": "v."
+        },
+        {
+          "word": "site",
+          "uz": "joy",
+          "type": "n."
+        },
+        {
+          "word": "tail",
+          "uz": "dum",
+          "type": "n."
+        },
+        {
+          "word": "trouble",
+          "uz": "muammo, qiyinchilik",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 11,
+      "words": [
+        {
+          "word": "anymore",
+          "uz": "ortiq, boshqa",
+          "type": "adv."
+        },
+        {
+          "word": "asleep",
+          "uz": "uxlayotgan, uyquda",
+          "type": "adj."
+        },
+        {
+          "word": "berry",
+          "uz": "malina",
+          "type": "n."
+        },
+        {
+          "word": "collect",
+          "uz": "to'plamoq, yig'moq",
+          "type": "v."
+        },
+        {
+          "word": "compete",
+          "uz": "musobaqalashmoq",
+          "type": "v."
+        },
+        {
+          "word": "conversation",
+          "uz": "suhbat, muloqot",
+          "type": "n."
+        },
+        {
+          "word": "creature",
+          "uz": "jonivor, tirik mavjudod",
+          "type": "n."
+        },
+        {
+          "word": "decision",
+          "uz": "qaror",
+          "type": "n."
+        },
+        {
+          "word": "either",
+          "uz": "ikkisidan biri",
+          "type": "conj."
+        },
+        {
+          "word": "forest",
+          "uz": "o'rmon",
+          "type": "n."
+        },
+        {
+          "word": "ground",
+          "uz": "yer",
+          "type": "n."
+        },
+        {
+          "word": "introduce",
+          "uz": "tanishtirmoq",
+          "type": "v."
+        },
+        {
+          "word": "marry",
+          "uz": "turmush qurmoq",
+          "type": "v."
+        },
+        {
+          "word": "prepare",
+          "uz": "tayyorlanmoq, tayyorlamoq",
+          "type": "v."
+        },
+        {
+          "word": "sail",
+          "uz": "qayiqda suzmoq, suzib ketmoq",
+          "type": "v."
+        },
+        {
+          "word": "serious",
+          "uz": "jiddiy, og'ir",
+          "type": "adj."
+        },
+        {
+          "word": "spend",
+          "uz": "o'tkazmoq",
+          "type": "v."
+        },
+        {
+          "word": "strange",
+          "uz": "noodatiy, g'alati",
+          "type": "adj."
+        },
+        {
+          "word": "truth",
+          "uz": "haqiqat",
+          "type": "n."
+        },
+        {
+          "word": "wake",
+          "uz": "uyg'onmoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 12,
+      "words": [
+        {
+          "word": "alone",
+          "uz": "yolg'iz",
+          "type": "adj."
+        },
+        {
+          "word": "apartment",
+          "uz": "kvartira",
+          "type": "n."
+        },
+        {
+          "word": "article",
+          "uz": "maqola",
+          "type": "n."
+        },
+        {
+          "word": "artist",
+          "uz": "rassom",
+          "type": "n."
+        },
+        {
+          "word": "attitude",
+          "uz": "munosabat, muomala",
+          "type": "n."
+        },
+        {
+          "word": "compare",
+          "uz": "taqqoslamoq, solishtirmoq",
+          "type": "v."
+        },
+        {
+          "word": "judge",
+          "uz": "baho bermoq",
+          "type": "v."
+        },
+        {
+          "word": "magazine",
+          "uz": "jurnal",
+          "type": "n."
+        },
+        {
+          "word": "material",
+          "uz": "material, xom-ashyo",
+          "type": "n."
+        },
+        {
+          "word": "meal",
+          "uz": "ovqatlanish payti, taom",
+          "type": "n."
+        },
+        {
+          "word": "method",
+          "uz": "metod, usul",
+          "type": "n."
+        },
+        {
+          "word": "neighbor",
+          "uz": "qo'shni",
+          "type": "n."
+        },
+        {
+          "word": "professional",
+          "uz": "kasbiy, professional",
+          "type": "adj."
+        },
+        {
+          "word": "profit",
+          "uz": "foyda",
+          "type": "n."
+        },
+        {
+          "word": "quality",
+          "uz": "sifat",
+          "type": "n."
+        },
+        {
+          "word": "shape",
+          "uz": "shakl",
+          "type": "n."
+        },
+        {
+          "word": "space",
+          "uz": "bo'sh joy",
+          "type": "n."
+        },
+        {
+          "word": "stair",
+          "uz": "zina, pillapoya",
+          "type": "n."
+        },
+        {
+          "word": "symbol",
+          "uz": "ramz, belgi",
+          "type": "n."
+        },
+        {
+          "word": "thin",
+          "uz": "oriq, ozg'in",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 13,
+      "words": [
+        {
+          "word": "blood",
+          "uz": "qon",
+          "type": "n."
+        },
+        {
+          "word": "burn",
+          "uz": "olovda yoqmoq",
+          "type": "v."
+        },
+        {
+          "word": "cell",
+          "uz": "kamera (turmada)",
+          "type": "n."
+        },
+        {
+          "word": "contain",
+          "uz": "o'z ichiga olmoq",
+          "type": "v."
+        },
+        {
+          "word": "correct",
+          "uz": "to'g'ri, bexato",
+          "type": "adj."
+        },
+        {
+          "word": "crop",
+          "uz": "hosil, o'rim",
+          "type": "n."
+        },
+        {
+          "word": "demand",
+          "uz": "talab qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "equal",
+          "uz": "teng, barobar",
+          "type": "adj."
+        },
+        {
+          "word": "feed",
+          "uz": "ovqatlantirmoq",
+          "type": "v."
+        },
+        {
+          "word": "hole",
+          "uz": "teshik, chuqurcha",
+          "type": "n."
+        },
+        {
+          "word": "increase",
+          "uz": "oshirmoq, ko'tarmoq",
+          "type": "v."
+        },
+        {
+          "word": "lord",
+          "uz": "lord",
+          "type": "n."
+        },
+        {
+          "word": "owe",
+          "uz": "qarz bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "position",
+          "uz": "pozitsiya, holat",
+          "type": "n."
+        },
+        {
+          "word": "raise",
+          "uz": "ko'tarmoq",
+          "type": "v."
+        },
+        {
+          "word": "responsible",
+          "uz": "aqlli, mas'uliyatli",
+          "type": "adj."
+        },
+        {
+          "word": "sight",
+          "uz": "manzara",
+          "type": "n."
+        },
+        {
+          "word": "spot",
+          "uz": "joy, makon",
+          "type": "n."
+        },
+        {
+          "word": "structure",
+          "uz": "imorat, bino",
+          "type": "n."
+        },
+        {
+          "word": "whole",
+          "uz": "barcha, butun",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 14,
+      "words": [
+        {
+          "word": "coach",
+          "uz": "murabbiy, trener",
+          "type": "n."
+        },
+        {
+          "word": "control",
+          "uz": "nazorat qilmoq, boshqarmoq",
+          "type": "v."
+        },
+        {
+          "word": "description",
+          "uz": "tavsiv, ta'rif",
+          "type": "n."
+        },
+        {
+          "word": "direct",
+          "uz": "to'g'ridan-to'g'ri",
+          "type": "adj."
+        },
+        {
+          "word": "exam",
+          "uz": "imtixon",
+          "type": "n."
+        },
+        {
+          "word": "example",
+          "uz": "misol, namuna",
+          "type": "n."
+        },
+        {
+          "word": "limit",
+          "uz": "me'yor",
+          "type": "n."
+        },
+        {
+          "word": "local",
+          "uz": "mahalliy",
+          "type": "adj."
+        },
+        {
+          "word": "magical",
+          "uz": "sirli, ajoyib",
+          "type": "adj."
+        },
+        {
+          "word": "mail",
+          "uz": "xat, pochta, maktub",
+          "type": "n."
+        },
+        {
+          "word": "novel",
+          "uz": "roman",
+          "type": "n."
+        },
+        {
+          "word": "outline",
+          "uz": "reja",
+          "type": "n."
+        },
+        {
+          "word": "poet",
+          "uz": "shoir",
+          "type": "n."
+        },
+        {
+          "word": "print",
+          "uz": "qog'ozga tushirmoq",
+          "type": "v."
+        },
+        {
+          "word": "scene",
+          "uz": "epizod, sahna",
+          "type": "n."
+        },
+        {
+          "word": "sheet",
+          "uz": "varoq",
+          "type": "n."
+        },
+        {
+          "word": "silly",
+          "uz": "ahmoqona, be'mani",
+          "type": "adj."
+        },
+        {
+          "word": "store",
+          "uz": "do'kon, univermag",
+          "type": "n."
+        },
+        {
+          "word": "suffer",
+          "uz": "azoblamoq, dard chekmoq",
+          "type": "v."
+        },
+        {
+          "word": "technology",
+          "uz": "texnika vositasi",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 15,
+      "words": [
+        {
+          "word": "across",
+          "uz": "narigi tomoniga/-da",
+          "type": "prep."
+        },
+        {
+          "word": "breathe",
+          "uz": "nafas olmoq",
+          "type": "v."
+        },
+        {
+          "word": "characteristic",
+          "uz": "fazilat, xususiyat",
+          "type": "n."
+        },
+        {
+          "word": "consume",
+          "uz": "iste'mol qilmoq, yemoq",
+          "type": "v."
+        },
+        {
+          "word": "excite",
+          "uz": "hayajonlantirmoq, hayajonga solmoq",
+          "type": "v."
+        },
+        {
+          "word": "extreme",
+          "uz": "keskin, shiddatli",
+          "type": "adj."
+        },
+        {
+          "word": "fear",
+          "uz": "qo'rquv, vahima",
+          "type": "n."
+        },
+        {
+          "word": "fortunate",
+          "uz": "omadli",
+          "type": "adj."
+        },
+        {
+          "word": "happen",
+          "uz": "nasib qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "length",
+          "uz": "uzunlik",
+          "type": "n."
+        },
+        {
+          "word": "mistake",
+          "uz": "xato",
+          "type": "n."
+        },
+        {
+          "word": "observe",
+          "uz": "kuzatmoq, ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "opportunity",
+          "uz": "imkoniyat, imkon",
+          "type": "n."
+        },
+        {
+          "word": "prize",
+          "uz": "mukofot, sovrin",
+          "type": "n."
+        },
+        {
+          "word": "race",
+          "uz": "poyga",
+          "type": "n."
+        },
+        {
+          "word": "realize",
+          "uz": "fahmlamoq, anglamoq, to'satdan miyaga kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "respond",
+          "uz": "javob qaytarmoq",
+          "type": "v."
+        },
+        {
+          "word": "risk",
+          "uz": "xavfli tavakkal",
+          "type": "n."
+        },
+        {
+          "word": "wonder",
+          "uz": "bilishni xoxlamoq",
+          "type": "v."
+        },
+        {
+          "word": "yet",
+          "uz": "hali ham, haligacha",
+          "type": "adv."
+        }
+      ]
+    },
+    {
+      "unit": 16,
+      "words": [
+        {
+          "word": "academy",
+          "uz": "akademiya",
+          "type": "n."
+        },
+        {
+          "word": "ancient",
+          "uz": "qadimiy",
+          "type": "adj."
+        },
+        {
+          "word": "board",
+          "uz": "taxta",
+          "type": "n."
+        },
+        {
+          "word": "century",
+          "uz": "asr (100 yil), 100 yillik",
+          "type": "n."
+        },
+        {
+          "word": "clue",
+          "uz": "ashyoviy dalil",
+          "type": "n."
+        },
+        {
+          "word": "concert",
+          "uz": "konsert",
+          "type": "n."
+        },
+        {
+          "word": "county",
+          "uz": "okrug (aqsh da)",
+          "type": "n."
+        },
+        {
+          "word": "dictionary",
+          "uz": "lug'at",
+          "type": "n."
+        },
+        {
+          "word": "exist",
+          "uz": "mavjud bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "flat",
+          "uz": "tekis, silliq",
+          "type": "adj."
+        },
+        {
+          "word": "gentleman",
+          "uz": "jentlmen",
+          "type": "n."
+        },
+        {
+          "word": "hidden",
+          "uz": "yashirin",
+          "type": "adj."
+        },
+        {
+          "word": "maybe",
+          "uz": "balki, ehtimol",
+          "type": "adv."
+        },
+        {
+          "word": "officer",
+          "uz": "ofitser",
+          "type": "n."
+        },
+        {
+          "word": "original",
+          "uz": "asl nusxadagi",
+          "type": "adj."
+        },
+        {
+          "word": "pound",
+          "uz": "urmoq",
+          "type": "v."
+        },
+        {
+          "word": "process",
+          "uz": "jarayon",
+          "type": "n."
+        },
+        {
+          "word": "publish",
+          "uz": "chop etmoq, nashr qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "theater",
+          "uz": "teatr",
+          "type": "n."
+        },
+        {
+          "word": "wealth",
+          "uz": "boylik, mol davlat",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 17,
+      "words": [
+        {
+          "word": "appreciate",
+          "uz": "qadrlamoq",
+          "type": "v."
+        },
+        {
+          "word": "available",
+          "uz": "mavjud, bor, bo'sh",
+          "type": "adj."
+        },
+        {
+          "word": "beat",
+          "uz": "yengmoq, yengib chiqmoq",
+          "type": "v."
+        },
+        {
+          "word": "bright",
+          "uz": "yorqin",
+          "type": "adj."
+        },
+        {
+          "word": "celebrate",
+          "uz": "nishonlamoq",
+          "type": "v."
+        },
+        {
+          "word": "determine",
+          "uz": "tanlamoq, qaror qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "disappear",
+          "uz": "ko'rinmay ketmoq, nari ketmoq",
+          "type": "v."
+        },
+        {
+          "word": "else",
+          "uz": "boshqa, o'zga",
+          "type": "adj."
+        },
+        {
+          "word": "fair",
+          "uz": "xolis, adolatli, halol",
+          "type": "adj."
+        },
+        {
+          "word": "flow",
+          "uz": "oqmoq",
+          "type": "v."
+        },
+        {
+          "word": "forward",
+          "uz": "oldinga",
+          "type": "adv."
+        },
+        {
+          "word": "hill",
+          "uz": "tepalik, balandlik",
+          "type": "n."
+        },
+        {
+          "word": "level",
+          "uz": "daraja",
+          "type": "n."
+        },
+        {
+          "word": "lone",
+          "uz": "yakka, yolg'iz",
+          "type": "adj."
+        },
+        {
+          "word": "puddle",
+          "uz": "ko'lmak",
+          "type": "n."
+        },
+        {
+          "word": "response",
+          "uz": "javob",
+          "type": "n."
+        },
+        {
+          "word": "season",
+          "uz": "fasl, mavsum",
+          "type": "n."
+        },
+        {
+          "word": "solution",
+          "uz": "yechim, javob",
+          "type": "n."
+        },
+        {
+          "word": "waste",
+          "uz": "behuda sovurmoq",
+          "type": "v."
+        },
+        {
+          "word": "whether",
+          "uz": "-mi, yo bo'lmasa",
+          "type": "conj."
+        }
+      ]
+    },
+    {
+      "unit": 18,
+      "words": [
+        {
+          "word": "argue",
+          "uz": "tortishmoq, janjallashmoq",
+          "type": "v."
+        },
+        {
+          "word": "communicate",
+          "uz": "suhbat qurmoq",
+          "type": "v."
+        },
+        {
+          "word": "crowd",
+          "uz": "omma, olomon",
+          "type": "n."
+        },
+        {
+          "word": "depend",
+          "uz": "qaram bo'lmoq, muhtoj bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "dish",
+          "uz": "likop, tarelka",
+          "type": "n."
+        },
+        {
+          "word": "empty",
+          "uz": "bo'sh",
+          "type": "adj."
+        },
+        {
+          "word": "exact",
+          "uz": "aniq",
+          "type": "adj."
+        },
+        {
+          "word": "fresh",
+          "uz": "yangi",
+          "type": "adj."
+        },
+        {
+          "word": "gather",
+          "uz": "to'plamoq, yig'moq",
+          "type": "v."
+        },
+        {
+          "word": "indicate",
+          "uz": "ko'rsatmoq",
+          "type": "v."
+        },
+        {
+          "word": "item",
+          "uz": "buyum, narsa",
+          "type": "n."
+        },
+        {
+          "word": "offer",
+          "uz": "taklif qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "price",
+          "uz": "narx",
+          "type": "n."
+        },
+        {
+          "word": "product",
+          "uz": "mahsulot",
+          "type": "n."
+        },
+        {
+          "word": "property",
+          "uz": "mulk",
+          "type": "n."
+        },
+        {
+          "word": "purchase",
+          "uz": "sotib olmoq",
+          "type": "v."
+        },
+        {
+          "word": "recommend",
+          "uz": "tavsiya qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "select",
+          "uz": "tanlamoq",
+          "type": "v."
+        },
+        {
+          "word": "tool",
+          "uz": "asbob, anjom",
+          "type": "n."
+        },
+        {
+          "word": "treat",
+          "uz": "munosabatda bo`lmoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 19,
+      "words": [
+        {
+          "word": "alive",
+          "uz": "tirik, hayot",
+          "type": "adj."
+        },
+        {
+          "word": "bone",
+          "uz": "suyak",
+          "type": "n."
+        },
+        {
+          "word": "bother",
+          "uz": "harakat qilmoq, urinmoq",
+          "type": "v."
+        },
+        {
+          "word": "captain",
+          "uz": "kapitan",
+          "type": "n."
+        },
+        {
+          "word": "conclusion",
+          "uz": "yakun, nihoya",
+          "type": "n."
+        },
+        {
+          "word": "doubt",
+          "uz": "shubha",
+          "type": "n."
+        },
+        {
+          "word": "explore",
+          "uz": "tadqiq etmoq",
+          "type": "v."
+        },
+        {
+          "word": "foreign",
+          "uz": "yot, begona, chet",
+          "type": "adj."
+        },
+        {
+          "word": "glad",
+          "uz": "hursand",
+          "type": "adj."
+        },
+        {
+          "word": "however",
+          "uz": "lekin, biroq, shunga qaramasdan",
+          "type": "adv."
+        },
+        {
+          "word": "injustice",
+          "uz": "adolatsizlik, nohaqlik",
+          "type": "n."
+        },
+        {
+          "word": "international",
+          "uz": "xalqaro",
+          "type": "adj."
+        },
+        {
+          "word": "lawyer",
+          "uz": "huquqshunos, advakat",
+          "type": "n."
+        },
+        {
+          "word": "mention",
+          "uz": "suhbatlashmoq, ta'kidlamoq",
+          "type": "v."
+        },
+        {
+          "word": "policy",
+          "uz": "qoida, prinsip, qonun-qoida",
+          "type": "n."
+        },
+        {
+          "word": "social",
+          "uz": "ijtimoiy",
+          "type": "adj."
+        },
+        {
+          "word": "speech",
+          "uz": "nutq",
+          "type": "n."
+        },
+        {
+          "word": "staff",
+          "uz": "shtat, jamoa",
+          "type": "n."
+        },
+        {
+          "word": "toward",
+          "uz": "sari. tomon",
+          "type": "prep."
+        },
+        {
+          "word": "wood",
+          "uz": "yog'och",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 20,
+      "words": [
+        {
+          "word": "achieve",
+          "uz": "erishmoq, qo'lga kiritmoq",
+          "type": "v."
+        },
+        {
+          "word": "advise",
+          "uz": "maslahat bermoq",
+          "type": "v."
+        },
+        {
+          "word": "already",
+          "uz": "allaqachon",
+          "type": "adv."
+        },
+        {
+          "word": "basic",
+          "uz": "oddiy, sodda, oson",
+          "type": "adj."
+        },
+        {
+          "word": "bit",
+          "uz": "bo'lak, parcha, burda",
+          "type": "n."
+        },
+        {
+          "word": "consider",
+          "uz": "haqida o'ylamoq, o'ylab ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "destroy",
+          "uz": "vayroq qilmoq, xarob qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "entertain",
+          "uz": "hursand qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "extra",
+          "uz": "qo'shimcha",
+          "type": "adj."
+        },
+        {
+          "word": "goal",
+          "uz": "maqsad",
+          "type": "n."
+        },
+        {
+          "word": "lie",
+          "uz": "aldamoq, yolg'on gapirmoq",
+          "type": "v."
+        },
+        {
+          "word": "meat",
+          "uz": "go'sht",
+          "type": "n."
+        },
+        {
+          "word": "opinion",
+          "uz": "fikr, mulohaza",
+          "type": "n."
+        },
+        {
+          "word": "real",
+          "uz": "real, haqiyqiy",
+          "type": "adj."
+        },
+        {
+          "word": "reflect",
+          "uz": "aks ettirmoq",
+          "type": "v."
+        },
+        {
+          "word": "regard",
+          "uz": "deb hisoblamoq",
+          "type": "v."
+        },
+        {
+          "word": "serve",
+          "uz": "keltirmoq, tortmoq",
+          "type": "v."
+        },
+        {
+          "word": "vegetable",
+          "uz": "sabzavot",
+          "type": "n."
+        },
+        {
+          "word": "war",
+          "uz": "urush",
+          "type": "n."
+        },
+        {
+          "word": "worth",
+          "uz": "arziydigan",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 21,
+      "words": [
+        {
+          "word": "appear",
+          "uz": "dek ko'rinmoq",
+          "type": "v."
+        },
+        {
+          "word": "base",
+          "uz": "asos, taglik",
+          "type": "n."
+        },
+        {
+          "word": "brain",
+          "uz": "miyya",
+          "type": "n."
+        },
+        {
+          "word": "career",
+          "uz": "ish faoliyati",
+          "type": "n."
+        },
+        {
+          "word": "clerk",
+          "uz": "do'kon yordamchisi",
+          "type": "n."
+        },
+        {
+          "word": "effort",
+          "uz": "harakat, urinish",
+          "type": "n."
+        },
+        {
+          "word": "enter",
+          "uz": "kirmoq",
+          "type": "v."
+        },
+        {
+          "word": "excellent",
+          "uz": "juda yaxshi, a'lo",
+          "type": "adj."
+        },
+        {
+          "word": "hero",
+          "uz": "qahramon",
+          "type": "n."
+        },
+        {
+          "word": "hurry",
+          "uz": "shoshilmoq",
+          "type": "v."
+        },
+        {
+          "word": "inform",
+          "uz": "xabar bermoq",
+          "type": "v."
+        },
+        {
+          "word": "later",
+          "uz": "keyinroq",
+          "type": "adv."
+        },
+        {
+          "word": "leave",
+          "uz": "tark etmoq",
+          "type": "v."
+        },
+        {
+          "word": "locate",
+          "uz": "topmoq",
+          "type": "v."
+        },
+        {
+          "word": "nurse",
+          "uz": "hamshira",
+          "type": "n."
+        },
+        {
+          "word": "operation",
+          "uz": "operatsiya",
+          "type": "n."
+        },
+        {
+          "word": "pain",
+          "uz": "og'riq",
+          "type": "n."
+        },
+        {
+          "word": "refuse",
+          "uz": "rad etmoq",
+          "type": "v."
+        },
+        {
+          "word": "though",
+          "uz": "ga qaramasdan",
+          "type": "conj."
+        },
+        {
+          "word": "various",
+          "uz": "turli-tuman, xar-hil",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 22,
+      "words": [
+        {
+          "word": "actual",
+          "uz": "haqiqiy",
+          "type": "adj."
+        },
+        {
+          "word": "amaze",
+          "uz": "hayratda qoldirmoq",
+          "type": "v."
+        },
+        {
+          "word": "charge",
+          "uz": "narx",
+          "type": "n."
+        },
+        {
+          "word": "comfort",
+          "uz": "taskin bermoq, ovutmoq",
+          "type": "v."
+        },
+        {
+          "word": "contact",
+          "uz": "aloqaga chiqmoq",
+          "type": "v."
+        },
+        {
+          "word": "customer",
+          "uz": "xaridor",
+          "type": "n."
+        },
+        {
+          "word": "deliver",
+          "uz": "tashimoq, eltmoq",
+          "type": "v."
+        },
+        {
+          "word": "earn",
+          "uz": "pul ishlab topmoq",
+          "type": "v."
+        },
+        {
+          "word": "gate",
+          "uz": "darvoza",
+          "type": "n."
+        },
+        {
+          "word": "include",
+          "uz": "o'z ichiga olmoq",
+          "type": "v."
+        },
+        {
+          "word": "manage",
+          "uz": "boshqarmoq, olib bormoq",
+          "type": "v."
+        },
+        {
+          "word": "mystery",
+          "uz": "sir, jumboq",
+          "type": "n."
+        },
+        {
+          "word": "occur",
+          "uz": "yuz bermoq, sodir bo'lmoq",
+          "type": "v."
+        },
+        {
+          "word": "opposite",
+          "uz": "teskari, zid",
+          "type": "n."
+        },
+        {
+          "word": "plate",
+          "uz": "likob",
+          "type": "n."
+        },
+        {
+          "word": "receive",
+          "uz": "olmoq, qabul qilib olmoq",
+          "type": "v."
+        },
+        {
+          "word": "reward",
+          "uz": "mukofot, sovrin",
+          "type": "n."
+        },
+        {
+          "word": "set",
+          "uz": "qo'ymoq",
+          "type": "v."
+        },
+        {
+          "word": "steal",
+          "uz": "o'g'irlamoq",
+          "type": "v."
+        },
+        {
+          "word": "thief",
+          "uz": "o'g'ri",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 23,
+      "words": [
+        {
+          "word": "advance",
+          "uz": "oldinga yurmoq",
+          "type": "v."
+        },
+        {
+          "word": "athlete",
+          "uz": "sportchi",
+          "type": "n."
+        },
+        {
+          "word": "average",
+          "uz": "o'rtacha, o'rta tabaqali",
+          "type": "adj."
+        },
+        {
+          "word": "behavior",
+          "uz": "xulq-atvor",
+          "type": "n."
+        },
+        {
+          "word": "behind",
+          "uz": "orqasida",
+          "type": "prep."
+        },
+        {
+          "word": "course",
+          "uz": "dars, kurs",
+          "type": "n."
+        },
+        {
+          "word": "lower",
+          "uz": "pasaymoq, pasaytirmoq",
+          "type": "v."
+        },
+        {
+          "word": "match",
+          "uz": "mos kelmoq, tushmoq",
+          "type": "v."
+        },
+        {
+          "word": "member",
+          "uz": "a'zo",
+          "type": "n."
+        },
+        {
+          "word": "mental",
+          "uz": "aqliy, faraziy",
+          "type": "adj."
+        },
+        {
+          "word": "passenger",
+          "uz": "yo'lovchi",
+          "type": "n."
+        },
+        {
+          "word": "personality",
+          "uz": "shaxsiyat, o'zlik",
+          "type": "n."
+        },
+        {
+          "word": "poem",
+          "uz": "sher, to'rtlik",
+          "type": "n."
+        },
+        {
+          "word": "pole",
+          "uz": "ustun, xoda",
+          "type": "n."
+        },
+        {
+          "word": "remove",
+          "uz": "olib tashlamoq",
+          "type": "v."
+        },
+        {
+          "word": "safety",
+          "uz": "xavfsizlik",
+          "type": "n."
+        },
+        {
+          "word": "shoot",
+          "uz": "otmoq, o'q uzmoq",
+          "type": "v."
+        },
+        {
+          "word": "sound",
+          "uz": "tovush chiqazmoq",
+          "type": "v."
+        },
+        {
+          "word": "swim",
+          "uz": "suzmoq, cho'milmoq",
+          "type": "v."
+        },
+        {
+          "word": "web",
+          "uz": "o'rgimchak to'ri/ uyasi",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 24,
+      "words": [
+        {
+          "word": "block",
+          "uz": "bo'lak",
+          "type": "n."
+        },
+        {
+          "word": "cheer",
+          "uz": "qichqirmoq, ruhlantirmoq",
+          "type": "v."
+        },
+        {
+          "word": "complex",
+          "uz": "murakkab, mushkul",
+          "type": "adj."
+        },
+        {
+          "word": "critic",
+          "uz": "tanqidchi",
+          "type": "n."
+        },
+        {
+          "word": "event",
+          "uz": "tadbir, voqea",
+          "type": "n."
+        },
+        {
+          "word": "exercise",
+          "uz": "mashq qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "fit",
+          "uz": "loyiq bo'lmoq, mos kelmoq",
+          "type": "v."
+        },
+        {
+          "word": "friendship",
+          "uz": "do'stlik",
+          "type": "n."
+        },
+        {
+          "word": "guide",
+          "uz": "gid, yo'lboshlovchi",
+          "type": "n."
+        },
+        {
+          "word": "lack",
+          "uz": "yetishmovchilik, kamchilik",
+          "type": "n."
+        },
+        {
+          "word": "passage",
+          "uz": "yo'lak",
+          "type": "n."
+        },
+        {
+          "word": "perform",
+          "uz": "ijro etmoq",
+          "type": "v."
+        },
+        {
+          "word": "pressure",
+          "uz": "bosim",
+          "type": "n."
+        },
+        {
+          "word": "probable",
+          "uz": "ehtimol, bo'lishi mumkin bo'lgan",
+          "type": "adj."
+        },
+        {
+          "word": "public",
+          "uz": "ijtimoiy, hamma uchun",
+          "type": "adj."
+        },
+        {
+          "word": "strike",
+          "uz": "urmoq",
+          "type": "v."
+        },
+        {
+          "word": "support",
+          "uz": "qo'llab quvvatlamoq",
+          "type": "v."
+        },
+        {
+          "word": "task",
+          "uz": "topshiriq, vazifa",
+          "type": "n."
+        },
+        {
+          "word": "term",
+          "uz": "termin, so'z",
+          "type": "n."
+        },
+        {
+          "word": "unite",
+          "uz": "birlashmoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 25,
+      "words": [
+        {
+          "word": "associate",
+          "uz": "bog'lamoq",
+          "type": "v."
+        },
+        {
+          "word": "environment",
+          "uz": "tabiat, atrof-muhit",
+          "type": "n."
+        },
+        {
+          "word": "factory",
+          "uz": "fabrika, zavod",
+          "type": "n."
+        },
+        {
+          "word": "feature",
+          "uz": "hususiyat, jihat",
+          "type": "n."
+        },
+        {
+          "word": "instance",
+          "uz": "namuna, misol",
+          "type": "n."
+        },
+        {
+          "word": "involve",
+          "uz": "jalb qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "medicine",
+          "uz": "dori-darmon",
+          "type": "n."
+        },
+        {
+          "word": "mix",
+          "uz": "aralashma",
+          "type": "n."
+        },
+        {
+          "word": "organize",
+          "uz": "tashkillashtirmoq",
+          "type": "v."
+        },
+        {
+          "word": "period",
+          "uz": "davr, zamon",
+          "type": "n."
+        },
+        {
+          "word": "populate",
+          "uz": "yashamoq",
+          "type": "v."
+        },
+        {
+          "word": "produce",
+          "uz": "ishlab chiqarmoq",
+          "type": "v."
+        },
+        {
+          "word": "range",
+          "uz": "qator, miqdor",
+          "type": "n."
+        },
+        {
+          "word": "recognize",
+          "uz": "tanimoq, bilmoq",
+          "type": "v."
+        },
+        {
+          "word": "regular",
+          "uz": "muntazam",
+          "type": "adj."
+        },
+        {
+          "word": "sign",
+          "uz": "belgi, ishora",
+          "type": "n."
+        },
+        {
+          "word": "tip",
+          "uz": "uch",
+          "type": "n."
+        },
+        {
+          "word": "tradition",
+          "uz": "an'ana, unum",
+          "type": "n."
+        },
+        {
+          "word": "trash",
+          "uz": "axlat, chiqindi",
+          "type": "n."
+        },
+        {
+          "word": "wide",
+          "uz": "keng",
+          "type": "adj."
+        }
+      ]
+    },
+    {
+      "unit": 26,
+      "words": [
+        {
+          "word": "advice",
+          "uz": "maslahat",
+          "type": "n."
+        },
+        {
+          "word": "along",
+          "uz": "bo'ylab",
+          "type": "prep."
+        },
+        {
+          "word": "attention",
+          "uz": "diqqat, e'tibor",
+          "type": "n."
+        },
+        {
+          "word": "attract",
+          "uz": "tortmoq, jalb qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "climb",
+          "uz": "tirmashmoq, chirmashmoq",
+          "type": "v."
+        },
+        {
+          "word": "drop",
+          "uz": "tomchilamoq, tommoq",
+          "type": "v."
+        },
+        {
+          "word": "final",
+          "uz": "oxirgi, so'nggi",
+          "type": "adj."
+        },
+        {
+          "word": "further",
+          "uz": "uzunroq, uzoqroq",
+          "type": "adj."
+        },
+        {
+          "word": "imply",
+          "uz": "nazarda tutmoq, ko'zda tutmoq",
+          "type": "v."
+        },
+        {
+          "word": "maintain",
+          "uz": "ayni holda saqlamoq",
+          "type": "v."
+        },
+        {
+          "word": "neither",
+          "uz": "hech qaysisi, hech biri",
+          "type": "adv."
+        },
+        {
+          "word": "otherwise",
+          "uz": "aks holda",
+          "type": "adv."
+        },
+        {
+          "word": "physical",
+          "uz": "jismoniy",
+          "type": "adj."
+        },
+        {
+          "word": "prove",
+          "uz": "isbotlamoq, dalil keltirmoq",
+          "type": "v."
+        },
+        {
+          "word": "react",
+          "uz": "hodisaga munosabat bildirmoq",
+          "type": "v."
+        },
+        {
+          "word": "ride",
+          "uz": "haydamoq, minmoq",
+          "type": "v."
+        },
+        {
+          "word": "situated",
+          "uz": "joylashgan, o'rnashgan",
+          "type": "adj."
+        },
+        {
+          "word": "society",
+          "uz": "jamiyat",
+          "type": "n."
+        },
+        {
+          "word": "standard",
+          "uz": "standard, me'zon",
+          "type": "n."
+        },
+        {
+          "word": "suggest",
+          "uz": "taklif qilmoq, tavsiya qilmoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 27,
+      "words": [
+        {
+          "word": "actually",
+          "uz": "aslida, rosti",
+          "type": "adv."
+        },
+        {
+          "word": "bite",
+          "uz": "tishlamoq",
+          "type": "n."
+        },
+        {
+          "word": "coast",
+          "uz": "sohil, qirg'oq",
+          "type": "n."
+        },
+        {
+          "word": "deal",
+          "uz": "kelishuv, shartnoma",
+          "type": "n."
+        },
+        {
+          "word": "desert",
+          "uz": "cho'l",
+          "type": "n."
+        },
+        {
+          "word": "earthquake",
+          "uz": "zilzila",
+          "type": "n."
+        },
+        {
+          "word": "effective",
+          "uz": "samarali",
+          "type": "adj."
+        },
+        {
+          "word": "examine",
+          "uz": "tekshirib ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "false",
+          "uz": "noto'g'ri, xato",
+          "type": "adj."
+        },
+        {
+          "word": "gift",
+          "uz": "sovg'a",
+          "type": "n."
+        },
+        {
+          "word": "hunger",
+          "uz": "ochlik",
+          "type": "n."
+        },
+        {
+          "word": "imagine",
+          "uz": "tasavvur qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "journey",
+          "uz": "sayohat",
+          "type": "n."
+        },
+        {
+          "word": "puzzle",
+          "uz": "boshqotirma",
+          "type": "n."
+        },
+        {
+          "word": "quite",
+          "uz": "juda, rosa",
+          "type": "adv."
+        },
+        {
+          "word": "rather",
+          "uz": "ma'qul ko'rmoq",
+          "type": "adv."
+        },
+        {
+          "word": "specific",
+          "uz": "aniq, muayyan",
+          "type": "adj."
+        },
+        {
+          "word": "tour",
+          "uz": "safar, sayohat",
+          "type": "n."
+        },
+        {
+          "word": "trip",
+          "uz": "sayohat, safar",
+          "type": "n."
+        },
+        {
+          "word": "value",
+          "uz": "qiymat, baho",
+          "type": "n."
+        }
+      ]
+    },
+    {
+      "unit": 28,
+      "words": [
+        {
+          "word": "band",
+          "uz": "guruh",
+          "type": "n."
+        },
+        {
+          "word": "barely",
+          "uz": "arang, sal-pal",
+          "type": "adv."
+        },
+        {
+          "word": "boring",
+          "uz": "zerikarli",
+          "type": "adj."
+        },
+        {
+          "word": "cancel",
+          "uz": "bekor qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "driveway",
+          "uz": "tratuar, yo'lak",
+          "type": "n."
+        },
+        {
+          "word": "garbage",
+          "uz": "chiqindi, axlat",
+          "type": "n."
+        },
+        {
+          "word": "instrument",
+          "uz": "asbob",
+          "type": "n."
+        },
+        {
+          "word": "list",
+          "uz": "ro'yhat",
+          "type": "n."
+        },
+        {
+          "word": "magic",
+          "uz": "sehr, jodu",
+          "type": "n."
+        },
+        {
+          "word": "message",
+          "uz": "xabar",
+          "type": "n."
+        },
+        {
+          "word": "notice",
+          "uz": "payqamoq, sezmoq",
+          "type": "v."
+        },
+        {
+          "word": "own",
+          "uz": "egalik qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "predict",
+          "uz": "bashorat qilmoq, oldindan aytmoq",
+          "type": "v."
+        },
+        {
+          "word": "professor",
+          "uz": "professor",
+          "type": "n."
+        },
+        {
+          "word": "rush",
+          "uz": "yelmoq, shoshmoq",
+          "type": "v."
+        },
+        {
+          "word": "schedule",
+          "uz": "jadval",
+          "type": "n."
+        },
+        {
+          "word": "share",
+          "uz": "bo'lishmoq, baham ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "stage",
+          "uz": "sahna",
+          "type": "n."
+        },
+        {
+          "word": "storm",
+          "uz": "bo'ron, to'fon",
+          "type": "n."
+        },
+        {
+          "word": "within",
+          "uz": "ichida",
+          "type": "prep."
+        }
+      ]
+    },
+    {
+      "unit": 29,
+      "words": [
+        {
+          "word": "advertise",
+          "uz": "reklama qilmoq",
+          "type": "v."
+        },
+        {
+          "word": "assign",
+          "uz": "tayinlamoq, topshirmoq",
+          "type": "v."
+        },
+        {
+          "word": "audience",
+          "uz": "auditoriya",
+          "type": "n."
+        },
+        {
+          "word": "breakfast",
+          "uz": "nonushta",
+          "type": "n."
+        },
+        {
+          "word": "competition",
+          "uz": "musobaqa",
+          "type": "n."
+        },
+        {
+          "word": "cool",
+          "uz": "salqin, jindak sovuq",
+          "type": "adj."
+        },
+        {
+          "word": "gain",
+          "uz": "olmoq, oshirmoq",
+          "type": "v."
+        },
+        {
+          "word": "importance",
+          "uz": "ahamiyat",
+          "type": "n."
+        },
+        {
+          "word": "knowledge",
+          "uz": "bilim",
+          "type": "n."
+        },
+        {
+          "word": "major",
+          "uz": "muhim, katta",
+          "type": "adj."
+        },
+        {
+          "word": "mean",
+          "uz": "baxil, ziqna",
+          "type": "adj."
+        },
+        {
+          "word": "prefer",
+          "uz": "ma'qul ko'rmoq",
+          "type": "v."
+        },
+        {
+          "word": "president",
+          "uz": "president",
+          "type": "n."
+        },
+        {
+          "word": "progress",
+          "uz": "siljish, o'sish",
+          "type": "n."
+        },
+        {
+          "word": "respect",
+          "uz": "hurmat",
+          "type": "n."
+        },
+        {
+          "word": "rich",
+          "uz": "boy, badavlat",
+          "type": "adj."
+        },
+        {
+          "word": "skill",
+          "uz": "mahorat",
+          "type": "n."
+        },
+        {
+          "word": "somehow",
+          "uz": "bir amallab",
+          "type": "adv."
+        },
+        {
+          "word": "strength",
+          "uz": "kuch, quvvat",
+          "type": "n."
+        },
+        {
+          "word": "vote",
+          "uz": "ovoz bermoq",
+          "type": "v."
+        }
+      ]
+    },
+    {
+      "unit": 30,
+      "words": [
+        {
+          "word": "above",
+          "uz": "tepasida",
+          "type": "prep."
+        },
+        {
+          "word": "ahead",
+          "uz": "old tarafida",
+          "type": "adv."
+        },
+        {
+          "word": "amount",
+          "uz": "miqdor",
+          "type": "n."
+        },
+        {
+          "word": "belief",
+          "uz": "ishonch",
+          "type": "n."
+        },
+        {
+          "word": "center",
+          "uz": "markaz",
+          "type": "n."
+        },
+        {
+          "word": "common",
+          "uz": "odatiy",
+          "type": "adj."
+        },
+        {
+          "word": "cost",
+          "uz": "narx turmoq",
+          "type": "v."
+        },
+        {
+          "word": "demonstrate",
+          "uz": "ko'rsatmoq",
+          "type": "v."
+        },
+        {
+          "word": "different",
+          "uz": "turlicha, o'zgacha",
+          "type": "adj."
+        },
+        {
+          "word": "evidence",
+          "uz": "dalil, isbot",
+          "type": "n."
+        },
+        {
+          "word": "honesty",
+          "uz": "odillik, oqillik",
+          "type": "n."
+        },
+        {
+          "word": "idiom",
+          "uz": "idioma",
+          "type": "n."
+        },
+        {
+          "word": "independent",
+          "uz": "mustaqil",
+          "type": "adj."
+        },
+        {
+          "word": "inside",
+          "uz": "ichki qism",
+          "type": "n."
+        },
+        {
+          "word": "master",
+          "uz": "master, usta",
+          "type": "n."
+        },
+        {
+          "word": "memory",
+          "uz": "hotira, yod",
+          "type": "n."
+        },
+        {
+          "word": "proper",
+          "uz": "odobdan, o'rinli",
+          "type": "adj."
+        },
+        {
+          "word": "scan",
+          "uz": "qarab chiqmaq",
+          "type": "v."
+        },
+        {
+          "word": "section",
+          "uz": "qism, bo'lim",
+          "type": "n."
+        },
+        {
+          "word": "surface",
+          "uz": "yuza, sirt",
+          "type": "n."
+        }
+      ]
+    }
+  ]
+}
